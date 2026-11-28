@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T13:41:53.037951Z",
+  "actualizado": "2026-11-28T21:25:36.342472Z",
   "total": 400,
   "cerradas": [
     "alejandro balde",
@@ -286,6 +286,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "2ed0bf59df5a95ee",
+      "titulo": "El último gesto de Flick con el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/ultimo-gesto-flick-barca-136964848",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-28T21:25:33.956647",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-28T21:25:33.956659"
+    },
+    {
+      "id": "814a97a4e9621455",
+      "titulo": "La lista para viajar a A Coruña con Rodri, Christensen y una perla del filial",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-11-28T17:07:58",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-11-28T21:25:29.147443"
+    },
+    {
+      "id": "0cf7ecce7df3d9a2",
+      "titulo": "Seis ex del Barça en Riazor",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256536/seis-ex-barca-riazor.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-28T14:13:54",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-11-28T21:25:29.147876"
+    },
     {
       "id": "bf3a8fee4e969b89",
       "titulo": "Buenas noticias para Hansi Flick",
@@ -5446,45 +5485,6 @@
       "fecha": "2026-10-30T10:05:43",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-10-30T15:48:34.219701"
-    },
-    {
-      "id": "91084127a1327375",
-      "titulo": "Flick revoluciona Instagram: supera el millón de seguidores en un día",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244959/hansi-flick-revoluciona-instagram-800-000-seguidores-24-horas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-10-30T10:05:43",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T20:11:18.232593"
-    },
-    {
-      "id": "ba4b3bdbe81e1b86",
-      "titulo": "Pedro Porro, abierto a ser un nuevo 'caso Rodri'",
-      "enlace": "https://www.sport.es/es/noticias/barca/pedro-porro-abierto-nuevo-caso-135910545",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-30T08:59:50.007757",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-30T08:59:50.007762"
-    },
-    {
-      "id": "577f8a4b11d2a7bb",
-      "titulo": "Lisandro Martínez, el central más a tiro  para el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/lisandro-martinez-central-tiro-barca-135912100",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-10-30T08:59:50.005734",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-30T08:59:50.005739"
     }
   ]
 }
