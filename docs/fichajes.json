@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T02:27:33.935133Z",
+  "actualizado": "2026-11-29T10:52:05.023348Z",
   "total": 400,
   "cerradas": [
     "alejandro balde",
@@ -287,6 +287,58 @@
   ],
   "noticias": [
     {
+      "id": "0c7716f28a7639c9",
+      "titulo": "Ronaldo Nazário desvela por qué se marchó del Barça: \"Yo siempre habría elegido quedarme, pero ellos decidieron que no. Firmamos el nuevo contrato, pero, al final se arrepintieron y dijeron que no podían pagarme tanto\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/ronaldo-nazario-desvela-marcho-barca-136961283",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-11-29T10:52:02.632501",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-29T10:52:02.632503"
+    },
+    {
+      "id": "b8115a498260a134",
+      "titulo": "El Barça se fija en el central Gadou, un nuevo descubrimiento del Dortmund",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-fija-central-gadou-nuevo-136970787",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-29T10:52:02.630985",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-29T10:52:02.630987"
+    },
+    {
+      "id": "45c5b8cbb37fe4ef",
+      "titulo": "El Barça regresa a Riazor: la historia de una rivalidad que marcó una época",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-regresa-riazor-historia-rivalidad-136920037",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-29T10:52:02.630460",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-29T10:52:02.630473"
+    },
+    {
+      "id": "28a515216e128749",
+      "titulo": "El Barça arranca una nueva tradición por su 127º aniversario",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256888/barca-arranca-nueva-tradicion-127o-aniversario.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-29T09:14:39",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-11-29T10:51:59.267851"
+    },
+    {
       "id": "2ed0bf59df5a95ee",
       "titulo": "El último gesto de Flick con el Barça",
       "enlace": "https://www.sport.es/es/noticias/barca/ultimo-gesto-flick-barca-136964848",
@@ -311,6 +363,19 @@
       "fecha": "2026-11-28T17:07:58",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-28T21:25:29.147443"
+    },
+    {
+      "id": "563100827cc523d6",
+      "titulo": "La lista del Barça para viajar a A Coruña con Rodri, Christensen y una perla del filial",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-11-28T17:07:58",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-11-29T10:51:59.269209"
     },
     {
       "id": "0cf7ecce7df3d9a2",
@@ -5420,71 +5485,6 @@
       "fecha": "2026-10-30T13:14:06",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-10-30T15:48:34.218346"
-    },
-    {
-      "id": "905a85da92ea1fb3",
-      "titulo": "El Barça Atlètic busca mantener el liderato ante el colista",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244952/barca-atletic-busca-mantener-liderato-colista.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-10-30T13:00:37",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.218532"
-    },
-    {
-      "id": "290edce5e94c07aa",
-      "titulo": "Flick confirma que van a por un central: \"Si se puede, lo haremos\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245037/flick-confirma-central-haremos.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-30T12:21:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.218990"
-    },
-    {
-      "id": "2e52ea40869bb092",
-      "titulo": "Salen a la luz imágenes de la conjura de los jugadores del Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245027/salen-luz-imagenes-conjura-jugadores-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-30T12:08:26",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.219229"
-    },
-    {
-      "id": "b491e5f23593ce20",
-      "titulo": "Se confirma: Koundé no estará ante el Alavés",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244977/confirma-kounde-no-estara-alaves.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-30T10:55:43",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.219404"
-    },
-    {
-      "id": "135b7f9c05c71bd7",
-      "titulo": "Los precedentes ante el Alavés invitan al optimismo",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244643/punto-inflexion-alaves-objetivo.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-30T10:24:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.219558"
     }
   ]
 }
