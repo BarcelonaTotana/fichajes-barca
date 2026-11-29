@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:25:36.342472Z",
+  "actualizado": "2026-11-29T02:27:33.935133Z",
   "total": 400,
   "cerradas": [
     "alejandro balde",
@@ -610,6 +610,19 @@
       "fecha": "2026-11-26T14:18:05.302934",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-26T14:18:05.302948"
+    },
+    {
+      "id": "e5ea354f7edd5559",
+      "titulo": "Cristina Belloque Acauso: \"Los contratos en el fútbol ya no son números, son también reputación, redes y big data\"",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVVHZk41OEVIWjdPc3RhTDhaRF95ZWxpTjVsNFRoay1KZHh0RUFMQ1BvUEN3VTlkNTJ5ZmRPVXljMXBidHJQNy1OZEZJOFdpalJiaWpjQWJUUzNrdjFQQXJULWowQUxJcGRmVFJDRDhUdlJDRkRlZDZfOGM5SXlzdHhhNll5ZFIyWDhHMm9xVWMyYlFVbUVJ?oc=5",
+      "medio": "FC Barcelona (oficial)",
+      "tier": 0,
+      "tier_etiqueta": "OFICIAL",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-26T13:33:07",
+      "fuente_feed": "FC Barcelona (oficial)",
+      "visto_por_primera_vez": "2026-11-29T02:27:25.808434"
     },
     {
       "id": "6a8309e3936a225d",
@@ -5472,19 +5485,6 @@
       "fecha": "2026-10-30T10:24:12",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-10-30T15:48:34.219558"
-    },
-    {
-      "id": "8f79eed9a9ab7960",
-      "titulo": "Hansi Flick revoluciona Instagram: más de 800.000 seguidores en menos de 24 horas",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244959/hansi-flick-revoluciona-instagram-800-000-seguidores-24-horas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-10-30T10:05:43",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-30T15:48:34.219701"
     }
   ]
 }
