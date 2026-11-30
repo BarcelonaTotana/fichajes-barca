@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T09:56:50.594361Z",
-  "total": 400,
+  "actualizado": "2026-11-30T23:10:47.991248Z",
+  "total": 397,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -287,6 +287,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "dd96f64e932db171",
+      "titulo": "Manolo Lama, sobre la diferencia entre Barça y Madrid esta temporada: \"Es mucho\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/manolo-lama-diferencia-barca-madrid-137034748",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T23:10:45.521332",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-30T23:10:45.521346"
+    },
+    {
+      "id": "0b4e188255b397ae",
+      "titulo": "Frenkie, baja hasta 2027",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T15:38:38",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-11-30T23:10:40.780483"
+    },
     {
       "id": "ace336b65c70fc2c",
       "titulo": "El Barça hace los deberes antes de una semana que puede ser clave",
@@ -5421,71 +5447,6 @@
       "fecha": "2026-11-01T01:31:37.208669",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-01T01:31:37.208680"
-    },
-    {
-      "id": "5ed7b85a19c44adf",
-      "titulo": "Doblete de Lamine para pasar página del Balón de Oro",
-      "enlace": "https://www.sport.es/es/noticias/barca/lamine-pasa-pagina-balon-oro-135962899",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-10-31T22:48:28.225222",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-31T22:48:28.225227"
-    },
-    {
-      "id": "26b44ebb41b16b55",
-      "titulo": "Fermín se rebela contra las dudas",
-      "enlace": "https://www.sport.es/es/noticias/barca/fermin-rebela-dudas-135963001",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T22:48:28.223926",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-31T22:48:28.223938"
-    },
-    {
-      "id": "0e18bde8d16346f0",
-      "titulo": "El fichaje de la Masía que se viste de héroe en el Barça B para seducir a Juliano Belletti",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdl9xYXFMb0lpdFQ3cUF6RHlVZmhEd3ZWN3NTdFdtYWZVTV9tb0o4a2lIX3c2RUdyVkFOR1lnYlY2bzFKeEdIb1RjbHJoSFNwTUYyS0JHSzdaZXRFZjlvbi1XWGpwRnpxd3drclpyR29VMmJ1bnBNb0FNRDFSTDVPbllfdUV2XzlpRUg4RldUeG5SRWRVV3RtcVkxNllQSWxBeW5KLUhHcDlxdDdKWm1JNkx0eHVuWlhMelpveUJJN3ctQUdfOEJOR0RNZHhjb01JRmEyZ0xiMNIB1wFBVV95cUxOdl9xYXFMb0lpdFQ3cUF6RHlVZmhEd3ZWN3NTdFdtYWZVTV9tb0o4a2lIX3c2RUdyVkFOR1lnYlY2bzFKeEdIb1RjbHJoSFNwTUYyS0JHSzdaZXRFZjlvbi1XWGpwRnpxd3drclpyR29VMmJ1bnBNb0FNRDFSTDVPbllfdUV2XzlpRUg4RldUeG5SRWRVV3RtcVkxNllQSWxBeW5KLUhHcDlxdDdKWm1JNkx0eHVuWlhMelpveUJJN3ctQUdfOEJOR0RNZHhjb01JRmEyZ0xiMA?oc=5",
-      "medio": "Crónica Global",
-      "tier": 3,
-      "tier_etiqueta": "Verificar",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-10-31T22:08:37",
-      "fuente_feed": "Barça Atlètic",
-      "visto_por_primera_vez": "2026-11-01T01:31:38.633378"
-    },
-    {
-      "id": "7b72c86bb151229f",
-      "titulo": "Flick: \"Fariñas y De Jong están dispuestos a ayudar al equipo\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261031/1004245525/flick-farinas-jong-dispuestos-ayudar-equipo.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T19:32:06",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-31T22:48:23.555673"
-    },
-    {
-      "id": "5291840f28678ca9",
-      "titulo": "Confirmado: ¡defensa revolucionaria de Flick ante el Alavés!",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261031/1004245504/confirmado-defensa-revolucionaria-flick-alaves.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T18:44:53",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-31T19:35:21.998336"
     }
   ]
 }
