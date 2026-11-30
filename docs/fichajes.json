@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T19:02:21.870453Z",
+  "actualizado": "2026-11-30T09:56:50.594361Z",
   "total": 400,
   "cerradas": [
     "alejandro balde",
@@ -123,6 +123,7 @@
     "609c90f80c89b22c",
     "62e748acf1dcaf9c",
     "6314531865da6953",
+    "633a89e9f69ef0b1",
     "6389b98a77603218",
     "643d5176f36e29d4",
     "6603845fea51b1fa",
@@ -286,6 +287,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "ace336b65c70fc2c",
+      "titulo": "El Barça hace los deberes antes de una semana que puede ser clave",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-deberes-semana-clave-136990051",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T09:56:47.257313",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-30T09:56:47.257317"
+    },
+    {
+      "id": "633a89e9f69ef0b1",
+      "titulo": "El Milan encuentra la fórmula para fichar a Balde",
+      "enlace": "https://www.sport.es/es/noticias/barca/milan-encuentra-formula-fichar-balde-137006258",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T09:56:47.256254",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-30T09:56:47.256258"
+    },
+    {
+      "id": "57437a698f406016",
+      "titulo": "Se calienta el futuro de Nijstad",
+      "enlace": "https://www.sport.es/es/noticias/barca/calienta-futuro-nijstad-137006333",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T09:56:47.255062",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-30T09:56:47.255066"
+    },
+    {
+      "id": "a2bf006bc85fbc5a",
+      "titulo": "Maldini desvela la mejoría del Barça: \"Cuando está él, el equipo encuentra ese fútbol coral que necesita\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/maldini-desvela-mejoria-barca-equipo-136993736",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-30T09:56:47.253760",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-11-30T09:56:47.253777"
+    },
     {
       "id": "e31236d0d673c939",
       "titulo": "Raphinha: \"¿Sacarme de la posición de '9'? Hay delanteros buenos, pero ahora es complicado\"",
@@ -5433,58 +5486,6 @@
       "fecha": "2026-10-31T18:44:53",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-10-31T19:35:21.998336"
-    },
-    {
-      "id": "102efea548af2684",
-      "titulo": "Flick tira de cantera para recibir al Alavés",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261031/1004245339/flick-tira-cantera-recibir-alaves.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T12:22:42",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-10-31T15:49:16.739068"
-    },
-    {
-      "id": "38b547bb324ee63a",
-      "titulo": "El último descarte de JJ Gabriel deja vía libre al Real Madrid",
-      "enlace": "https://www.sport.es/es/noticias/barca/ultimo-descarte-jj-gabriel-deja-135941186",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-10-31T10:22:05.800621",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-31T10:22:05.800624"
-    },
-    {
-      "id": "e222efaadca9e20b",
-      "titulo": "El Barça, inflexible con Fermín ante una posible 'locura' del Manchester United",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-inflexible-fermin-posible-locura-135948034",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T10:22:05.798798",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-31T10:22:05.798801"
-    },
-    {
-      "id": "ba05d48928320d2e",
-      "titulo": "El Aston Villa denuncia a Jamie Carragher por sus \"insultos inaceptables\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/aston-villa-denuncia-jamie-carragher-135949736",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-10-31T10:22:05.797375",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-10-31T10:22:05.797389"
     }
   ]
 }
