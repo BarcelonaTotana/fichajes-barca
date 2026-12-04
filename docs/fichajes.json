@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T16:56:35.090774Z",
-  "total": 393,
+  "actualizado": "2026-12-04T23:39:28.238968Z",
+  "total": 395,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -298,6 +298,84 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "963e266a39b7a970",
+      "titulo": "A pasar por caja: el Zaragoza busca forrarse ante el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/pasar-caja-zaragoza-busca-forrarse-137202310",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-04T23:39:25.494536",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:25.494538"
+    },
+    {
+      "id": "856e961e68268a48",
+      "titulo": "Pochettino pone en peligro los 10 millones que el Barça esperaba ingresar con Vitor Roque",
+      "enlace": "https://www.sport.es/es/noticias/barca/pochettino-pone-peligro-10-millones-137198521",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-04T23:39:25.493636",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:25.493639"
+    },
+    {
+      "id": "3e6d95c133e72150",
+      "titulo": "El Barça traslada su interés a una de las promesas del fútbol chino",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-traslada-interes-promesas-futbol-137199192",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-04T23:39:25.491952",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:25.491955"
+    },
+    {
+      "id": "e6138dcb1eddf2b4",
+      "titulo": "Xavi Espart ya ve la luz de su regreso en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/xavi-espart-ve-luz-regreso-137201715",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-04T23:39:25.491198",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:25.491211"
+    },
+    {
+      "id": "d4da42232004db2a",
+      "titulo": "Deco y el mercado invernal: \"Si no sale nadie, es imposible fichar\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259285/deco2.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-04T19:15:44",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:21.015948"
+    },
+    {
+      "id": "ec9306fa6fa387a0",
+      "titulo": "El Zaragoza-Barça, el primer día de los 1/16 coperos: todos los horarios, confirmados",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259263/zaragoza-barca-primer-dia-1-16-coperos-todos-horarios-confirmados.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-04T18:06:04",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-04T23:39:21.016222"
+    },
     {
       "id": "2d4f3fdddbf7e9ee",
       "titulo": "Los motivos del 'plantón' de Luis Díaz al Barça",
@@ -5354,58 +5432,6 @@
       "fecha": "2026-11-05T05:30:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-05T10:53:57.336924"
-    },
-    {
-      "id": "2066872e20886cbe",
-      "titulo": "Así está la clasificación de máximos goleadores de la Champions League 2026/27: Kylian Mbappé empata a Raphinha en el pichichi",
-      "enlace": "https://www.sport.es/es/noticias/barca/clasificacion-maximos-goleadores-champions-league-136045846",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-04T22:51:30.781926",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-04T22:51:30.781930"
-    },
-    {
-      "id": "c60243ee118f8fbb",
-      "titulo": "Aviso de Flick a Raphinha antes de un nuevo 'palizón' con Brasil",
-      "enlace": "https://www.sport.es/es/noticias/barca/aviso-flick-raphinha-nuevo-palizon-136086757",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-04T22:51:30.780973",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-04T22:51:30.780978"
-    },
-    {
-      "id": "fe2bc3557668e920",
-      "titulo": "La decisión final de Gavi: \"se queda\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/decision-final-gavi-queda-136097100",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-04T22:51:30.779605",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-04T22:51:30.779610"
-    },
-    {
-      "id": "11be5f6312d408f8",
-      "titulo": "Joan Garcia se quita un peso de encima",
-      "enlace": "https://www.sport.es/es/noticias/barca/joan-garcia-quita-peso-136085273",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-04T22:51:30.778766",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-04T22:51:30.778779"
     }
   ]
 }
