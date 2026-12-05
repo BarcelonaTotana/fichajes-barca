@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T13:50:53.188679Z",
-  "total": 388,
+  "actualizado": "2026-12-05T21:43:07.079689Z",
+  "total": 387,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "0914dbd6adab2b42",
+      "titulo": "Lesión Lamine Yamal: comunicado médico del Barça, qué tiene y cuántos partidos se perderá",
+      "enlace": "https://www.sport.es/es/noticias/barca/lesion-lamine-yamal-comunicado-medico-137145845",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-05T21:43:04.629399",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-05T21:43:04.629404"
+    },
+    {
+      "id": "9d64646c2568ff47",
+      "titulo": "Gavi echó la puerta abajo un año y medio después",
+      "enlace": "https://www.sport.es/es/noticias/barca/gavi-echo-puerta-abajo-ano-137226484",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-05T21:43:04.627331",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-05T21:43:04.627344"
+    },
+    {
+      "id": "a84723ea6cc095b8",
+      "titulo": "Ya se conocen los precios del Zaragoza-Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259483/entradas-zaragoza-barca-venta.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-05T14:31:32",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-05T21:43:00.582447"
+    },
     {
       "id": "578ea664721aab8b",
       "titulo": "La gran oportunidad de Adeyemi en el FC Barcelona: \"Si le va bien, puede ser un gran paso para él\"",
@@ -5291,58 +5330,6 @@
       "fecha": "2026-11-05T23:49:50.613913",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-05T23:49:50.613927"
-    },
-    {
-      "id": "680f5f1e5f203b37",
-      "titulo": "Maldini se moja sobre las opciones del Barça en la Champions: \"Por supuestísimo que es candidato\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/maldini-moja-opciones-barca-ganar-champions-136128105",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-05T18:31:50.402710",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T18:31:50.402714"
-    },
-    {
-      "id": "95e150410048b20d",
-      "titulo": "Laporta viajará a Nueva York para rendir homenaje a Johan Cruyff",
-      "enlace": "https://www.sport.es/es/noticias/barca/laporta-viajara-nueva-york-rendir-136125646",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-05T18:31:50.400871",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T18:31:50.400876"
-    },
-    {
-      "id": "5e17d8b0dafd5afc",
-      "titulo": "Joan Garcia, sobre su adaptación al Barça: “Me considero un portero muy completo. Intento ayudar en muchas facetas del juego y estar muy atento para anticipar y evitar posibles ocasiones del rival”",
-      "enlace": "https://www.sport.es/es/noticias/barca/joan-garcia-adaptacion-barca-considero-136129940",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-05T18:31:50.399274",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T18:31:50.399289"
-    },
-    {
-      "id": "3a968a567e4bf465",
-      "titulo": "Paso adelante de Patricio Pacífico",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261105/1004247647/paso-adelante-patricio-pacifico.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-05T18:26:11",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-05T23:49:46.165053"
     }
   ]
 }
