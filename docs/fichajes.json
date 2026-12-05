@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T23:39:28.238968Z",
-  "total": 395,
+  "actualizado": "2026-12-05T04:43:58.966045Z",
+  "total": 397,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -203,6 +203,7 @@
     "ab109c4f2d31ccf8",
     "ac55538c25bf2ff0",
     "ac778d22471e32b6",
+    "ada5a091a8b9eff0",
     "ae11430778915027",
     "af0089361f15efe2",
     "afa752d16314512f",
@@ -298,6 +299,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "ada5a091a8b9eff0",
+      "titulo": "Objetivo del Barça: nueve arriba para presionar al Madrid",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259318/objetivo-nueve-presionar-madrid.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-05T03:45:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-05T04:43:51.437027"
+    },
+    {
+      "id": "a2f4c94ba6ec2684",
+      "titulo": "El Manchester City, a confirmar su reacción en Brentford antes de visitar al Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259235/manchester-city-confirmar-reaccion-brentford-visitar-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-05T02:10:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-05T04:43:51.437521"
+    },
     {
       "id": "963e266a39b7a970",
       "titulo": "A pasar por caja: el Zaragoza busca forrarse ante el Barça",
