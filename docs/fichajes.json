@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T10:58:34.866933Z",
-  "total": 387,
+  "actualizado": "2026-12-06T19:08:54.911810Z",
+  "total": 381,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "8f77f9532a0a6bbb",
+      "titulo": "Marc Bernal, novedad en el entrenamiento del Barça y Cancelo, sin lesión",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259858/marc-bernal-novedad-entrenamiento-barca-cancelo-lesion.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T13:21:35",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-06T19:08:45.973675"
+    },
+    {
+      "id": "2aede50194071683",
+      "titulo": "Pedri, diez días de baja como mínimo, se pierde el Barça-City",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259851/pedri-diez-dias-baja-minimo-pierde-barca-city.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T12:37:42",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-06T19:08:45.973886"
+    },
     {
       "id": "cd7ad5dc8f801bf8",
       "titulo": "González Fuertes, sobre el posible penalti a Adeyemi: \"El golpeo es en el pecho\"",
@@ -5226,110 +5252,6 @@
       "fecha": "2026-11-06T23:23:18.780291",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-06T23:23:18.780300"
-    },
-    {
-      "id": "c5b93d48d807b8cb",
-      "titulo": "El Barça crea la Gala Blaugrana Solidaria, la nueva iniciativa social anual para apoyar a los más desfavorecidos",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-club-136171059",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-06T18:25:17.562804",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T18:25:17.562807"
-    },
-    {
-      "id": "d32b24fd4052e23c",
-      "titulo": "Alejandro Balde (23 años): “Mi madre me llevaba a los partidos en metro, nos hemos recorrido Barcelona en transporte público para ir a tantos campos... Mi padre era el que tenía coche, pero estaba trabajando siempre”",
-      "enlace": "https://www.sport.es/es/noticias/barca/alejandro-balde-23-anos-madre-136161258",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-06T18:25:17.561827",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T18:25:17.561831"
-    },
-    {
-      "id": "3bc30f746f0d6ae8",
-      "titulo": "Robert Moreno desvela lo que le pedía Iniesta en el Barça: \"Me pedían videos para encontrar espacios\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/robert-moreno-desvela-le-pedia-136178049",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-06T18:25:17.559242",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T18:25:17.559254"
-    },
-    {
-      "id": "6378c6a5e16480a4",
-      "titulo": "El Barça y la Fundació organizan su primera gala solidaria",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261106/1004247990/barca-fundacio-organizan-primera-gala-solidaria.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-06T16:01:53",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-06T18:25:12.646465"
-    },
-    {
-      "id": "f8998040e0b8423f",
-      "titulo": "Araujo sigue coleccionando premios en el Liverpool",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261106/1004247909/araujo-sigue-coleccionando-premios-liverpool.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T12:26:01",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-06T18:25:12.646895"
-    },
-    {
-      "id": "1bb5d119c6d462a9",
-      "titulo": "Cuenta atrás para Balde en el Barça: el casting final para su salida",
-      "enlace": "https://www.sport.es/es/noticias/barca/cuenta-balde-barca-casting-final-136148523",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T11:36:00.011472",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:36:00.011476"
-    },
-    {
-      "id": "769522066ea8fda2",
-      "titulo": "Laporta, invitado especial en el nuevo estreno de Carles Sans",
-      "enlace": "https://www.sport.es/es/noticias/barca/laporta-invitado-especial-nuevo-estreno-136154626",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-06T11:36:00.009437",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:36:00.009442"
-    },
-    {
-      "id": "4c4d54c07c9de6c2",
-      "titulo": "La decisión de futuro de Abde: ni Barça, ni PSG",
-      "enlace": "https://www.sport.es/es/noticias/barca/decision-futuro-abde-barca-psg-136156569",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-06T11:36:00.008043",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:36:00.008055"
     }
   ]
 }
