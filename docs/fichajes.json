@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T21:43:07.079689Z",
+  "actualizado": "2026-12-06T02:48:30.870511Z",
   "total": 387,
   "cerradas": [
     "alejandro balde",
@@ -300,6 +300,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "146afd192093b242",
+      "titulo": "El Barça se da un respiro antes del City y se reinventa sin Lamine",
+      "enlace": "https://www.sport.es/es/noticias/barca/cronica-barca-celta-liga-camp-nou-flick-rodri-137224936",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "avanzado",
+      "fecha": "2026-12-06T02:48:28.355681",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-06T02:48:28.355683"
+    },
+    {
+      "id": "604a075240d5581c",
+      "titulo": "Raphinha se exhibe ante el Celta y ya suma 100 goles con el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/raphinha-exhibe-celta-suma-100-137227958",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T02:48:28.354523",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-06T02:48:28.354536"
+    },
+    {
+      "id": "3b14e117583998f7",
+      "titulo": "La banda funciona",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259656/banda-funciona.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-05T22:06:52",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-06T02:48:24.642092"
+    },
     {
       "id": "0914dbd6adab2b42",
       "titulo": "Lesión Lamine Yamal: comunicado médico del Barça, qué tiene y cuántos partidos se perderá",
@@ -3473,6 +3512,19 @@
       "visto_por_primera_vez": "2026-11-17T10:51:15.408036"
     },
     {
+      "id": "e579455afbabfdd2",
+      "titulo": "Barcelona descarta la salida de Hamza Abdelkarim: Flick seguirá contando con el joven egipcio",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFNxVC01WnlrY09oMTVHOHVrR28zVGpNMHdWdEN5end3WDgyblZZdTlxNTMxdTZpalJ1dlljMHZUN1g0UlltSWFxQjVZS2ctYVc2dm5ucENYYzFVSldybFRZMGVtbllheE41bWdWSk1yZ2RzdzVXMkFQQ1V2OTdEVmZoRVZPaFROSG54WC14cGtJUkdOUzNwTnlXVVV4YjZtMG5yQzBZQ0x5b3hDMDc1MHI0bEZ2bUU5dU1Ha09Rd0V6dlYt?oc=5",
+      "medio": "superlider.mx",
+      "tier": 3,
+      "tier_etiqueta": "Verificar",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-11-17T08:00:00",
+      "fuente_feed": "Barça Atlètic",
+      "visto_por_primera_vez": "2026-12-06T02:48:29.858236"
+    },
+    {
       "id": "7dad5b3feaa672a6",
       "titulo": "Colocan a PSG y Juventus tras los pasos de Balde",
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261117/1004251949/colocan-psg-pasos-balde.html",
@@ -5278,58 +5330,6 @@
       "fecha": "2026-11-06T05:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-06T11:35:56.405848"
-    },
-    {
-      "id": "4065d821496c8519",
-      "titulo": "El incomprensible olvido de la UEFA con el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/incomprensible-olvido-uefa-barca-136131706",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-05T23:49:50.620577",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T23:49:50.620582"
-    },
-    {
-      "id": "8d4fbfdf34b286e0",
-      "titulo": "Pedri (23 años): “Yo estaba en la barra sirviendo bebidas, ese era mi trabajo, mi padre venía con prisa y me iba cantando los pedidos que yo tenía que servir. Mi carrera en la Tasca Fernando terminó después de una sola noche, puse todo lo que tenía en el fútbol”",
-      "enlace": "https://www.sport.es/es/noticias/barca/pedri-23-anos-barra-sirviendo-136135663",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-05T23:49:50.618873",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T23:49:50.618878"
-    },
-    {
-      "id": "1b7a7ea983219e5d",
-      "titulo": "El Barça quiere prolongar su idilio con el Metropolitano",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-quiere-prolongar-idilio-metropolitano-136024357",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-05T23:49:50.615661",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T23:49:50.615666"
-    },
-    {
-      "id": "187e89d05c3ce4e7",
-      "titulo": "El Barça amplía sus vías para fichar en enero",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-amplia-vias-fichar-enero-136108098",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-05T23:49:50.613913",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-05T23:49:50.613927"
     }
   ]
 }
