@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T02:48:30.870511Z",
+  "actualizado": "2026-12-06T10:58:34.866933Z",
   "total": 387,
   "cerradas": [
     "alejandro balde",
@@ -300,6 +300,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "cd7ad5dc8f801bf8",
+      "titulo": "González Fuertes, sobre el posible penalti a Adeyemi: \"El golpeo es en el pecho\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/gonzalez-fuertes-posible-penalti-adeyemi-137230936",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T10:58:32.412725",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-06T10:58:32.412727"
+    },
+    {
+      "id": "aa153e1fd48089d1",
+      "titulo": "Más rápido que Usain Bolt: los registros de velocidad de Karim Adeyemi",
+      "enlace": "https://www.sport.es/es/noticias/barca/rapido-usain-bolt-registros-velocidad-137231347",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T10:58:32.412097",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-06T10:58:32.412113"
+    },
+    {
+      "id": "e5a2ca22c8d114dd",
+      "titulo": "Rodri, la extensión de Flick en el césped",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259749/rodri-extension-flick-cesped.html",
+      "medio": "mundodeportivo.com",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T07:38:40",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-06T10:58:27.833125"
+    },
     {
       "id": "146afd192093b242",
       "titulo": "El Barça se da un respiro antes del City y se reinventa sin Lamine",
@@ -5291,45 +5330,6 @@
       "fecha": "2026-11-06T11:36:00.008043",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-06T11:36:00.008055"
-    },
-    {
-      "id": "457e2a9839755e6a",
-      "titulo": "El legado de Raphinha",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261106/1004247786/legado-raphinha.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:35:56.403889"
-    },
-    {
-      "id": "6f59c84edfa1eac9",
-      "titulo": "Raphinha alucina consigo mismo",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261106/1004247767/raphinha-alucina.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:35:56.404503"
-    },
-    {
-      "id": "aa21d86cc3d654c9",
-      "titulo": "Tras Raphinha, el Barça tiene tres renovaciones más a punto de caramelo",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261106/1004247784/raphinha-barca-tres-renovaciones-punto-caramelo.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T05:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-06T11:35:56.405848"
     }
   ]
 }
