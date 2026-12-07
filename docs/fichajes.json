@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T19:08:54.911810Z",
-  "total": 381,
+  "actualizado": "2026-12-07T01:10:56.328681Z",
+  "total": 376,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "2dbf4b720ffa6208",
+      "titulo": "Raphinha, en el club de los 23 goleadores centenarios del Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259930/raphinha-club-23-goeladores-centenarios-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-06T23:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-07T01:10:50.182520"
+    },
     {
       "id": "8f77f9532a0a6bbb",
       "titulo": "Marc Bernal, novedad en el entrenamiento del Barça y Cancelo, sin lesión",
@@ -5174,84 +5187,6 @@
       "fecha": "2026-11-07T03:55:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-07T09:57:49.878893"
-    },
-    {
-      "id": "63eb6c28cdcf5d01",
-      "titulo": "Alineaciones probables del Atlético de Madrid - Barça para la jornada 12 de LaLiga EA Sports",
-      "enlace": "https://www.sport.es/es/noticias/barca/alineaciones-probables-atletico-madrid-barca-136125471",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T23:23:18.790100",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.790105"
-    },
-    {
-      "id": "8f9d101f9e194552",
-      "titulo": "El compromiso de Lamine Yamal con el Barça que solo el Real Madrid ha podido evitar",
-      "enlace": "https://www.sport.es/es/noticias/barca/compromiso-lamine-yamal-barca-real-madrid-atletico-metropolitano-136138028",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-06T23:23:18.788746",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.788751"
-    },
-    {
-      "id": "345ae9fcc2bf1418",
-      "titulo": "Julián Álvarez y la intrahistoria de un fichaje frustrado por el Barça que todavía inquieta al Atlético",
-      "enlace": "https://www.sport.es/es/noticias/barca/julian-alvarez-intrahistoria-fichaje-frustrado-136165049",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-06T23:23:18.787707",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.787712"
-    },
-    {
-      "id": "2d52e1cc83c4e10c",
-      "titulo": "El Barça, atento a las gangas de enero: siete centrales que pueden estar en el mercado",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-atento-gangas-enero-siete-136149850",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-06T23:23:18.784341",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.784345"
-    },
-    {
-      "id": "e782389e796629b0",
-      "titulo": "Las condiciones del Barça para fichar en enero",
-      "enlace": "https://www.sport.es/es/noticias/barca/condiciones-barca-fichar-enero-136163021",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-06T23:23:18.782922",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.782928"
-    },
-    {
-      "id": "d0a5f9c127f365b3",
-      "titulo": "Descartan un trueque Balde-Hincapié: \"No está en venta\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/descartan-trueque-balde-hincapie-venta-136182701",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-06T23:23:18.780291",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-06T23:23:18.780300"
     }
   ]
 }
