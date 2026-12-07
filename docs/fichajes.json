@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T01:10:56.328681Z",
-  "total": 376,
+  "actualizado": "2026-12-07T09:54:51.259417Z",
+  "total": 379,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,97 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "9ad8573898a00ba0",
+      "titulo": "Deco tiene prácticamente decidido no fichar en invierno",
+      "enlace": "https://www.sport.es/es/noticias/barca/deco-practicamente-decidido-fichar-invierno-137234443",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T09:54:48.699035",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:48.699039"
+    },
+    {
+      "id": "7cdf2e15224ba6ca",
+      "titulo": "El sorprendente lateral que entra en la lista de Barça para reforzar al equipo",
+      "enlace": "https://www.sport.es/es/noticias/barca/sorprendente-lateral-entra-lista-barca-137252733",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T09:54:48.697121",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:48.697125"
+    },
+    {
+      "id": "ff90a766a124eb73",
+      "titulo": "El futuro de Balde en el Barça se calentará en enero",
+      "enlace": "https://www.sport.es/es/noticias/barca/futuro-balde-barca-calentara-enero-137253140",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-07T09:54:48.695591",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:48.695595"
+    },
+    {
+      "id": "f71f912e7d15440c",
+      "titulo": "El Barça responde a Mourinho con datos",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-responde-mourinho-datos-137252695",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T09:54:48.694152",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:48.694157"
+    },
+    {
+      "id": "72638fe48478f1e5",
+      "titulo": "Kochen se sale en Dinamarca: “¿Lo habéis visto, Barça?”",
+      "enlace": "https://www.sport.es/es/noticias/barca/kochen-sale-dinamarca-habeis-visto-137254170",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "oficial",
+      "fecha": "2026-12-07T09:54:48.692067",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:48.692081"
+    },
+    {
+      "id": "14fc86433aecf098",
+      "titulo": "El City se ha gastado 1000 millones más en fichajes que el Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259969/city-gastado-1000-millones-fichajes-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:44.625543"
+    },
+    {
+      "id": "6a30396c46f56f99",
+      "titulo": "Cuatro jugadores del Barça, contra su pasado",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260040/cuatro-jugadores-barca-pasado.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-07T05:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-07T09:54:44.626901"
+    },
     {
       "id": "2dbf4b720ffa6208",
       "titulo": "Raphinha, en el club de los 23 goleadores centenarios del Barça",
@@ -5135,58 +5226,6 @@
       "fecha": "2026-11-07T09:57:53.590336",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-07T09:57:53.590348"
-    },
-    {
-      "id": "7b6e6943048b46ec",
-      "titulo": "Lukeba sueña con el Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248172/lukeba-suena-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T08:14:25",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:49.877422"
-    },
-    {
-      "id": "57abbd0daa200409",
-      "titulo": "El ilusionante arranque del Barça Atlètic: mejor líder de Segunda RFEF",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248054/barca-atletic-mejor-lider-primer-cuarto-curso.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-07T07:29:33",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:49.877818"
-    },
-    {
-      "id": "a928dfa97c832351",
-      "titulo": "Aprender de la tragedia",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004247878/aprender-tragedia.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T04:10:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:49.878610"
-    },
-    {
-      "id": "aef35006dc40820a",
-      "titulo": "Fuera dudas",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248077/fuera-dudas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T03:55:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:49.878893"
     }
   ]
 }
