@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T09:54:51.259417Z",
-  "total": 379,
+  "actualizado": "2026-12-07T23:36:29.397705Z",
+  "total": 372,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "74934b494748235d",
+      "titulo": "Barça y City pelean por los octavos: así está la clasificación",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-city-pelean-octavos-clasificacion-137273283",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T23:36:26.893972",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-07T23:36:26.893981"
+    },
+    {
+      "id": "4602b05cc4e40d41",
+      "titulo": "Jordi Cruyff: \"¿Ter Stegen? Sí, queremos que continúe pero ya se verá\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260324/jordi-cruyff-ter-stegen-queremos-continue.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T19:26:46",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-07T23:36:23.492499"
+    },
+    {
+      "id": "400f63c8522bb5b2",
+      "titulo": "'Barça Team': El líder se escapa, crecen las dudas sobre Mourinho, ¿qué nombres suenan?",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260168/barca-team-lider-escapa-crisis-madridista-champions-altos-vuelos.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-07T17:29:51",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-07T23:36:23.492962"
+    },
     {
       "id": "9ad8573898a00ba0",
       "titulo": "Deco tiene prácticamente decidido no fichar en invierno",
@@ -5096,136 +5135,6 @@
       "fecha": "2026-11-08T04:20:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-08T09:33:53.140693"
-    },
-    {
-      "id": "f63626abf9c0446b",
-      "titulo": "La máquina goleadora de Flick pone a prueba la defensa de Simeone",
-      "enlace": "https://www.sport.es/es/noticias/barca/maquina-goleadora-flick-pone-prueba-136091325",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T20:17:11.903918",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T20:17:11.903932"
-    },
-    {
-      "id": "7d9b4cdd974bd583",
-      "titulo": "La Premier League pone sus ojos en Ebrima Tunkara",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248341/premier-league-pone-ojos-ebrima-tunkara.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-07T17:14:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T20:17:07.876071"
-    },
-    {
-      "id": "d801cfeac958bb57",
-      "titulo": "Hansi Flick mantiene las incógnitas en el lateral derecho y el pivote del Barça: \"Lo consultaré con la almohada\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/hansi-flick-mantiene-incognitas-lateral-derecho-pivote-barcelona-atletico-madrid-metropolitano-liga-136195491",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T16:12:55.047847",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T16:12:55.047852"
-    },
-    {
-      "id": "d270f68ebf664229",
-      "titulo": "La fecha del regreso de Rodri: convencido que jugará contra el Manchester City",
-      "enlace": "https://www.sport.es/es/noticias/barca/fecha-regreso-rodri-convencido-jugara-136176192",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T16:12:55.045427",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T16:12:55.045440"
-    },
-    {
-      "id": "f071110c79e06255",
-      "titulo": "Flick llega al Metropolitano con dos refuerzos y una incógnita en el once",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248286/flick-llega-metropolitano-dos-refuerzos-incognita-once.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T13:52:09",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-07T16:12:49.420718"
-    },
-    {
-      "id": "bcb2bc3cc22a172c",
-      "titulo": "Las claves del fichaje de JJ Gabriel por el Real Madrid que descolocó al Barça: 15 millones y el factor Bellingham",
-      "enlace": "https://www.sport.es/es/noticias/barca/claves-fichaje-jj-gabriel-real-136154172",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-07T09:57:53.601524",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:53.601528"
-    },
-    {
-      "id": "596f61244ffb6927",
-      "titulo": "Sobrecarga total en la columna vertebral del Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/sobrecarga-total-columna-vertebral-barca-136090301",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-07T09:57:53.600293",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:53.600297"
-    },
-    {
-      "id": "6a109659646aadfc",
-      "titulo": "El gran sueño de Lukeba es fichar por el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/gran-sueno-lukeba-fichar-barca-136170156",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-07T09:57:53.598802",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:53.598806"
-    },
-    {
-      "id": "4cea4ab3df7f58da",
-      "titulo": "Una vecina de Rocafonda, sobre Lamine Yamal: \"Tiene un año menos que yo y está ganando mucho dinero. A mí me gustaría tener una vida tranquila, tener un trabajo estable, y económicamente estar bien\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/vecina-lamine-yamal-rocafonda-dinero-barrio-135317921",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-07T09:57:53.591687",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:53.591692"
-    },
-    {
-      "id": "8acccfcfff28d044",
-      "titulo": "Pau Cubarsí (19 años): \"Tengo muy en cuenta los valores que me han enseñado en casa: ser yo mismo, tener los pies en la tierra y sobre todo ser una buena persona. Quien mejor resume toda esta serie de ideales es mi padre\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/pau-cubarsi-23-anos-cuenta-136160177",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-07T09:57:53.590336",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-07T09:57:53.590348"
     }
   ]
 }
