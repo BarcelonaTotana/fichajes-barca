@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T08:33:51.799966Z",
-  "total": 379,
+  "actualizado": "2026-12-08T20:50:25.047534Z",
+  "total": 376,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "ebd16227b75cef63",
+      "titulo": "Gvardiol y Haaland, dos deseos del Barça en el escaparate del Camp Nou",
+      "enlace": "https://www.sport.es/es/noticias/barca/gvardiol-haaland-deseos-barca-escaparate-137293608",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T20:50:22.510998",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T20:50:22.511002"
+    },
+    {
+      "id": "059bd2abd7f5c8b6",
+      "titulo": "Dónde ver el Barcelona - Manchester City de la Champions League hoy por TV, en directo y online",
+      "enlace": "https://www.sport.es/es/noticias/barca/donde-ver-barcelona-manchester-city-champions-league-tv-directo-137292908",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T20:50:22.509809",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T20:50:22.509813"
+    },
+    {
+      "id": "342b874c3d5abc8b",
+      "titulo": "Esta es la alineación del Barcelona ante el City",
+      "enlace": "https://www.sport.es/es/noticias/barca/alineacion-barcelona-city-137292142",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T20:50:22.508819",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T20:50:22.508834"
+    },
+    {
+      "id": "1e7be4eb33395006",
+      "titulo": "Confirmado el once del Barça con el plan que tenía Flick",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260652/confirmado-once-barca-plan-tenia-flick.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T18:44:36",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T20:50:18.111006"
+    },
+    {
+      "id": "a962d2782c30bd67",
+      "titulo": "La Roma reactiva su interés por Balde y ya tiene presupuesto para abordar su fichaje",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260525/roma-reactiva-interes-balde-presupuesto-abordar-fichaje.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T11:28:06",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T20:50:18.111751"
+    },
     {
       "id": "5027d7f69c776352",
       "titulo": "La batalla por el balón marca el Barça-Manchester City",
@@ -5122,110 +5187,6 @@
       "fecha": "2026-11-08T23:59:46.657307",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-08T23:59:46.657320"
-    },
-    {
-      "id": "a95c60acb87fdde3",
-      "titulo": "Esta es la alineación del Barça contra el Atlético en el Metropolitano",
-      "enlace": "https://www.sport.es/es/noticias/barca/alineacion-barca-atletico-metropolitano-136228792",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-08T20:36:17.722663",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T20:36:17.722665"
-    },
-    {
-      "id": "8b0e1ff26d648012",
-      "titulo": "Flick explica por qué no juega De Jong ante el Atlético de Madrid",
-      "enlace": "https://www.sport.es/es/noticias/barca/flick-explica-juega-jong-atletico-136231258",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T20:36:17.721687",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T20:36:17.721704"
-    },
-    {
-      "id": "79d98e4c3e4d7906",
-      "titulo": "La afición del Barça entra en el Metropolitano al grito de \"Julián es culé\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248767/aficion-barca-entra-metropolitano-grito-julian-cule.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T19:55:43",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T20:36:13.131560"
-    },
-    {
-      "id": "37c4b241ab56ee0a",
-      "titulo": "Laporta y Cerezo zanjan el 'Caso Julián Álvarez'",
-      "enlace": "https://www.sport.es/es/noticias/barca/laporta-cerezo-zanjan-caso-julian-136223295",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T16:17:53.993508",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T16:17:53.993520"
-    },
-    {
-      "id": "06317d93c5b1b825",
-      "titulo": "Laporta pasa página con Julián Álvarez: \"Las relaciones con el Atlético son buenas\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248646/laporta-comida-directivas-cerezo.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T14:04:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T16:17:50.378599"
-    },
-    {
-      "id": "00f4b9dc949acd60",
-      "titulo": "Nuevo nombre como posible refuerzo invernal del Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248632/nuevo-nombre-posible-refuerzo-invernal-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T13:25:03",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T16:17:50.378893"
-    },
-    {
-      "id": "a1b3ec30499f22fb",
-      "titulo": "Horario y dónde ver el Atlético de Madrid - FC Barcelona de LaLiga EA Sports hoy por TV y en directo",
-      "enlace": "https://www.sport.es/es/noticias/barca/horario-ver-atletico-madrid-fc-barcelona-liga-metropolitano-136194782",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T09:33:56.947801",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T09:33:56.947803"
-    },
-    {
-      "id": "e837b5bf09f81713",
-      "titulo": "Lista de convocados del Barça para el partido ante el Atlético de Madrid",
-      "enlace": "https://www.sport.es/es/noticias/barca/lista-convocados-barca-partido-atletico-136217036",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-08T09:33:56.947082",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T09:33:56.947094"
     }
   ]
 }
