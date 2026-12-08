@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T23:36:29.397705Z",
-  "total": 372,
+  "actualizado": "2026-12-08T08:33:51.799966Z",
+  "total": 379,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,136 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "5027d7f69c776352",
+      "titulo": "La batalla por el balón marca el Barça-Manchester City",
+      "enlace": "https://www.sport.es/es/noticias/barca/batalla-balon-marca-barca-manchester-137270139",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-08T08:33:49.331042",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:49.331043"
+    },
+    {
+      "id": "fcb2a7235a0cc80f",
+      "titulo": "Junior Zamorano, el líder de la España sub'17 que derriba la puerta de la élite",
+      "enlace": "https://www.sport.es/es/noticias/barca/junior-zamorano-lider-espana-sub17-137274325",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-08T08:33:49.330434",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:49.330436"
+    },
+    {
+      "id": "c1fa86ddfb513b59",
+      "titulo": "Jordi Cruyff ve a un Barça más maduro: \"Cada temporada da pasos adelante\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/jordi-cruyff-ve-barca-maduro-137275377",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T08:33:49.329484",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:49.329486"
+    },
+    {
+      "id": "0a72ec97659a0c50",
+      "titulo": "¡Balde ya tiene precio para salir del Barça!",
+      "enlace": "https://www.sport.es/es/noticias/barca/balde-precio-salir-barca-137268637",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T08:33:49.328574",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:49.328577"
+    },
+    {
+      "id": "d7b363dfda9d09a0",
+      "titulo": "Flick destapa la costumbre de Gordon en el Newcastle que ha prohibido en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/flick-destapa-costumbre-gordon-newcastle-137277308",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T08:33:49.327588",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:49.327602"
+    },
+    {
+      "id": "3c274e0e24483fe5",
+      "titulo": "Jordi Cruyff elogia a Flick y Raphinha y defiende a De Jong",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260444/jordi-cruyff.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:45.003210"
+    },
+    {
+      "id": "1812ec38b4925132",
+      "titulo": "Jordi Cruyff, claro con Baas, Bisiwu, Nijstad y Ter Stegen",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260443/jordi-cruyff-claro-baas-bisiwu-nijstad-ter-stegen.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:45.003402"
+    },
+    {
+      "id": "4783bb2606fe0f39",
+      "titulo": "Jordi Cruyff: \"Era el momento de fichar por el Ajax; seguí mi intuición\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260442/jordi-cruyff.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:45.003566"
+    },
+    {
+      "id": "406f188129034e11",
+      "titulo": "Barça-Manchester City: Duelo de killers por el top-8",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260375/barca-manchester-city-duelo-killers-top-8.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:45.004065"
+    },
+    {
+      "id": "f2e30ebc040521d4",
+      "titulo": "Tirando la toalla",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260183/tirando-toalla.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-08T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-08T08:33:45.004419"
+    },
     {
       "id": "74934b494748235d",
       "titulo": "Barça y City pelean por los octavos: así está la clasificación",
@@ -5096,45 +5226,6 @@
       "fecha": "2026-11-08T09:33:56.947082",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-08T09:33:56.947094"
-    },
-    {
-      "id": "351ed803796286c8",
-      "titulo": "El sueño imposible de Fabián Ruiz",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248439/sueno-imposible-fabian-ruiz.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T09:33:53.139977"
-    },
-    {
-      "id": "2b0bbe83060e1e6a",
-      "titulo": "Otra gran reválida y liderato en juego para el Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248466/gran-revalida-liderato-juego-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T05:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T09:33:53.140393"
-    },
-    {
-      "id": "3800cd802d8a0e09",
-      "titulo": "O capitão",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261108/1004248307/capitao.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T04:20:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-08T09:33:53.140693"
     }
   ]
 }
