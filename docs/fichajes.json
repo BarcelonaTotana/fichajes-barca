@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T05:19:16.549814Z",
-  "total": 380,
+  "actualizado": "2026-12-09T19:08:16.924904Z",
+  "total": 373,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "48520d0f131f8673",
+      "titulo": "Miguel Ángel Moyá, sobre Ter Stegen: \"Es el mejor portero con el juego de pies, no hay ninguno mejor que él. Si no hubiera sufrido esa lesión grave, seguiría siendo titular indiscutible en el Barça\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/miguel-angel-moya-ter-stegen-137328073",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T19:08:14.473356",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T19:08:14.473370"
+    },
+    {
+      "id": "142bb86232ed96b5",
+      "titulo": "Insisten: la Juve piensa en Balde",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004261062/insisten-juve-piensa-balde.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T16:38:51",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-09T19:08:11.160354"
+    },
+    {
+      "id": "0e3acd3426d1b99c",
+      "titulo": "El Barça se une hoy en la primera Gala Blaugrana Solidaria",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260889/barca-une-hoy-primera-gala-blaugrana-solidaria.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T10:14:55",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-09T19:08:11.160881"
+    },
     {
       "id": "7c7b1bc75760030e",
       "titulo": "Fermín: Kilómetros de un centrocampista; goles de un delantero",
@@ -5109,136 +5148,6 @@
       "fecha": "2026-11-10T00:05:52.180198",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-10T00:05:52.180206"
-    },
-    {
-      "id": "91330a544285d3a0",
-      "titulo": "Tah vuelve a aparecer en el horizonte del Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249186/tah-vuelve-aparecer-horizonte-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T18:42:42",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:48.301462"
-    },
-    {
-      "id": "e0c8a2d5009baacf",
-      "titulo": "Fermín dobla en cifras a un Bellingham de cine",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249146/fermin-dobla-cifras-bellingham-cine.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T18:03:35",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:48.302034"
-    },
-    {
-      "id": "eca901467029c48c",
-      "titulo": "El Barça arrasa en el palmarés de los premios Golden Boy: 5 jugadores lo han ganado desde 2003",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249157/barca-arrasa-palmares-premios-golden-boy.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T17:35:24",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:48.302239"
-    },
-    {
-      "id": "f3880164eade40b5",
-      "titulo": "El Barça arrasa en el palmarés de los premios Golden Boy: cinco jugadores lo han ganado desde su creación en 2003",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249157/barca-arrasa-palmares-premios-golden-boy.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T17:35:24",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T15:33:50.688825"
-    },
-    {
-      "id": "b7c50e0945d5350c",
-      "titulo": "Miri, tío de Fermín López: \"Cuando se fue al Barça, sus padres iban a visitarlo cada 20 días, iban en coche desde Huelva hasta Barcelona, ha sido un sacrificio bastante grande\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/miri-tio-fermin-lopez-barca-136247375",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T15:58:33.299915",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-09T15:58:33.299919"
-    },
-    {
-      "id": "626e58a8313fd76b",
-      "titulo": "El padre de Nijstad rompe su silencio sobre el interés del Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/padre-nijstad-rompe-silencio-interes-136253067",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T15:58:33.297973",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-09T15:58:33.297978"
-    },
-    {
-      "id": "eab5c3b3ea788712",
-      "titulo": "Oficial: Pau Cubarsí es el Golden Boy 2026",
-      "enlace": "https://www.sport.es/es/noticias/barca/oficial-pau-cubarsi-golden-boy-136250023",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-09T15:58:33.296843",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-09T15:58:33.296856"
-    },
-    {
-      "id": "a81e7cfa61c01a99",
-      "titulo": "Joan Laporta, elegido mejor presidente",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249123/joan-laporta-elegido-mejor-presidente.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T15:50:24",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:48.302650"
-    },
-    {
-      "id": "6389b98a77603218",
-      "titulo": "Oficial: Cubarsí, Golden Boy 2026",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249074/oficial-cubarsi-golden-boy-2026.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-09T15:40:05",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:48.303005"
-    },
-    {
-      "id": "878d8fd119f94d1e",
-      "titulo": "El nuevo Frenkie de Jong vale por cuatro",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004248979/nuevo-frenkie-jong-vale-cuatro.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-09T10:36:55",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-09T15:58:28.998833"
     }
   ]
 }
