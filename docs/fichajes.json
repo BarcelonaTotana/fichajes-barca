@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T20:50:25.047534Z",
-  "total": 376,
+  "actualizado": "2026-12-09T05:19:16.549814Z",
+  "total": 380,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "7c7b1bc75760030e",
+      "titulo": "Fermín: Kilómetros de un centrocampista; goles de un delantero",
+      "enlace": "https://www.sport.es/es/noticias/barca/fermin-kilometros-centrocampista-goles-delantero-137296663",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T05:19:14.093926",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T05:19:14.093930"
+    },
+    {
+      "id": "dfc13173586a8160",
+      "titulo": "Haaland firma su primer gol en el Spotify Camp Nou",
+      "enlace": "https://www.sport.es/es/noticias/barca/haaland-incordio-constante-defensa-barca-137296587",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-09T05:19:14.093347",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T05:19:14.093351"
+    },
+    {
+      "id": "0884f2cb31f5e0fc",
+      "titulo": "Lamine Yamal sorprende a todos con su 'look' y su bolso Hermès Kelly: \"Parece una skin de Fortnite\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-sorprende-look-bolso-137296916",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T05:19:14.091719",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T05:19:14.091723"
+    },
+    {
+      "id": "7efaed180917db68",
+      "titulo": "Hansi Flick: \"La mentalidad ha sido increíble\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/flick-mentalidad-sido-increible-137298255",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T05:19:14.088138",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T05:19:14.088143"
+    },
+    {
+      "id": "6d70bbf33849c220",
+      "titulo": "Raphinha: \"Sé que son números brutales, pero Haaland en cualquier momento te la puede hacer\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/raphinha-son-numeros-brutales-haaland-137298257",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-09T05:19:14.086617",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-09T05:19:14.086627"
+    },
     {
       "id": "ebd16227b75cef63",
       "titulo": "Gvardiol y Haaland, dos deseos del Barça en el escaparate del Camp Nou",
@@ -5174,19 +5239,6 @@
       "fecha": "2026-11-09T10:36:55",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-09T15:58:28.998833"
-    },
-    {
-      "id": "3c55983873f8a84c",
-      "titulo": "Fermín celebra sus 100 partidos en LaLiga con doblete",
-      "enlace": "https://www.sport.es/es/noticias/barca/fermin-celebra-100-partidos-laliga-136232481",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-08T23:59:46.657307",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-08T23:59:46.657320"
     }
   ]
 }
