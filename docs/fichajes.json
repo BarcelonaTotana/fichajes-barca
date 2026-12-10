@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T19:08:16.924904Z",
-  "total": 373,
+  "actualizado": "2026-12-10T08:15:46.964199Z",
+  "total": 376,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -300,6 +300,97 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "cf7320d1165fc987",
+      "titulo": "Laporta reivindica a Gerard Martín y enfría el debate sobre el central",
+      "enlace": "https://www.sport.es/es/noticias/barca/laporta-reivindica-gerard-martin-enfria-137325764",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-10T08:15:44.465886",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:44.465899"
+    },
+    {
+      "id": "dfcbe10d0e4a3535",
+      "titulo": "Lisandro y Schlotterbeck se enfrían",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261113/lisandro-schlotterbeck-enfrian.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-10T05:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.943157"
+    },
+    {
+      "id": "a63c53493f4af850",
+      "titulo": "Problema solventado en el Barça: ya hay defensa fija",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261120/problema-solventado-barca-hay-defensa-fija.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-10T04:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.943436"
+    },
+    {
+      "id": "205dd8c6e21ea959",
+      "titulo": "La primera Gala Blaugrana Solidaria, en imágenes",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004261184/primera-gala-blaugrana-solidaria-imagenes.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T21:11:09",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.944496"
+    },
+    {
+      "id": "87c173d4ed31c188",
+      "titulo": "Emoción y valores en la Gala Blaugrana Solidaria",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004261176/emocion-valores-gala-blaugrana-solidaria.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-09T20:53:34",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.944752"
+    },
+    {
+      "id": "7e1d65682e0425cd",
+      "titulo": "El Barça rectifica y no da el OK a Alves para comparecer en el Auditori 1899",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004261150/barca-da-ok-peticion-dani-alves-comparecer-auditori-1899.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T19:47:36",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.945280"
+    },
+    {
+      "id": "1f90cfa8cfc297e3",
+      "titulo": "Txiki: \"Disfruté del Barça-City como espectador, aunque fue un poco raro\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004261141/txiki-disfrute-barca-city-espectador-poco-raro.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-09T19:17:46",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-10T08:15:39.945572"
+    },
     {
       "id": "48520d0f131f8673",
       "titulo": "Miguel Ángel Moyá, sobre Ter Stegen: \"Es el mejor portero con el juego de pies, no hay ninguno mejor que él. Si no hubiera sufrido esa lesión grave, seguiría siendo titular indiscutible en el Barça\"",
@@ -5096,58 +5187,6 @@
       "fecha": "2026-11-10T08:46:47",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-10T15:33:50.687030"
-    },
-    {
-      "id": "0e94bab84764fdd0",
-      "titulo": "La anécdota del Rodri más humilde: \"Se tiró un colchón ahí en la habitación...\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/divertida-anecdota-rodri-humilde-barcelona-aston-villa-champions-136013694",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-10T07:09:11.450168",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-10T07:09:11.450184"
-    },
-    {
-      "id": "82dd5d7b0f2d3b99",
-      "titulo": "Cambios que cambian",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261110/1004249221/cambios-cambian.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-10T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-10T07:09:07.015700"
-    },
-    {
-      "id": "e08b707e04a76038",
-      "titulo": "La operación central se encalla: el Bayern cierra la puerta a uno de los objetivos de Flick y Deco",
-      "enlace": "https://www.sport.es/es/noticias/barca/operacion-central-encalla-bayern-cierra-136263274",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-10T00:05:52.182149",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:52.182154"
-    },
-    {
-      "id": "8ecfb0a8b71a46dc",
-      "titulo": "El récord del Hansi Flick más intervencionista: ¡Cuatro líneas defensivas en el mismo partido!",
-      "enlace": "https://www.sport.es/es/noticias/barca/record-hansi-flick-intervencionista-cuatro-lineas-defensivas-partido-atletico-madrid-barcelona-liga-136242021",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-10T00:05:52.180198",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-10T00:05:52.180206"
     }
   ]
 }
