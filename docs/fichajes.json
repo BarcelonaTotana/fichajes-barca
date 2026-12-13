@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T08:44:18.449483Z",
-  "total": 369,
+  "actualizado": "2026-12-13T00:37:21.174666Z",
+  "total": 367,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -305,6 +305,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "0975c9875f8dd471",
+      "titulo": "Gerard Martín sigue volando",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262379/gerard-martin-sigue-volando.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-12T22:20:38",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T00:37:14.979508"
+    },
+    {
+      "id": "b53c2ea2a5fdd24b",
+      "titulo": "Noche de dobletes con roles distintos",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262352/noche-dobletes-roles-distintos.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-12T21:06:38",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T00:37:14.979922"
+    },
+    {
+      "id": "3d7e3528e24d876d",
+      "titulo": "Joan Garcia: \"Si seguimos así conseguiremos cosas bonitas\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262328/joan-garcia-seguimos-asi-conseguiremos-cosas-bonitas.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-12T20:45:20",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T00:37:14.980209"
+    },
+    {
+      "id": "ef1fdc776ed1ccfa",
+      "titulo": "Declaración de principios",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262320/declaracion-principios.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-12T19:41:08",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T00:37:14.980881"
+    },
     {
       "id": "2c1e77091e6a5e11",
       "titulo": "Lluís Miró, el entrenador 'maldito' que dirigió al Barça y al Málaga",
@@ -5023,84 +5075,6 @@
       "fecha": "2026-11-13T06:56:27.851832",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-13T06:56:27.851844"
-    },
-    {
-      "id": "037d484fe53f6a43",
-      "titulo": "Balde, el lujo desaprovechado por el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/balde-lujo-desaprovechado-barca-136385314",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-13T00:17:12.646826",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-13T00:17:12.646835"
-    },
-    {
-      "id": "892265bb60161289",
-      "titulo": "Christensen, el regreso silencioso de un líder muy respetado en el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/christensen-regreso-silencioso-lider-respetado-136342527",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-12T19:08:05.712789",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-12T19:08:05.712804"
-    },
-    {
-      "id": "908b6763a8c47f65",
-      "titulo": "El Twente se pone duro con el Barça por Nijstad",
-      "enlace": "https://www.sport.es/es/noticias/barca/twente-pone-duro-barca-nijstad-136355165",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-12T11:39:27.864365",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-12T11:39:27.864367"
-    },
-    {
-      "id": "9ead302d711a9b3d",
-      "titulo": "El Barça ya conoce el precio de Tresoldi",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-conoce-precio-tresoldi-136356036",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-12T11:39:27.863069",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-12T11:39:27.863071"
-    },
-    {
-      "id": "b18e7c1b979d2fde",
-      "titulo": "\"Creo que el Liverpool debería fichar sí o sí a Balde\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/creo-liverpool-deberia-fichar-o-136359440",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-12T11:39:27.862193",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-12T11:39:27.862196"
-    },
-    {
-      "id": "c32b1154c30b7cce",
-      "titulo": "El gran desafío de Kounde: un aniversario con deberes",
-      "enlace": "https://www.sport.es/es/noticias/barca/gran-desafio-kounde-aniversario-deberes-136360245",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-12T11:39:27.861430",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-12T11:39:27.861443"
     }
   ]
 }
