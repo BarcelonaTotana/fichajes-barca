@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T00:37:21.174666Z",
-  "total": 367,
+  "actualizado": "2026-12-13T13:52:00.940730Z",
+  "total": 374,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -305,6 +305,136 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "9254f294dff59989",
+      "titulo": "Laporta detalla las negociaciones por Haaland en 2022: \"Los dos queríamos que viniera al Barça\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/laporta-detalla-negociaciones-haaland-2022-137436112",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T13:51:58.505900",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.505902"
+    },
+    {
+      "id": "5295ae809496a3aa",
+      "titulo": "\"Aunque parezca una estupidez, me alegro de que Hansi Flick tenga la confianza suficiente con él\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/parezca-estupidez-alegro-hansi-flick-137436533",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T13:51:58.505102",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.505104"
+    },
+    {
+      "id": "192930d822eac39b",
+      "titulo": "El Barça, interesado en Rúben Días",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-interesado-ruben-dias-137433204",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-13T13:51:58.504345",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.504347"
+    },
+    {
+      "id": "fd0d66c424ef34a8",
+      "titulo": "Laporta: \"Queremos ganar la Champions a toda costa\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/laporta-queremos-ganar-champions-costa-137436616",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T13:51:58.503841",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.503844"
+    },
+    {
+      "id": "89bd51ed09fdac87",
+      "titulo": "Lamine Yamal (19 años): \"Me encanta lo mucho que un bolso puede darle un toque absolutamente diferente a lo que llevas puesto. Puedes llevar un look muy sencillo y transformarlo del todo con solo un buen bolso\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-19-anos-encanta-137437340",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T13:51:58.502515",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.502518"
+    },
+    {
+      "id": "d3acb214af62f5b0",
+      "titulo": "El doble mensaje de Flick en La Rosaleda",
+      "enlace": "https://www.sport.es/es/noticias/barca/doble-mensaje-flick-rosaleda-137439334",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T13:51:58.501623",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:58.501633"
+    },
+    {
+      "id": "e360d26e3f034c7c",
+      "titulo": "Fichar o no fichar",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262371/fichar-no-fichar.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:53.826286"
+    },
+    {
+      "id": "c5cece61313bee86",
+      "titulo": "Último baile del año en el Johan",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262135/ultimo-baile-ano-johan.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-13T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:53.826552"
+    },
+    {
+      "id": "b5aef240bb8f14ce",
+      "titulo": "Los dos únicos goles de Prosinecki",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20261213/1004262082/dos-unicos-goles-prosinecki.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-13T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:53.826695"
+    },
+    {
+      "id": "0668d112c96e49da",
+      "titulo": "Una media de 4 goles por partido y el récord del Madrid, a tiro",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262406/media-4-goles-partido-record-madrid-totalmente-tiro.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T05:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-13T13:51:53.826928"
+    },
     {
       "id": "0975c9875f8dd471",
       "titulo": "Gerard Martín sigue volando",
@@ -5036,45 +5166,6 @@
       "fecha": "2026-11-13T14:43:38",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-13T15:09:38.279493"
-    },
-    {
-      "id": "ecd089af22dfd12b",
-      "titulo": "Jardel: \"Casi fui al Barcelona\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261113/1004250602/jardel-barcelona.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T12:47:49",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-13T15:09:38.279781"
-    },
-    {
-      "id": "483fb778cb01223d",
-      "titulo": "Sugieren en Brasil ver a otros delanteros por Raphinha",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261113/1004250520/sugieren-brasil-ver-otros-delanteros-raphinha.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T09:20:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-13T15:09:38.280359"
-    },
-    {
-      "id": "9b9d2081af9919e8",
-      "titulo": "Capellas tenía razón con Christensen",
-      "enlace": "https://www.sport.es/es/noticias/barca/capellas-tenia-razon-christensen-136298145",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T06:56:27.851832",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-13T06:56:27.851844"
     }
   ]
 }
