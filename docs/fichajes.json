@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T13:52:00.940730Z",
-  "total": 374,
+  "actualizado": "2026-12-14T04:49:49.591684Z",
+  "total": 371,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -99,6 +99,7 @@
     "3c47891347dd1256",
     "3e1e9d7b56e10b9a",
     "3e2c4f091ab5587f",
+    "3fa9f5d323f9a17d",
     "3fc8e8a0d3a9d421",
     "3fdb04f46647ac40",
     "3fdddeb97e3bd4a4",
@@ -305,6 +306,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "f937c266b9cc30b2",
+      "titulo": "Fermín, a un gol de su récord realizador en el Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262625/fermin-gol-record-realizador-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-14T04:15:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-14T04:49:42.698753"
+    },
+    {
+      "id": "3fa9f5d323f9a17d",
+      "titulo": "Deco mima a Gerard Martín con renovación a la vista",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262588/deco-mima-gerard-martin-renovar.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-14T04:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-14T04:49:42.698969"
+    },
+    {
+      "id": "dbd59484b9e52d88",
+      "titulo": "Lewandowski, Olmo y Eric se reencuentran en Barcelona viendo pádel",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262692/olmo-eric-lewandowski-reencuentran-viendo-padel.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-13T21:34:18",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-14T04:49:42.699504"
+    },
     {
       "id": "9254f294dff59989",
       "titulo": "Laporta detalla las negociaciones por Haaland en 2022: \"Los dos queríamos que viniera al Barça\"",
@@ -5088,84 +5128,6 @@
       "fecha": "2026-11-14T06:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-14T07:59:14.902905"
-    },
-    {
-      "id": "d4ebb77aa0dbc532",
-      "titulo": "Ya a la venta el calendario oficial del Barça 2027",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/secciones/20261114/1004249540/venta-calendario-oficial-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-13T23:15:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-14T01:33:48.934070"
-    },
-    {
-      "id": "9f97e1343186778c",
-      "titulo": "Lío en Inglaterra: el Príncipe Guillermo puso en riesgo a la Corona viajando al Camp Nou para ver el Barça-Aston Villa",
-      "enlace": "https://www.sport.es/es/noticias/barca/lio-inglaterra-principe-guillermo-puso-136420827",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-13T21:25:10.930435",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-13T21:25:10.930439"
-    },
-    {
-      "id": "7342bd040045e148",
-      "titulo": "Eric Garcia juega el partido más solidario junto a la Fundación AVAN",
-      "enlace": "https://www.sport.es/es/noticias/barca/eric-garcia-juega-partido-solidario-136422346",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T21:25:10.928986",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-13T21:25:10.929000"
-    },
-    {
-      "id": "30350e2d62aee234",
-      "titulo": "Vinculan al Barça con un central de futuro de Brasil",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261113/1004250723/vinculan-barca-central-futuro-brasil.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T17:53:46",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-13T21:25:06.697350"
-    },
-    {
-      "id": "bc77d5ee43a87df1",
-      "titulo": "Hamza Andelkarim no se mueve del Barça: su padre responde a los rumores de salida",
-      "enlace": "https://www.sport.es/es/noticias/barca/hamza-andelkarim-mueve-barca-padre-136411242",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-13T15:09:42.892524",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-13T15:09:42.892536"
-    },
-    {
-      "id": "bafaba9407f34277",
-      "titulo": "Hamza no se plantea una salida en enero",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261113/1004250644/hamza-no-plantea-salida-enero.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-13T14:43:38",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-13T15:09:38.279493"
     }
   ]
 }
