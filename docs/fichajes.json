@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T21:44:50.953059Z",
+  "actualizado": "2026-12-15T15:47:10.847262Z",
   "total": 366,
   "cerradas": [
     "alejandro balde",
@@ -307,6 +307,84 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d0d065d5c427f7e6",
+      "titulo": "Bombazo: ¡Lamine ya es el futbolista más valorado del mundo con una cifra nunca vista!",
+      "enlace": "https://www.sport.es/es/noticias/barca/bombazo-lamine-futbolista-valorado-mundo-137508699",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-15T15:47:08.370736",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:08.370740"
+    },
+    {
+      "id": "1036608498da5ec2",
+      "titulo": "El FC Barcelona dispara su valor: 48 millones más con Lamine Yamal y La Masia como protagonistas",
+      "enlace": "https://www.sport.es/es/noticias/barca/fc-barcelona-dispara-48-millones-137516442",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-15T15:47:08.369107",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:08.369120"
+    },
+    {
+      "id": "c6275513967cb2fe",
+      "titulo": "Laporta: \"Es un partido trampa porque el Zaragoza es un equipo de Primera\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263415/laporta-partido-trampa-zaragoza-equipo-primera.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-15T14:41:45",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:03.734711"
+    },
+    {
+      "id": "d502eb08186ee4f8",
+      "titulo": "Raül Sanllehí: \"El 'se queda' de Piqué con Neymar no era un farol\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263310/raul-sanllehi-queda-pique-neymar-no-farol.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-15T11:16:16",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:03.735410"
+    },
+    {
+      "id": "50a29be181eb8d83",
+      "titulo": "\"Guardiola me quería en el City pero quise quedarme en el Barça\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263251/guardiola-me-queria-city-quise-quedarme-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-15T07:55:18",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:03.735993"
+    },
+    {
+      "id": "3477d464207e7e0c",
+      "titulo": "Otro pelotazo comercial del FC Barcelona",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-14T22:11:17",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-15T15:47:03.737032"
+    },
     {
       "id": "55b7c9b4595f4935",
       "titulo": "Pau Cubarsí, Golden Boy 2026: \"Estoy muy orgulloso, me acuerdo sobre todo de mi ídolo, Messi\"",
@@ -4986,84 +5064,6 @@
       "fecha": "2026-11-15T17:23:30.139451",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-15T17:23:30.139464"
-    },
-    {
-      "id": "64d95b06aaad410e",
-      "titulo": "La música que según Mendieta le pondría a Lamine y otros cracks",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261115/1004251201/musica-mendieta-le-pega-lamine-otros-cracks.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-15T11:54:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-15T17:23:25.443159"
-    },
-    {
-      "id": "51c36f61f1503e66",
-      "titulo": "Suben las ofertas por Fermín",
-      "enlace": "https://www.sport.es/es/noticias/barca/suben-ofertas-fermin-136446029",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-15T10:31:11.584167",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-15T10:31:11.584170"
-    },
-    {
-      "id": "98f88837bb5c32ee",
-      "titulo": "Lamine Yamal (19 años): \"Estoy estudiando cocina, la chef va a mi casa por la noche, me hace la comida y mientras voy mirando y aprendiendo, poco a poco\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-estudios-cocina-chef-casa-135362978",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-15T10:31:11.583694",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-15T10:31:11.583705"
-    },
-    {
-      "id": "24e0ddbf0550aa36",
-      "titulo": "Eric Garcia: “Gordon está aprendiendo catalán y haciendo clases, en el vestuario intentamos ponerle las cosas fáciles y ayudarlo un poco con algunas palabras”",
-      "enlace": "https://www.sport.es/es/noticias/barca/eric-garcia-gordon-aprendiendo-catalan-136448698",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-14T23:25:53.832239",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-14T23:25:53.832243"
-    },
-    {
-      "id": "e505dbf475ebb2fd",
-      "titulo": "Pedro Porro solo quiere Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/pedro-porro-quiere-barca-136449322",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-14T23:25:53.830899",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-14T23:25:53.830903"
-    },
-    {
-      "id": "bc5a390a9989dcb9",
-      "titulo": "Álvaro Pescador, ex entrenador de Rodri: \"Lo que más me sorprendió fue que la familia dio como condición para traerlo desde Villanueva de la Cañada a Majadahonda habilitar un espacio donde poder estudiar y hacer las tareas\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/alvaro-pescador-ex-entrenador-rodri-136449782",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-14T23:25:53.830034",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-14T23:25:53.830048"
     }
   ]
 }
