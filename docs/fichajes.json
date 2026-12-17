@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T13:39:27.889366Z",
-  "total": 364,
+  "actualizado": "2026-12-17T18:39:15.024922Z",
+  "total": 363,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,19 @@
   ],
   "noticias": [
     {
+      "id": "1200317cc043178f",
+      "titulo": "La reflexión de Bojan Krkic: \"Hace 20 años no era habitual debutar con el primer equipo tan joven, en breves, será normal debutar a los 15\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/reflexion-bojan-krkic-20-anos-137607998",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-17T18:39:12.563920",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-17T18:39:12.563930"
+    },
+    {
       "id": "8974e15e14f97440",
       "titulo": "Iniesta y Àlex Roca inspiran a 40 jóvenes de la Fundació Barça en una jornada sobre salud mental",
       "enlace": "https://www.sport.es/es/noticias/barca/iniesta-alex-roca-inspiran-40-137584591",
@@ -388,6 +401,19 @@
       "fecha": "2026-12-17T12:22:42",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-17T13:39:21.259133"
+    },
+    {
+      "id": "e3cdaf519463aa50",
+      "titulo": "La Penya Blaugrana el jardín de Chamartín promete \"bañarse en Cibeles\" si el Barça gana la Champions League",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/penyes/20261217/1004264221/penya-blaugrana-chamartin-promete-banarse-cibeles-barca-gana-champions-league.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-17T12:22:42",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-17T18:39:08.056061"
     },
     {
       "id": "ce66af8aa41aba2f",
@@ -5003,45 +5029,6 @@
       "fecha": "2026-11-17T19:37:02.602729",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-17T19:37:02.602741"
-    },
-    {
-      "id": "2058c9f1506872c9",
-      "titulo": "La actualidad del Barça también en vídeo: PSG y Juventus, interesados en Balde",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261117/1004252204/actualidad-barca-video-psg-juventus-interesados-balde.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-17T17:24:34",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-17T19:36:58.800970"
-    },
-    {
-      "id": "e5a9d31914f26709",
-      "titulo": "\"Araujo patea, despeja, intercepta, cabecea, es fantástico\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261117/1004252233/araujo-patea-despeja-intercepta-cabecea.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-17T16:18:26",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-17T19:36:58.801130"
-    },
-    {
-      "id": "181f146e005cb511",
-      "titulo": "Mendes aterriza en Barcelona y se ve con Balde",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261117/1004252118/mendes-aterriza-barcelona-balde-mercado-horizonte.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-17T15:13:06",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-17T19:36:58.801432"
     }
   ]
 }
