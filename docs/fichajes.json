@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T00:29:06.866186Z",
-  "total": 370,
+  "actualizado": "2026-12-17T06:27:27.947995Z",
+  "total": 368,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,19 @@
   ],
   "noticias": [
     {
+      "id": "ce66af8aa41aba2f",
+      "titulo": "¡Todo firmado! Marc Bernal, en el Barça hasta 2031",
+      "enlace": "https://www.sport.es/es/noticias/barca/firmado-marc-bernal-barca-2031-137569367",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "oficial",
+      "fecha": "2026-12-17T06:27:25.376522",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-17T06:27:25.376535"
+    },
+    {
       "id": "02089dea3110727e",
       "titulo": "El Barça exige responsabilidades a la RFEF por el ataque a pedradas contra su autocar en Zaragoza",
       "enlace": "https://www.sport.es/es/noticias/barca/barca-exige-responsabilidades-rfef-ataque-137560180",
@@ -414,6 +427,19 @@
       "fecha": "2026-12-16T13:01:51",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-16T18:20:55.763162"
+    },
+    {
+      "id": "28d47fd2ad5e1f80",
+      "titulo": "Colonial vende la sede de Abertis, filial de ACS, en Barcelona a La Llave de Oro por unos 40 millones",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVVQ0QVFYSld5TE9kNi0tVUZaeGdFUmpRMFdXUW5NdmhGWGRZNDJTTy1IQWZDaUV4MVQxM1pKQU5iSzk2MGpFckN2ZWRpNkI5NmF0eThHSzNYVzNETDV4eU5UU3EyVzdjMi1KNTd5Y0lNZy1QOWd5ZnA5MGZnY01FWUk5YVRfMHU4bHkxNzBzM0ZCN1lhX2JVR2RieWtubVhtMGtuT2sxSHpQSUtabG00RVlKUVlOdFk0TU9RNXJwOFFicDhOLUJNeUZQRDJaVi1KV0hPbTJaX0dvbXFrS1N2MEdtdWxISHZrSGVESml30gHzAUFVX3lxTE5XY1dZd01JM0xwLWUxeXVqNEstRm00OFhnQVRuLXpLTnU2VVBHRE01Sk96SHFibFZ1aUg4UEtEU3FWY1FBTUo5SkEtdjJ1RUFMWTVHWXFPdXFpWUFyMnc0QzJ6dkE5NzdtcU1RS2h6WTU1bC1lV2pjQTBoT0g0cHdNNG5jSy1xbkVscWd2eDNHM1dzYjJuc19IMHc5N0lNeVhZUkNHakI2WDgySy1ORTNoYlgzYllRd1BPdmQ2WlJkOGlwSVNsa3NFVjk1MFBJVmQzWmhYeU9RU0w0UmFVNTRqNm94WXROUHdVZy1kS2ZRNmZVQQ?oc=5",
+      "medio": "Radio Intereconomía",
+      "tier": 3,
+      "tier_etiqueta": "Verificar",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-16T10:58:32",
+      "fuente_feed": "Barça Atlètic",
+      "visto_por_primera_vez": "2026-12-17T06:27:26.931384"
     },
     {
       "id": "7d6749c50f591b49",
@@ -5068,58 +5094,6 @@
       "fecha": "2026-11-17T07:14:46",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-17T19:36:58.802552"
-    },
-    {
-      "id": "b2782595d0b6f341",
-      "titulo": "Recta final con las renovaciones de Bernal y Fariñas",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261117/1004251927/recta-final-renovaciones-bernal-farinas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-17T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-17T10:51:11.594145"
-    },
-    {
-      "id": "61c04146c488e698",
-      "titulo": "Santi Cazorla, sobre Frenkie de Jong: \"Siempre le ha costado tener regularidad pero el Barça lo necesita\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/santi-cazorla-frenkie-jong-le-136514838",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-17T02:18:28.103708",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-17T02:18:28.103711"
-    },
-    {
-      "id": "67ef6bc71c47430d",
-      "titulo": "Marc Bernal (19 años), sobre su vida en Berga, su pueblo natal: \"Si los llevo a cenar a un restaurante al que quiero ir, pues sí pago, pero si vamos a tomar el café, cada uno se paga lo suyo\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/marc-bernal-19-anos-vida-136517175",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-17T02:18:28.102216",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-17T02:18:28.102219"
-    },
-    {
-      "id": "991263ed4ae32a65",
-      "titulo": "Pedro Porro, descartado para el Barça en invierno",
-      "enlace": "https://www.sport.es/es/noticias/barca/pedro-porro-descartado-barca-invierno-136514670",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-17T02:18:28.101125",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-17T02:18:28.101136"
     }
   ]
 }
