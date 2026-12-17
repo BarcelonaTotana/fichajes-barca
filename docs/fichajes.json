@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T18:39:15.024922Z",
-  "total": 363,
+  "actualizado": "2026-12-17T22:29:29.419065Z",
+  "total": 364,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -244,6 +244,7 @@
     "c7af98a5293e1671",
     "c9365068ea68e649",
     "c9b052bcb9c3d09b",
+    "ca294663129f834d",
     "ca774448b957d12b",
     "caba8813c4b0105a",
     "cac05335a65c21aa",
@@ -311,6 +312,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "5a389b6caa9ed6a8",
+      "titulo": "Impacto Adeyemi en el Barça: el sigiloso gran golpe de mercado de Deco y Mendes",
+      "enlace": "https://www.sport.es/es/noticias/barca/impacto-adeyemi-barca-sigiloso-gran-137523175",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-17T22:29:26.437386",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-17T22:29:26.437389"
+    },
+    {
+      "id": "ca294663129f834d",
+      "titulo": "Andrés Iniesta (42 años): \"Me gusta y me encanta Pedri, pero me gusta mucho Fermín, Dani Olmo, el mismo Gavi. Más allá de decir este jugador u otro, es decir que tienen lo mejor\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/andres-iniesta-42-anos-gusta-137614295",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-17T22:29:26.435664",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-17T22:29:26.435675"
+    },
     {
       "id": "1200317cc043178f",
       "titulo": "La reflexión de Bojan Krkic: \"Hace 20 años no era habitual debutar con el primer equipo tan joven, en breves, será normal debutar a los 15\"",
@@ -5016,19 +5043,6 @@
       "fecha": "2026-11-17T23:02:19",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-18T01:51:29.304833"
-    },
-    {
-      "id": "f11f7418301c12e5",
-      "titulo": "El algodón africano de Benín se prepara para vestir al Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/algodon-africano-benin-prepara-vestir-136546941",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-17T19:37:02.602729",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-17T19:37:02.602741"
     }
   ]
 }
