@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T18:21:04.213873Z",
-  "total": 371,
+  "actualizado": "2026-12-17T00:29:06.866186Z",
+  "total": 370,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -311,6 +311,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "02089dea3110727e",
+      "titulo": "El Barça exige responsabilidades a la RFEF por el ataque a pedradas contra su autocar en Zaragoza",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-exige-responsabilidades-rfef-ataque-137560180",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-17T00:29:04.450987",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-17T00:29:04.451000"
+    },
+    {
+      "id": "2be9a78039e1bf2c",
+      "titulo": "El Barça, muy atento a Haaland",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263987/barca-atento-haaland.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-16T23:30:06",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-17T00:28:59.607528"
+    },
+    {
+      "id": "0e8753c654e64c9a",
+      "titulo": "Pere Romeu: \"Entramos mal al partido, nos pasaron por encima\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264030/pere-romeu-entramos-mal-partido-pasaron-encima.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-16T22:44:50",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-17T00:28:59.607805"
+    },
     {
       "id": "8058bfc0078df96d",
       "titulo": "Nadie mueve a Joan Garcia de la portería",
@@ -5081,58 +5120,6 @@
       "fecha": "2026-11-17T02:18:28.101125",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-17T02:18:28.101136"
-    },
-    {
-      "id": "c7ffab0a025a5809",
-      "titulo": "El Villarreal mira a Barcelona pendiente de tres tocados y once internacionales",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251856/villarreal-mira-barcelona-pendiente-tres-tocados-once-internacionales.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-16T21:47:39",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-17T02:18:24.761098"
-    },
-    {
-      "id": "25c32a9c0e0231b3",
-      "titulo": "Fermín López (23 años): \"Los principales lujos que me puedo dar es ir a un buen restaurante con mi familia, o con mi pareja. No me pesa gastar mi dinero en un buen restaurante, pero siempre me considero humilde y tampoco derrocho el dinero\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/fermin-lopez-lujo-futbol-barca-gastronomia-comida-moda-coches-136493003",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-16T18:54:34.395475",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-16T18:54:34.395478"
-    },
-    {
-      "id": "c0ab3cb921ad255e",
-      "titulo": "La decisión que marcó el destino de Gabriel Jesus",
-      "enlace": "https://www.sport.es/es/noticias/barca/decision-marco-destino-gabriel-jesus-136502408",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-16T18:54:34.394688",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-16T18:54:34.394692"
-    },
-    {
-      "id": "191f70177f05902e",
-      "titulo": "¡Locura en Bakú para ver al Barça!",
-      "enlace": "https://www.sport.es/es/noticias/barca/locura-baku-ver-barca-136512295",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-16T18:54:34.393343",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-16T18:54:34.393352"
     }
   ]
 }
