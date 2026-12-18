@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T18:49:40.974270Z",
-  "total": 360,
+  "actualizado": "2026-12-18T22:30:04.157419Z",
+  "total": 362,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "4822a06b77d3e68e",
+      "titulo": "Szczesny saca la guasa por la sanción a Cancelo",
+      "enlace": "https://www.sport.es/es/noticias/barca/szczesny-saca-guasa-sancion-cancelo-137652813",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T22:30:01.628752",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T22:30:01.628756"
+    },
+    {
+      "id": "d3d08f44582f152e",
+      "titulo": "El futuro de Bastoni entra en una fase 'de plazos'",
+      "enlace": "https://www.sport.es/es/noticias/barca/futuro-bastoni-entra-fase-plazos-137613510",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-18T22:30:01.626734",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T22:30:01.626738"
+    },
+    {
+      "id": "43648e2cfd20e98d",
+      "titulo": "Raphinha encuentra su refugio lejos del fútbol: se compra una parcela en un camping de Gavà",
+      "enlace": "https://www.sport.es/es/noticias/barca/raphinha-encuentra-refugio-lejos-futbol-137655011",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T22:30:01.625805",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T22:30:01.625809"
+    },
+    {
+      "id": "a26ebc942f21f296",
+      "titulo": "El Barça detecta otro central zurdo en Colombia",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-detecta-central-zurdo-colombia-137635706",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T22:30:01.624290",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T22:30:01.624301"
+    },
     {
       "id": "631125491fb53ca8",
       "titulo": "Araujo: \"Parar tras el partido del Chelsea fue la mejor decisión de mi vida\"",
@@ -4965,32 +5017,6 @@
       "fecha": "2026-11-19T00:38:44.793493",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-19T00:38:44.793505"
-    },
-    {
-      "id": "75198982195dbfd5",
-      "titulo": "Deco desvela el fichaje que más le dolió no poder hacer",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252730/deco-desvela-nombre-delantero-le-dolio-no-fichar.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T19:30:05",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T00:38:40.331434"
-    },
-    {
-      "id": "4dafe87c45a8d955",
-      "titulo": "Bojan: \"El rendimiento de Raphinha no nos hace pensar en un '9'\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252719/tranquilidad.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T19:18:31",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T00:38:40.331687"
     }
   ]
 }
