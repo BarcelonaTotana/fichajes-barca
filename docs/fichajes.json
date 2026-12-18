@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T22:29:29.419065Z",
+  "actualizado": "2026-12-18T01:41:34.268110Z",
   "total": 364,
   "cerradas": [
     "alejandro balde",
@@ -312,6 +312,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d21dad40be675712",
+      "titulo": "Todos los inventos tácticos de Flick",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264347/soluciones-flick.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-17T23:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-18T01:41:27.176665"
+    },
     {
       "id": "5a389b6caa9ed6a8",
       "titulo": "Impacto Adeyemi en el Barça: el sigiloso gran golpe de mercado de Deco y Mendes",
@@ -5030,19 +5043,6 @@
       "fecha": "2026-11-18T01:51:32.980525",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-18T01:51:32.980540"
-    },
-    {
-      "id": "d1e5a7d92789aae8",
-      "titulo": "La NFL, a por el Spotify Camp Nou",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252312/nfl-spotify-camp-nou.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-17T23:02:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-18T01:51:29.304833"
     }
   ]
 }
