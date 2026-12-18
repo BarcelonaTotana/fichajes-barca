@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T14:04:01.022758Z",
-  "total": 362,
+  "actualizado": "2026-12-18T18:49:40.974270Z",
+  "total": 360,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "631125491fb53ca8",
+      "titulo": "Araujo: \"Parar tras el partido del Chelsea fue la mejor decisión de mi vida\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/araujo-parar-partido-chelsea-mejor-137647513",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T18:49:38.470068",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T18:49:38.470073"
+    },
+    {
+      "id": "57863ad5686f397c",
+      "titulo": "Cancelo, dos partidos de sanción tras su expulsión en Copa",
+      "enlace": "https://www.sport.es/es/noticias/barca/cancelo-partidos-sancion-expulsion-copa-137652442",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-18T18:49:38.468290",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T18:49:38.468293"
+    },
+    {
+      "id": "78be18fd0f9ad295",
+      "titulo": "Szczesny saca la guasa por la sanción Cancelo",
+      "enlace": "https://www.sport.es/es/noticias/barca/szczesny-saca-guasa-sancion-cancelo-137652813",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T18:49:38.466405",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T18:49:38.466417"
+    },
     {
       "id": "2026b1b27d6fda6e",
       "titulo": "Flick se 'moja' a favor de la continuidad de Balde: \"Si nada cambia, estaré contento\"",
@@ -4952,71 +4991,6 @@
       "fecha": "2026-11-18T19:18:31",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-19T00:38:40.331687"
-    },
-    {
-      "id": "299b25b67e70980e",
-      "titulo": "Deco deja la puerta abierta a fichar un central en enero y bromea con Schlotterbeck",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252707/deco.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T18:44:57",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T00:38:40.331846"
-    },
-    {
-      "id": "c6e20310dba366ab",
-      "titulo": "Tranquilidad en el Barça con Orian Goren",
-      "enlace": "https://www.sport.es/es/noticias/barca/tranquilidad-barca-orian-goren-136584130",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-18T18:26:09.558033",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T18:26:09.558036"
-    },
-    {
-      "id": "97e65cb8edca962b",
-      "titulo": "Lamine Yamal, esperando su MVP de LaLiga 25/26",
-      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-esperando-mvp-laliga-136586360",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "avanzado",
-      "fecha": "2026-11-18T18:26:09.557273",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T18:26:09.557276"
-    },
-    {
-      "id": "e919c7fc39c407be",
-      "titulo": "¡Lookman, lesionado! No llegará contra el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/lookman-lesionado-llegara-barca-136589952",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-18T18:26:09.556214",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T18:26:09.556226"
-    },
-    {
-      "id": "646754a6fbc05477",
-      "titulo": "Barça-Servette: reválida de Champions",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252690/barca-servette-revalida-champions.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T17:10:31",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-18T18:26:04.796545"
     }
   ]
 }
