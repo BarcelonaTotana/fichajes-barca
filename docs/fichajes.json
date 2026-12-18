@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T07:18:25.936266Z",
+  "actualizado": "2026-12-18T14:04:01.022758Z",
   "total": 362,
   "cerradas": [
     "alejandro balde",
@@ -312,6 +312,97 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "2026b1b27d6fda6e",
+      "titulo": "Flick se 'moja' a favor de la continuidad de Balde: \"Si nada cambia, estaré contento\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/flick-moja-favor-continuidad-balde-137636809",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T14:03:58.392840",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:58.392842"
+    },
+    {
+      "id": "23d47f4de4e51d60",
+      "titulo": "Flick no se muerde la lengua sobre la polémica roja a Cancelo: \"No me pareció justa\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/flick-muerde-lengua-polemica-roja-137639577",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T14:03:58.392308",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:58.392310"
+    },
+    {
+      "id": "5b96e28190da1799",
+      "titulo": "Koundé se encuentra con la noticia del robo en su casa en la tele de la Ciutat Esportiva y sentencia: \"Bienvenidos a Barcelona, donde la privacidad no existe y las noticias viajan más rápido que un cohete\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/kounde-encuentra-noticia-robo-casa-137641219",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T14:03:58.391630",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:58.391633"
+    },
+    {
+      "id": "8a4dcf129f1f2937",
+      "titulo": "Hansi Flick: \"No nos pongo un 10 porque no lo hemos hecho perfecto\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/hansi-flick-pongo-10-hemos-137633757",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T14:03:58.390484",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:58.390495"
+    },
+    {
+      "id": "9def5ba68e6021c0",
+      "titulo": "Así ve Flick el mercado de invierno",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264627/asi-ve-flick-mercado-invierno.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T13:20:39",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:54.354285"
+    },
+    {
+      "id": "6b2f9c1ab649e006",
+      "titulo": "Flick pone nota al equipo y admite que es bueno \"soñar con la Champions\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264600/flick-pone-nota-equipo-admite-bueno-sonar-champions.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T12:23:34",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:54.354682"
+    },
+    {
+      "id": "1d1ede9e6059b0a2",
+      "titulo": "Cambio de fecha para el entrenamiento de puertas abiertas",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264582/cambio-fecha-entrenamiento-puertas-abiertas.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-18T11:52:53",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-18T14:03:54.354909"
+    },
     {
       "id": "975c62bcd9e711d0",
       "titulo": "Flick tiene su ley",
@@ -4926,97 +5017,6 @@
       "fecha": "2026-11-18T17:10:31",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-18T18:26:04.796545"
-    },
-    {
-      "id": "705e6906027263e3",
-      "titulo": "Xavi Espart firmará su renovación este viernes",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252541/xavi-espart-firmara-renovacion-viernes.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-18T11:14:58",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-18T18:26:04.796871"
-    },
-    {
-      "id": "836f1e62c495af09",
-      "titulo": "Xavi Espart firmará este viernes",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252541/xavi-espart-firmara-renovacion-viernes.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-18T11:14:58",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T00:38:40.332339"
-    },
-    {
-      "id": "b66835c90d09d99e",
-      "titulo": "Kroupi quiere salir de la Premier: PSG y Barça, los favoritos",
-      "enlace": "https://www.sport.es/es/noticias/barca/kroupi-enero-barato-condiciones-bournemouth-136559889",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T09:45:07.419697",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T09:45:07.419702"
-    },
-    {
-      "id": "76db6d7048c6e418",
-      "titulo": "El Barça quiere al nuevo JJ Gabriel: Rajkovic, la gran estrella emergente de Noruega",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-quiere-nuevo-jj-gabriel-136563344",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T09:45:07.416104",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T09:45:07.416109"
-    },
-    {
-      "id": "f5896dc6f4e8be0e",
-      "titulo": "Alejandro Balde: 40 millones para fichar a dos jugadores",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-prioriza-venta-balde-enero-136563628",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-18T09:45:07.415198",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T09:45:07.415202"
-    },
-    {
-      "id": "df6a7af355ea2321",
-      "titulo": "Rodri-Lamine, una conexión especial y un tesoro para Flick",
-      "enlace": "https://www.sport.es/es/noticias/barca/rodri-lamine-conexion-especial-tesoro-136556529",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-18T09:45:07.414031",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-18T09:45:07.414044"
-    },
-    {
-      "id": "6bf6cade932f1d2b",
-      "titulo": "Insisten en el interés del Barça por una joya de Noruega",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252457/insisten-interes-barca-joya-noruega.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-18T08:08:58",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-18T09:45:03.697384"
     }
   ]
 }
