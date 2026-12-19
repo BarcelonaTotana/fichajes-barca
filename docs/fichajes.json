@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T12:57:28.979454Z",
+  "actualizado": "2026-12-19T17:29:17.785606Z",
   "total": 357,
   "cerradas": [
     "alejandro balde",
@@ -313,6 +313,32 @@
   ],
   "noticias": [
     {
+      "id": "03cc37eed4c39adb",
+      "titulo": "La tarea pendiente de Gordon",
+      "enlace": "https://www.sport.es/es/noticias/barca/tarea-pendiente-gordon-137649094",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T17:29:15.236132",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T17:29:15.236138"
+    },
+    {
+      "id": "3d08327259d862df",
+      "titulo": "Lío con Livakovic en el Barça: en Croacia dicen que se plantearía irse",
+      "enlace": "https://www.sport.es/es/noticias/barca/lio-livakovic-barca-croacia-dicen-137669392",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T17:29:15.235107",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T17:29:15.235120"
+    },
+    {
       "id": "d700e4bc87502b59",
       "titulo": "Lo que se juega el Barça antes de despedir 2026",
       "enlace": "https://www.sport.es/es/noticias/barca/juega-barca-despedir-2026-137611731",
@@ -363,6 +389,19 @@
       "fecha": "2026-12-19T12:57:26.380999",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-12-19T12:57:26.381010"
+    },
+    {
+      "id": "66b3d9be82142d52",
+      "titulo": "Dos refuerzos para Flick para despedir el año",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264855/dos-refuerzos-flick-despedir-ano.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T12:31:12",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-19T17:29:10.927510"
     },
     {
       "id": "960c4376050464ca",
@@ -4913,45 +4952,6 @@
       "fecha": "2026-11-19T19:33:12",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-19T23:32:51.799094"
-    },
-    {
-      "id": "069814dcb736f61a",
-      "titulo": "Pau Cubarsí (19 años): \"Mis referentes son Carles Puyol y Gerard Piqué. Me gustan ambos perfiles: Piqué tenía un papel más importante en la creación de juego, pero Puyol fue clave en cuanto a mentalidad y carácter\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/pau-cubarsi-referentes-futbol-barca-pique-puyol-136617643",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T17:06:31.840701",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:31.840704"
-    },
-    {
-      "id": "69f7f95d71cd3b0e",
-      "titulo": "Flick organiza una comida con su staff para hacer piña",
-      "enlace": "https://www.sport.es/es/noticias/barca/flick-organiza-comida-staff-pina-136624226",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-19T17:06:31.839573",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:31.839578"
-    },
-    {
-      "id": "4eed2eb237d52a30",
-      "titulo": "Manu Carreño, contundente con la autocrítica de Rodri: \"Ha dicho lo que a muchos culés les gustaría oírle a Hansi Flick\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/manu-carreno-contundente-autocritica-rodri-136627283",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T17:06:31.838571",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:31.838586"
     }
   ]
 }
