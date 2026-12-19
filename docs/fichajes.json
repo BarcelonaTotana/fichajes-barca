@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T06:55:49.748589Z",
-  "total": 359,
+  "actualizado": "2026-12-19T12:57:28.979454Z",
+  "total": 357,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d700e4bc87502b59",
+      "titulo": "Lo que se juega el Barça antes de despedir 2026",
+      "enlace": "https://www.sport.es/es/noticias/barca/juega-barca-despedir-2026-137611731",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T12:57:26.385976",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T12:57:26.385980"
+    },
+    {
+      "id": "d84c7464262ae288",
+      "titulo": "¿Qué pasa con Balde?: El Barça pone la decisión de su salida en manos del jugador",
+      "enlace": "https://www.sport.es/es/noticias/barca/pasa-balde-barca-pone-decision-137662718",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T12:57:26.384235",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T12:57:26.384239"
+    },
+    {
+      "id": "1dbaf62410f65a1a",
+      "titulo": "La mina de oro de Flick: logra 175 millones más para el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/mina-oro-flick-logra-175-137663935",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-19T12:57:26.383010",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T12:57:26.383017"
+    },
+    {
+      "id": "576c6a00130de758",
+      "titulo": "El Bournemouth fija precio por Junior Kroupi",
+      "enlace": "https://www.sport.es/es/noticias/barca/bournemouth-fija-precio-junior-kroupi-137665002",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-19T12:57:26.380999",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T12:57:26.381010"
+    },
     {
       "id": "960c4376050464ca",
       "titulo": "El Bayern calienta el futuro de Ronald Araujo",
@@ -4900,84 +4952,6 @@
       "fecha": "2026-11-19T17:06:31.838571",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-19T17:06:31.838586"
-    },
-    {
-      "id": "7447e423c59907cb",
-      "titulo": "Pedri y Quevedo, canarios universales, crean su play list para Spotify",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252911/pedri-quevedo-canarios-universales-crean-play-list-spotify.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T11:00:49",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:28.363371"
-    },
-    {
-      "id": "05e8d627b11fad3b",
-      "titulo": "Schlotterbeck, con cláusula amable pero no para ahora",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252863/schlotterbeck.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T09:33:43",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:28.363998"
-    },
-    {
-      "id": "0c9c9f5436abf12e",
-      "titulo": "Reforzar el lateral izquierdo, la prioridad del ManU",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252825/reforzar-lateral-izquierdo-prioridad-manu.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T08:23:35",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T17:06:28.364388"
-    },
-    {
-      "id": "248379c695c576bb",
-      "titulo": "Bisiwu resurge y vuelve al Barça muy reforzado",
-      "enlace": "https://www.sport.es/es/noticias/barca/bisiwu-resurge-belgica-vuelve-reforzado-barcelona-136596732",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-19T07:56:05.141625",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:05.141626"
-    },
-    {
-      "id": "d8e3ebf21bdf2770",
-      "titulo": "Deco, sobre la opción de compra del Liverpool por Araujo: “La fecha no es ahora”",
-      "enlace": "https://www.sport.es/es/noticias/barca/deco-opcion-compra-liverpool-araujo-136593834",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T07:56:05.140977",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:05.140980"
-    },
-    {
-      "id": "8c6655605056c3f8",
-      "titulo": "El 'secreto' de la cláusula de Schlotterbeck que complica su fichaje por el Barça en invierno",
-      "enlace": "https://www.sport.es/es/noticias/barca/secreto-clausula-schlotterbeck-complica-fichaje-136602552",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-19T07:56:05.140057",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:05.140072"
     }
   ]
 }
