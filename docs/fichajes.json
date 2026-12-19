@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T20:28:07.462056Z",
-  "total": 359,
+  "actualizado": "2026-12-19T23:21:00.247507Z",
+  "total": 361,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -313,6 +313,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "52665bf651bbdea4",
+      "titulo": "Minutos sanadores para Pedri y Espart con la vista puesta en el derbi",
+      "enlace": "https://www.sport.es/es/noticias/barca/minutos-sanadores-pedri-espart-barcelona-137677965",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T23:20:57.703971",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T23:20:57.703987"
+    },
+    {
+      "id": "5b2306a1793185d6",
+      "titulo": "Del recuerdo a Pasqual Maragall al décimo título de Márquez: Las mejores imágenes de los homenajes y actos en la previa del Barça - Real Sociedad",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265094/recuerdo-pasqual-maragall-decimo-titulo-marquez-mejores-imagenes-homenajes-actos-previa-barca-real-sociedad.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-19T21:11:10",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-19T23:20:53.289243"
+    },
     {
       "id": "c033075b9ca65c1d",
       "titulo": "Dónde ver el Barcelona - Real Sociedad de LaLiga hoy por TV, en directo y online",
