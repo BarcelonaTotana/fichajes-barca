@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T17:29:17.785606Z",
-  "total": 357,
+  "actualizado": "2026-12-19T20:28:07.462056Z",
+  "total": 359,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -234,6 +234,7 @@
     "bf12523917262d44",
     "bf4fab6e0276ea9d",
     "c034fcc3f6c493f7",
+    "c075643dd8e1c258",
     "c170708f840cd195",
     "c383845699e845be",
     "c3cf6b9a5c607006",
@@ -312,6 +313,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "c033075b9ca65c1d",
+      "titulo": "Dónde ver el Barcelona - Real Sociedad de LaLiga hoy por TV, en directo y online",
+      "enlace": "https://www.sport.es/es/noticias/barca/ver-barcelona-real-sociedad-laliga-137671239",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T20:28:04.560275",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T20:28:04.560278"
+    },
+    {
+      "id": "3313dd23793cd443",
+      "titulo": "El once del FC Barcelona contra la Real Sociedad en el Spotify Camp Nou con un gran damnificado",
+      "enlace": "https://www.sport.es/es/noticias/barca/once-fc-barcelona-real-sociedad-137674770",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T20:28:04.559346",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T20:28:04.559350"
+    },
+    {
+      "id": "c075643dd8e1c258",
+      "titulo": "Raphinha firma un doblete de lujo: gol a los 35 segundos y obra de arte de falta",
+      "enlace": "https://www.sport.es/es/noticias/barca/raphinha-firma-doblete-lujo-gol-137676518",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T20:28:04.558135",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T20:28:04.558150"
+    },
     {
       "id": "03cc37eed4c39adb",
       "titulo": "La tarea pendiente de Gordon",
@@ -4939,19 +4979,6 @@
       "fecha": "2026-11-19T23:32:55.243382",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-19T23:32:55.243396"
-    },
-    {
-      "id": "7aaf9aea23f557e8",
-      "titulo": "El Barça mueve ficha: tres centrales en el punto de mira",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252987/barca-mueve-ficha-tres-centrales-punto-mira.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T19:33:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T23:32:51.799094"
     }
   ]
 }
