@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:30:04.157419Z",
+  "actualizado": "2026-12-19T01:35:33.240056Z",
   "total": 362,
   "cerradas": [
     "alejandro balde",
@@ -312,6 +312,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "884bc5afae32ecae",
+      "titulo": "En busca del broche de oro",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264789/busca-broche-oro.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T01:15:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-19T01:35:27.186756"
+    },
     {
       "id": "4822a06b77d3e68e",
       "titulo": "Szczesny saca la guasa por la sanción a Cancelo",
@@ -5004,19 +5017,6 @@
       "fecha": "2026-11-19T05:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-19T07:56:00.848556"
-    },
-    {
-      "id": "476316ac11a0e8ba",
-      "titulo": "Deco confiesa cuál es el fichaje que más lamenta no haber cerrado: Luis Díaz",
-      "enlace": "https://www.sport.es/es/noticias/barca/deco-confiesa-fichaje-lamenta-haber-136593691",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T00:38:44.793493",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T00:38:44.793505"
     }
   ]
 }
