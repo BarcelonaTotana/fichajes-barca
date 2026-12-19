@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T01:35:33.240056Z",
-  "total": 362,
+  "actualizado": "2026-12-19T06:55:49.748589Z",
+  "total": 359,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -312,6 +312,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "960c4376050464ca",
+      "titulo": "El Bayern calienta el futuro de Ronald Araujo",
+      "enlace": "https://www.sport.es/es/noticias/barca/bayern-calienta-futuro-ronald-araujo-137660502",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-19T06:55:47.248758",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-19T06:55:47.248771"
+    },
     {
       "id": "884bc5afae32ecae",
       "titulo": "En busca del broche de oro",
@@ -4965,58 +4978,6 @@
       "fecha": "2026-11-19T07:56:05.140057",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-19T07:56:05.140072"
-    },
-    {
-      "id": "585330f46bef2802",
-      "titulo": "Lo que hay que decir",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252765/hay-decir.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:00.848069"
-    },
-    {
-      "id": "25b489ec1aae70c8",
-      "titulo": "El fichaje de un central depende de una venta",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252781/fichaje-central-depende-venta.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:00.848258"
-    },
-    {
-      "id": "ce57a4ad95acf191",
-      "titulo": "El día que el Real Madrid inscribió a Neymar",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252776/dia-real-madrid-inscribio-neymar.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T05:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:00.848426"
-    },
-    {
-      "id": "ded17681f127427a",
-      "titulo": "Espart se ha ganado un contrato nuevo en nueve partidos",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261119/1004252771/espart-ganado-contrato-nuevo-nueve-partidos.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T05:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-19T07:56:00.848556"
     }
   ]
 }
