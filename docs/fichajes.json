@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T02:07:17.980243Z",
-  "total": 358,
+  "actualizado": "2026-12-20T07:59:38.293200Z",
+  "total": 360,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -313,6 +313,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "36d1cf52f07fee5d",
+      "titulo": "Jarni defiende a muerte a Livakovic: \"Es un portero excepcional\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/jarni-defiende-muerte-livakovic-portero-137680486",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-20T07:59:35.811674",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T07:59:35.811681"
+    },
+    {
+      "id": "935595b9cb32b60b",
+      "titulo": "\"Ensayé con Messi y lo asesoré para lanzar bien las faltas\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/ensaye-messi-asesore-lanzar-faltas-137655713",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-20T07:59:35.810020",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T07:59:35.810027"
+    },
+    {
+      "id": "e5dac40417126f46",
+      "titulo": "El Barça de los récords de Flick y una proyección en LaLiga de... ¡114 puntos!",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-flick-proyeccion-laliga-114-puntos-137679242",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-20T07:59:35.806707",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T07:59:35.806720"
+    },
     {
       "id": "52665bf651bbdea4",
       "titulo": "Minutos sanadores para Pedri y Espart con la vista puesta en el derbi",
@@ -4953,19 +4992,6 @@
       "fecha": "2026-11-20T10:34:48",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-20T13:06:41.628797"
-    },
-    {
-      "id": "ba97dab649bd9680",
-      "titulo": "Si Bastoni era lento en verano tampoco será Bolt en enero",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253087/bastoni-lento-verano-tampoco-sera-bolt-enero.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-20T04:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-20T04:15:19.712401"
     }
   ]
 }
