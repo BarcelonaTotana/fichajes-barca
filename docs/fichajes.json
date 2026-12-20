@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T23:21:00.247507Z",
-  "total": 361,
+  "actualizado": "2026-12-20T02:07:17.980243Z",
+  "total": 358,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -4966,45 +4966,6 @@
       "fecha": "2026-11-20T04:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-20T04:15:19.712401"
-    },
-    {
-      "id": "9baebe2cd4dbfb73",
-      "titulo": "El motivo que aleja a Lisandro del Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/motivo-aleja-lisandro-barca-136630050",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T23:32:55.245963",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T23:32:55.245967"
-    },
-    {
-      "id": "8894d7ba3c42d22d",
-      "titulo": "Si Balde se queda, ¿quién saldrá? Las opciones que tiene el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/balde-queda-saldra-opciones-barca-szczesny-brian-farinas-136625569",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-19T23:32:55.244559",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T23:32:55.244563"
-    },
-    {
-      "id": "835af76a7a431e6e",
-      "titulo": "Operación retorno a LaLiga para Ter Stegen: el Valencia entra en escena y Barça, a la expectativa",
-      "enlace": "https://www.sport.es/es/noticias/barca/operacion-retorno-laliga-ter-stegen-barcelona-valencia-ajax-136636958",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-19T23:32:55.243382",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-19T23:32:55.243396"
     }
   ]
 }
