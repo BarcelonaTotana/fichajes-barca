@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T14:19:54.162626Z",
-  "total": 362,
+  "actualizado": "2026-12-20T18:39:06.729930Z",
+  "total": 365,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -310,11 +310,64 @@
     "fa3aa12f25ab2447",
     "fa8e9a7abfd2ddc7",
     "faad9cff51be995d",
+    "fd53bb0c5c767ccf",
     "fe35c0498995f2d9",
     "ff51b4bf220645f5",
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "1e377253ef9af736",
+      "titulo": "Poyet alucina con la transformación de Araujo lejos del Barça: “En el Liverpool es una máquina”",
+      "enlace": "https://www.sport.es/es/noticias/barca/poyet-alucina-transformacion-araujo-lejos-137684289",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-20T18:39:03.727536",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T18:39:03.727538"
+    },
+    {
+      "id": "fd53bb0c5c767ccf",
+      "titulo": "Umtiti explica la salida de Griezmann: \"Necesitaba libertad y en el Barça no era la estrella\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/umtiti-explica-salida-griezmann-necesitaba-137488195",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-20T18:39:03.726333",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T18:39:03.726335"
+    },
+    {
+      "id": "b1e19e435c1cb43a",
+      "titulo": "Eric Garcia explica por qué prefiere vivir en Martorell antes que en Barcelona: \"Aquí la gente me conoce desde pequeño, del colegio, del instituto. Dentro del poco tiempo libre que tenemos, puedo hacer una vida tranquila\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/eric-garcia-explica-prefiere-vivir-137692333",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-20T18:39:03.725614",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T18:39:03.725625"
+    },
+    {
+      "id": "968d83aa822c735c",
+      "titulo": "Querella de la Fiscalía por presuntos delitos fiscales y Bartomeu señala a Laporta",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265326/fiscalia-querella-club-presunto-delito-fiscal.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-20T18:17:29",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-20T18:38:59.401113"
+    },
     {
       "id": "c0fb7fedc947d844",
       "titulo": "Kroupi vuelve con fuerza y el PSG se retira",
@@ -5007,19 +5060,6 @@
       "fecha": "2026-11-20T21:01:48.827353",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-20T21:01:48.827356"
-    },
-    {
-      "id": "bf12523917262d44",
-      "titulo": "El Barça, al día: renovación de futuro, 'fichaje' Koundé y exclusiva sobre Can Planes",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253441/barca-dia-espart-kounde-masia-can-planes.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-20T17:42:49",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-20T21:01:43.976720"
     }
   ]
 }
