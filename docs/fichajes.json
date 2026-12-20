@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T18:39:06.729930Z",
-  "total": 365,
+  "actualizado": "2026-12-20T21:55:48.426639Z",
+  "total": 364,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -316,6 +316,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "97be0c58a762ff40",
+      "titulo": "Christensen cierra un año horrible",
+      "enlace": "https://www.sport.es/es/noticias/barca/christensen-cierra-ano-horrible-137689625",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-20T21:55:45.907147",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-20T21:55:45.907159"
+    },
     {
       "id": "1e377253ef9af736",
       "titulo": "Poyet alucina con la transformación de Araujo lejos del Barça: “En el Liverpool es una máquina”",
@@ -5034,32 +5047,6 @@
       "fecha": "2026-11-20T22:30:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-21T02:09:03.000325"
-    },
-    {
-      "id": "1712a823c25ce1f9",
-      "titulo": "Xavi Espart y el abuelo orgulloso de aquel cadete que aceptó ser lateral",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253543/xavi-espart-abuelo-orgulloso-cadete-acepto-lateral.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-20T21:10:14",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-21T02:09:03.000767"
-    },
-    {
-      "id": "eb56cca82d30e9d7",
-      "titulo": "Eric Garcia (25 años): \"Hay mucha gente a la que le gusta otro tipo de nivel de vida y a mí me gusta uno más desde el anonimato. Mi familia, desde pequeño, me inculcó unos valores y en todo momento he sido fiel a ellos\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/eric-garcia-25-anos-hay-136676372",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-20T21:01:48.827353",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-20T21:01:48.827356"
     }
   ]
 }
