@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T16:38:56.002168Z",
-  "total": 364,
+  "actualizado": "2026-12-21T23:15:32.258367Z",
+  "total": 366,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -230,6 +230,7 @@
     "b66835c90d09d99e",
     "b6be42fd132bae88",
     "b81a8a239b9fc848",
+    "b82a98c972c35485",
     "ba812cf40b662f4a",
     "bdb13a18bb171a3e",
     "beadcf55619bf472",
@@ -317,6 +318,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "fb191498529ede3a",
+      "titulo": "Javi Casquero se moja en La Posesión: \"Rodri es más completo que Busquets\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/javi-casquero-moja-posesion-rodri-137726014",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T23:15:29.278695",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-21T23:15:29.278708"
+    },
+    {
+      "id": "b82a98c972c35485",
+      "titulo": "Raphinha lidera el cierre del año, Balde interesa en Italia y pendientes de Joan Garcia",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265712/raphinha-lidera-cierre-ano-balde-interesa-italia-pendientes-joan-garcia.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T18:45:26",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T23:15:25.165353"
+    },
+    {
+      "id": "deadf1cc121a2bad",
+      "titulo": "Tresoldi: \"Vaya, no están nada mal\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265741/tresoldi-no-mal.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T17:30:36",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T23:15:25.165685"
+    },
+    {
+      "id": "59429f640ed0d67f",
+      "titulo": "Inés García muestra las vacaciones de Lamine Yamal en Dubai",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265738/primeras-excursiones-lamine-fermin-dubai.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T17:26:19",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T23:15:25.165836"
+    },
+    {
+      "id": "9823395e43b27482",
+      "titulo": "Avances en los palcos VIP del Spotify Camp Nou",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265723/avances-palcos-vip-spotify-camp-nou.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T16:51:43",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T23:15:25.166021"
+    },
     {
       "id": "1caec9d8fcea8261",
       "titulo": "El Sporting contraataca ante el interés del Barça por Fresneda",
@@ -5009,45 +5075,6 @@
       "fecha": "2026-11-22T02:10:08.255000",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-22T02:10:08.255013"
-    },
-    {
-      "id": "86752ecba7adf29c",
-      "titulo": "El técnico del Sabah desafía los pronósticos: \"Vamos a escribir una historia increíble el miércoles\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/tecnico-sabah-desafia-pronosticos-ganar-136705965",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-21T22:06:59.294757",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-21T22:06:59.294771"
-    },
-    {
-      "id": "cb9ddd0c3dfea991",
-      "titulo": "Belletti actualiza el estado de Hamza y asegura que el equipo va \"por el buen camino\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261121/1004253873/belletti-actualiza-hamza-asegura-equipo-buen-camino.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-21T21:27:03",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-21T22:06:55.854484"
-    },
-    {
-      "id": "00dd41bd025087ac",
-      "titulo": "Lamine Yamal ante su víctima favorita",
-      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-victima-favorita-136632508",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-21T16:58:49.178688",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-21T16:58:49.178699"
     }
   ]
 }
