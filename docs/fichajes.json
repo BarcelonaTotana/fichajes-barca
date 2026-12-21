@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T00:55:07.301509Z",
-  "total": 363,
+  "actualizado": "2026-12-21T06:53:38.629404Z",
+  "total": 365,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -316,6 +316,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "8747fe027bcd347c",
+      "titulo": "Así ha construido Hansi Flick un Barça histórico",
+      "enlace": "https://www.sport.es/es/noticias/barca/construido-hansi-flick-barca-historico-137695218",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T06:53:36.152381",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-21T06:53:36.152386"
+    },
+    {
+      "id": "22a475dddee51c29",
+      "titulo": "Saltaron chispas entre Casadó y Mbappé en Riazor: \"Tengo los mismos Balones de Oro que tú\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/saltaron-chispas-casado-mbappe-riazor-137697544",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T06:53:36.150844",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-21T06:53:36.150857"
+    },
+    {
+      "id": "f73a5c0e4022e516",
+      "titulo": "El 'defensa' Cancelo, con números de atacante",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265337/defensa-cancelo-numeros-atacante.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T06:53:32.324542"
+    },
+    {
+      "id": "f876025c0c904a95",
+      "titulo": "Fidelidad total de Johan",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265318/fidelidad-total-johan.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-21T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-21T06:53:32.324845"
+    },
     {
       "id": "97be0c58a762ff40",
       "titulo": "Christensen cierra un año horrible",
@@ -5008,32 +5060,6 @@
       "fecha": "2026-11-21T09:47:48.427424",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-21T09:47:48.427436"
-    },
-    {
-      "id": "4ceeebcefbdb0ae0",
-      "titulo": "Centrales y defensas",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261121/1004253486/centrales-defensas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-21T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-21T09:47:43.480693"
-    },
-    {
-      "id": "d1bb9fff83588db9",
-      "titulo": "Necesidad central... o lateral",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261121/1004253303/necesidad-central-lateral.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-21T05:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-21T09:47:43.481253"
     }
   ]
 }
