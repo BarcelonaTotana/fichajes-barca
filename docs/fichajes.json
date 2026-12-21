@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T21:55:48.426639Z",
-  "total": 364,
+  "actualizado": "2026-12-21T00:55:07.301509Z",
+  "total": 363,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -5034,19 +5034,6 @@
       "fecha": "2026-11-21T05:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-21T09:47:43.481253"
-    },
-    {
-      "id": "910c632d1e1f8df6",
-      "titulo": "La intrahistoria del verano en que no se fichó un central",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253461/intrahistoria-verano-no-ficho-central.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-20T22:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-21T02:09:03.000325"
     }
   ]
 }
