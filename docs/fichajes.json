@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T11:12:47.458449Z",
-  "total": 368,
+  "actualizado": "2026-12-22T18:00:30.607752Z",
+  "total": 366,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -319,6 +319,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "864833c13aecdf08",
+      "titulo": "¡El Barça espió a Manzambi: el mejor asistente de la Premier!",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-espio-manzambi-mejor-asistente-137758585",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T18:00:28.011995",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-22T18:00:28.011999"
+    },
+    {
+      "id": "bf231e7b1989b8b8",
+      "titulo": "Los números hablan por sí solos: el Barça de Flick volverá a proclamarse campeón de liga",
+      "enlace": "https://www.sport.es/es/noticias/barca/numeros-hablan-solos-barca-flick-137723629",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T18:00:28.010979",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-22T18:00:28.010991"
+    },
     {
       "id": "8caa48fdcd8822db",
       "titulo": "Rodri Hernández (30 años), sobre el Opel Corsa de segunda mano con el que iba a entrenar a Villarreal: \"Mis compañeros se reían de mí, pero me daba igual. Me encantaba\"",
@@ -5050,58 +5076,6 @@
       "fecha": "2026-11-22T22:41:16.146579",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-22T22:41:16.146592"
-    },
-    {
-      "id": "20be425e7b39bfaf",
-      "titulo": "Flick pierde la paciencia con Hernández Hernández: \"Siempre pasa lo mismo con este árbitro\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/flick-barcelona-villarreal-rueda-prensa-136720192",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-22T17:26:11.299404",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-22T17:26:11.299407"
-    },
-    {
-      "id": "ce1c23baa1039157",
-      "titulo": "Gerard Martín, el 'Maldini' de la clase obrera se gana a Flick",
-      "enlace": "https://www.sport.es/es/noticias/barca/gerard-martin-maldini-clase-obrera-136725184",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-22T17:26:11.297085",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-22T17:26:11.297097"
-    },
-    {
-      "id": "0eee09cc592d44dc",
-      "titulo": "El Barça ficha a Catovic para el filial y a Baza para el juvenil",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMV9FVHZwaUZ0eG5QVFVObzh0bUs2NVljbzBHVVYyVnJqWURJVGpTTy1wZ09EOXVrVVVoenFaOGtoXzBDQlFKa0tjaEdBTFJKeEp4YkJxdHliOU5lU0hwOWZrZ3Zidktud1U5cndiR0FkcHVJcjNpNUp6ZXZNcGNEUC0wZ3V5U01oaGJvQzdLbUZHWkotc2Y1Vk5n?oc=5",
-      "medio": "Diario Ahora",
-      "tier": 3,
-      "tier_etiqueta": "Verificar",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-22T12:38:12",
-      "fuente_feed": "Barça Atlètic",
-      "visto_por_primera_vez": "2026-11-24T00:47:30.024796"
-    },
-    {
-      "id": "9ae947d4c7ee215d",
-      "titulo": "Once del Barça con novedades en defensa y ataque",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261122/1004254065/once-barca-novedades-defensa-ataque.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-22T11:50:08",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-22T17:26:06.067031"
     }
   ]
 }
