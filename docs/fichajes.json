@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T03:57:50.415615Z",
-  "total": 365,
+  "actualizado": "2026-12-22T11:12:47.458449Z",
+  "total": 368,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -116,6 +116,7 @@
     "4516b1173ffb90d5",
     "453094db5a144892",
     "468a8f69c2850cce",
+    "4692d175baf75ffa",
     "4770239cdf8a4405",
     "4771cdb28f41e02e",
     "489b8169d6e82696",
@@ -318,6 +319,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "8caa48fdcd8822db",
+      "titulo": "Rodri Hernández (30 años), sobre el Opel Corsa de segunda mano con el que iba a entrenar a Villarreal: \"Mis compañeros se reían de mí, pero me daba igual. Me encantaba\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/rodri-hernandez-30-anos-opel-137734073",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-22T11:12:44.594368",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-22T11:12:44.594373"
+    },
+    {
+      "id": "cac0ffd927173fab",
+      "titulo": "Movimiento decisivo para el fichaje de Nijstad por el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/movimiento-decisivo-fichaje-nijstad-barca-137741871",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T11:12:44.592993",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-22T11:12:44.593006"
+    },
+    {
+      "id": "3f391919a126345c",
+      "titulo": "La curiosa petición de Gordon que el Barça no le concede y que es objeto de burlas",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265887/curiosa-peticion-gordon-barca-no-le-concedido-todavia.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T08:53:46",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-22T11:12:41.125368"
+    },
+    {
+      "id": "4692d175baf75ffa",
+      "titulo": "Andreu Guerao: “Un agente no solo negocia contratos, acompaña decisiones que marcan carreras”",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUWtRRGhpUWR3TE5Zd21FblFuMHBURFdNUU4tVlEwTXpEdy1IRHVNXzJVUGN0Wk9fRmt4WGZqZFdYVW1qTU9qU1h2SzZDY1RVV3VodVhXUXhJRFVsa0x1UUMxVGNXQjF5R0hmVHpDeDhYWEtpN2syR3FOWlpIMDcxa0wtd1NfNWlnbnc?oc=5",
+      "medio": "FC Barcelona (oficial)",
+      "tier": 0,
+      "tier_etiqueta": "OFICIAL",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T08:38:02",
+      "fuente_feed": "FC Barcelona (oficial)",
+      "visto_por_primera_vez": "2026-12-22T11:12:39.955496"
+    },
+    {
+      "id": "8cc96f1d16303cce",
+      "titulo": "El 'pellizco' por Dest se calienta y el Barça puede ingresar unos 5 millones",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265873/pellizco-dest-calienta-barca-ingresar-5-millones.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T08:01:33",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-22T11:12:41.125727"
+    },
     {
       "id": "fb191498529ede3a",
       "titulo": "Javi Casquero se moja en La Posesión: \"Rodri es más completo que Busquets\"",
@@ -5036,32 +5102,6 @@
       "fecha": "2026-11-22T11:50:08",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-22T17:26:06.067031"
-    },
-    {
-      "id": "0434b4460d526744",
-      "titulo": "Juan Román Riquelme (48 años), sobre Barça y Villarreal: “Es difícil que en el Barça fuese el jugador que fui en Villarreal, porque allí no jugaba nunca y aquí tenía continuidad. Pasé un año difícil y es mejor no recordarlo”",
-      "enlace": "https://www.sport.es/es/noticias/barca/juan-roman-riquelme-barca-villarreal-136668467",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-22T09:45:26.717429",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-22T09:45:26.717441"
-    },
-    {
-      "id": "228577f75e94867f",
-      "titulo": "Ser central en el Barça",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261122/1004253803/central-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-22T06:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-22T09:45:23.099657"
     }
   ]
 }
