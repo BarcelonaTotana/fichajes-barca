@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:00:30.607752Z",
+  "actualizado": "2026-12-22T22:58:16.762898Z",
   "total": 366,
   "cerradas": [
     "alejandro balde",
@@ -319,6 +319,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d3ad77b0b0509002",
+      "titulo": "Alejandro Balde y un 2026 para olvidar",
+      "enlace": "https://www.sport.es/es/noticias/barca/alejandro-balde-2026-olvidar-137761757",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-22T22:58:14.281739",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-22T22:58:14.281751"
+    },
     {
       "id": "864833c13aecdf08",
       "titulo": "¡El Barça espió a Manzambi: el mejor asistente de la Premier!",
@@ -5063,19 +5076,6 @@
       "fecha": "2026-11-23T05:50:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-23T13:07:01.087869"
-    },
-    {
-      "id": "fb4643a277dfc148",
-      "titulo": "La remontada más rápida de Flick que revive la historia de Les Corts",
-      "enlace": "https://www.sport.es/es/noticias/barca/remontada-rapida-flick-revive-historia-136724390",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-22T22:41:16.146579",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-22T22:41:16.146592"
     }
   ]
 }
