@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:29:16.250411Z",
+  "actualizado": "2026-12-23T22:06:04.201206Z",
   "total": 375,
   "cerradas": [
     "alejandro balde",
@@ -325,6 +325,32 @@
   ],
   "noticias": [
     {
+      "id": "6ab812566acf2453",
+      "titulo": "Gerard Martín, sancionado con un partido, se pierde el derbi",
+      "enlace": "https://www.sport.es/es/noticias/barca/conoce-sancion-gerard-martin-roja-137803579",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T22:06:01.714138",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T22:06:01.714147"
+    },
+    {
+      "id": "ddcf394797e7b22b",
+      "titulo": "Araujo, del enorme elogio de Gary Neville a su amor al Barça: \"No me he ido del todo\"",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266441/araujo-enorme-elogio-gary-neville-amor-barca-no-me-ido.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T18:09:08",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T22:05:58.179642"
+    },
+    {
       "id": "aa049fc64c7c412d",
       "titulo": "Lara Ferreiro, psicóloga: \"Para Pau Cubarsí, mantener el vínculo con el negocio de la carpintería familiar en Estanyol favorece la transmisión de valores como la humildad y el respeto por el esfuerzo ajeno\"",
       "enlace": "https://www.sport.es/es/noticias/barca/lara-ferreiro-psicologa-pau-cubarsi-padres-negocio-133018149",
@@ -349,6 +375,32 @@
       "fecha": "2026-12-23T17:29:12.723739",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-12-23T17:29:12.723751"
+    },
+    {
+      "id": "965c6ee73f94ac09",
+      "titulo": "El Barça busca repetir la 'fórmula Hamza' con Hidaoui, que solo se ve de azulgrana",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266423/barca-busca-repetir-formula-hamza-hidaoui-ve-azulgrana.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-23T17:11:13",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T22:05:58.179917"
+    },
+    {
+      "id": "16e3843ed928153b",
+      "titulo": "Turno para las renovaciones de Brian Fariñas y Gerard Martín",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266418/turno-renovaciones-brian-farinas-gerard-martin.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T17:07:07",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T22:05:58.180067"
     },
     {
       "id": "cf634eae731e296f",
@@ -5146,58 +5198,6 @@
       "fecha": "2026-11-24T00:47:28.690144",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-24T00:47:28.690154"
-    },
-    {
-      "id": "e1ce428582080108",
-      "titulo": "El fichaje de Deco para Juliano Belletti que sufre un grave contratiempo: lesión del 'nuevo Sergio Busquets' en el Barça B",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZlhkVXN4ZG83bU1rajJVb2drSVRtN2I0RE5tOGN1SjZjRHNzM0hjdVM4YjFYRlozUlJlV1VHZC1ES0pQR0toX3FNbHZBQjlqNXdMMmI2RDRxWWJJcXJKU0RkN0pxYXY5UlVKR1ozU1JrVEFxLWZqMlF0bjZyMHhnV3dGSDRBcGxHSjcxX2FqSWtRSUlab1RxR1oxY1pJZVNGb19jZG1DOFBHMU9nT2hfc2VMbTRmSmVXQ0l1X0FUNHN5WlAycG54YUtsbFBvTk9vOHVMb2xlbkttNzlqZUJn0gHfAUFVX3lxTE1mWGRVc3hkbzdtTWtqMlVvZ2tJVG03YjRETm04Y3VKNmNEc3MzSGN1UzhiMVhGWjNSUmVXVUdkLURLSlBHS2hfcU1sdkFCOWo1d0wyYjZENHFZYklxckpTRGQ3SnFhdjlSVUpHWjNTUmtUQXEtZmoyUXRuNnIweGdXd0ZINEFwbEdKNzFfYWpJa1FJSVpvVHFHWjFjWkllU0ZvX2NkbUM4UEcxT2dPaF9zZUxtNGZKZVdDSXVfQVQ0c3laUDJwbnhhS2xsUG9OT284dUxvbGVuS203OWplQmc?oc=5",
-      "medio": "Crónica Global",
-      "tier": 3,
-      "tier_etiqueta": "Verificar",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-23T20:50:23",
-      "fuente_feed": "Barça Atlètic",
-      "visto_por_primera_vez": "2026-11-24T00:47:30.024998"
-    },
-    {
-      "id": "8245b46099860c78",
-      "titulo": "Otro mazazo para Belletti, que se queda sin su pivote titular",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254662/mazazo-belletti-queda-pivote-titular.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-23T20:25:18",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:24.886030"
-    },
-    {
-      "id": "b55023c990e9526c",
-      "titulo": "Buenas noticias para Flick con Rodri",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254644/buenas-noticias-flick-rodri.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-23T19:34:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:24.886423"
-    },
-    {
-      "id": "f3b6a57d8eaa7f0b",
-      "titulo": "El Barça aterriza en Bakú tras un largo viaje y con una gran expectación",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254617/barca-llega-baku-viaje-medio-gran-expectacion.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-23T17:54:57",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:24.886680"
     }
   ]
 }
