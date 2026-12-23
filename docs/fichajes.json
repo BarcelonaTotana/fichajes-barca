@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T10:22:32.655835Z",
-  "total": 372,
+  "actualizado": "2026-12-23T17:29:16.250411Z",
+  "total": 375,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -17,12 +17,14 @@
     "jorge salinas",
     "josue caicedo",
     "juan ybarra",
+    "marc bernal",
     "marc pubill",
     "martina fernandez",
     "nico gonzalez",
     "olivier nkamhoua",
     "paloma mikadze",
     "pau cubarsi",
+    "roberto fernandez",
     "ronald araujo",
     "ruben iranzo",
     "ter stegen",
@@ -52,6 +54,7 @@
     "10c093e3e5f4eedd",
     "10ecb8140963287e",
     "12104adbc07a780e",
+    "130411507595db83",
     "144b4adf2f0882a5",
     "1567e55836f60ac1",
     "158ac38fd80cae55",
@@ -255,6 +258,7 @@
     "caba8813c4b0105a",
     "cac05335a65c21aa",
     "cc1ede646b0e4ab4",
+    "cca795cf181a9245",
     "ccb819c93c8e31db",
     "cd5db5032ec574ea",
     "cdd58d239669ec52",
@@ -320,6 +324,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "aa049fc64c7c412d",
+      "titulo": "Lara Ferreiro, psicóloga: \"Para Pau Cubarsí, mantener el vínculo con el negocio de la carpintería familiar en Estanyol favorece la transmisión de valores como la humildad y el respeto por el esfuerzo ajeno\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/lara-ferreiro-psicologa-pau-cubarsi-padres-negocio-133018149",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T17:29:12.725225",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T17:29:12.725229"
+    },
+    {
+      "id": "cca795cf181a9245",
+      "titulo": "Desvelan la cláusula anti-Barça de Roberto Fernández",
+      "enlace": "https://www.sport.es/es/noticias/barca/desvelan-clausula-anti-barca-roberto-137795013",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-23T17:29:12.723739",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T17:29:12.723751"
+    },
+    {
+      "id": "cf634eae731e296f",
+      "titulo": "Comienzan las colas en El Molinón para las entradas de Copa ante el Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266376/comienzan-colas-molinon-entradas-copa-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T14:19:02",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T17:29:08.285736"
+    },
+    {
+      "id": "3b5d2897c36f77c6",
+      "titulo": "Szczesny ve cerca su despedida del Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266347/szczesny-ve-cerca-despedida-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T12:42:50",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T17:29:08.285929"
+    },
+    {
+      "id": "130411507595db83",
+      "titulo": "Oficial: Marc Bernal renueva hasta 2031",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266327/oficial-marc-bernal-renueva-2031.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-23T11:48:12",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-23T17:29:08.286099"
+    },
     {
       "id": "0719176d13a5053a",
       "titulo": "El Dortmund espera un nuevo pelotazo económico con Adeyemi en el Barça",
@@ -5129,32 +5198,6 @@
       "fecha": "2026-11-23T17:54:57",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-24T00:47:24.886680"
-    },
-    {
-      "id": "23b3d942ff1a7c0d",
-      "titulo": "Del récord negativo a la remontada: 7 minutos para olvidar y 10 de éxtasis",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254401/record-negativo-remontada-siete-minutos-olvidar-diez-extasis.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-23T11:31:47",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-23T13:07:01.086724"
-    },
-    {
-      "id": "54e8cb94703b77c6",
-      "titulo": "Del récord negativo a la remontada: siete minutos para olvidar y diez de éxtasis",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254401/record-negativo-remontada-siete-minutos-olvidar-diez-extasis.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-23T11:31:47",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:24.887257"
     }
   ]
 }
