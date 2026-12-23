@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T22:58:16.762898Z",
-  "total": 366,
+  "actualizado": "2026-12-23T10:22:32.655835Z",
+  "total": 372,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -175,6 +175,7 @@
     "7a12dcc68856feba",
     "7a87e7cdf86b9a9c",
     "7aaf9aea23f557e8",
+    "7abdced6a06326ef",
     "7c3ea763e659ec84",
     "7d6749c50f591b49",
     "7f5de7c97cea0906",
@@ -319,6 +320,97 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "0719176d13a5053a",
+      "titulo": "El Dortmund espera un nuevo pelotazo económico con Adeyemi en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/dortmund-espera-nuevo-pelotazo-economico-137772706",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-23T10:22:29.659853",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.659854"
+    },
+    {
+      "id": "7abdced6a06326ef",
+      "titulo": "La puja por Dest acerca cinco millones claves para el 'fair-play' a las arcas del Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/puja-dest-acerca-cinco-millones-137772759",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-23T10:22:29.659296",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.659297"
+    },
+    {
+      "id": "45e01465bfd44ce8",
+      "titulo": "El Barça rebaja el precio por Balde",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-rebaja-precio-balde-137772701",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-23T10:22:29.658605",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.658606"
+    },
+    {
+      "id": "1145735761a62a50",
+      "titulo": "Araujo empieza a revelar su futuro",
+      "enlace": "https://www.sport.es/es/noticias/barca/araujo-da-pistas-continuidad-liverpool-137774403",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-23T10:22:29.657310",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.657312"
+    },
+    {
+      "id": "c30149d9ea573bac",
+      "titulo": "El dato de Flick que desafía la lógica del fútbol",
+      "enlace": "https://www.sport.es/es/noticias/barca/dato-flick-desafia-logica-futbol-137773495",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-23T10:22:29.656544",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.656545"
+    },
+    {
+      "id": "8a85a85a96ac2158",
+      "titulo": "Buenas noticias con Josué Caicedo en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/buenas-noticias-josue-caicedo-barca-137775412",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-23T10:22:29.655877",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.655879"
+    },
+    {
+      "id": "286a374156bf671b",
+      "titulo": "El entorno de Hamza Abdelkarim abre la puerta a salir del Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/entorno-hamza-abdelkarim-abre-puerta-137776853",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "oficial",
+      "fecha": "2026-12-23T10:22:29.655193",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-23T10:22:29.655208"
+    },
     {
       "id": "d3ad77b0b0509002",
       "titulo": "Alejandro Balde y un 2026 para olvidar",
@@ -5063,19 +5155,6 @@
       "fecha": "2026-11-23T11:31:47",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-24T00:47:24.887257"
-    },
-    {
-      "id": "185e2712b0f2f11a",
-      "titulo": "Gerard Martín y De Jong, reivindicativos en pleno debate por el fichaje de un central",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261123/1004254283/gerard-martin-jong-reivindicativos-pleno-debate-fichaje-central.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-23T05:50:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-23T13:07:01.087869"
     }
   ]
 }
