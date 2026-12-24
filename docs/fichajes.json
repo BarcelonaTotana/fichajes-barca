@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T22:06:04.201206Z",
-  "total": 375,
+  "actualizado": "2026-12-24T02:30:41.734157Z",
+  "total": 368,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -5107,97 +5107,6 @@
       "fecha": "2026-11-24T06:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-24T10:28:46.500120"
-    },
-    {
-      "id": "954c255c905561dc",
-      "titulo": "Fermín López (23 años): \"Fuera del fútbol, con el paso de los años, me gustaría formar una familia y construir mi propia casa, mi propio entorno vital\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/fermin-lopez-fuera-futbol-anos-formar-familia-construir-casa-136767439",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T00:47:28.696714",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.696716"
-    },
-    {
-      "id": "008b3c3075351519",
-      "titulo": "La solución defensiva de Delmás: \"De Jong ya no es una opción, debe ser titular\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/solucion-defensiva-delmas-jong-opcion-136768388",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T00:47:28.695908",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.695909"
-    },
-    {
-      "id": "be5d11337b390a04",
-      "titulo": "'Recovery Run': el nuevo método del Barça que usaba Flick en el Bayern",
-      "enlace": "https://www.sport.es/es/noticias/barca/recovery-run-nuevo-metodo-barca-136768362",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T00:47:28.694725",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.694726"
-    },
-    {
-      "id": "269a8aa06b52a4ea",
-      "titulo": "Así se ganó Gerard Martín a Flick: la gran obra del técnico alemán",
-      "enlace": "https://www.sport.es/es/noticias/barca/gano-gerard-martin-flick-gran-136763072",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "oficial",
-      "fecha": "2026-11-24T00:47:28.693365",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.693366"
-    },
-    {
-      "id": "33a2251ec987f95d",
-      "titulo": "Javier Mascherano: \"Cuando llegué al Barça yo era un pivote cantado, pero era Sergio Busquets o era yo. Me imagino que Guardiola pensó que antes de mover al mejor en su posición, movía al otro. Si no hubiese existido ese cambio, no hubiera durado mucho\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/javier-mascherano-llegue-barca-pivote-136765874",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T00:47:28.692144",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.692146"
-    },
-    {
-      "id": "c9bfe02c13c5b332",
-      "titulo": "Franc Artiga, el técnico que impulsó a Balde en el Barça: \"Venderlo es un error\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/franc-artiga-tecnico-impulso-balde-136770170",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-24T00:47:28.691336",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.691338"
-    },
-    {
-      "id": "7314d692b78ef55a",
-      "titulo": "Los técnicos del Barça tienen razón: Cavan Sullivan es una bomba",
-      "enlace": "https://www.sport.es/es/noticias/barca/tecnicos-barca-razon-cavan-sullivan-136775002",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-24T00:47:28.690144",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T00:47:28.690154"
     }
   ]
 }
