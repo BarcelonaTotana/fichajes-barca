@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T09:17:57.320760Z",
-  "total": 371,
+  "actualizado": "2026-12-24T16:38:08.134369Z",
+  "total": 374,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -175,6 +175,7 @@
     "76db6d7048c6e418",
     "76eb79fdd1678a7d",
     "77f561fa8cd1c21b",
+    "784edb02b816236e",
     "7a12dcc68856feba",
     "7a87e7cdf86b9a9c",
     "7aaf9aea23f557e8",
@@ -268,6 +269,7 @@
     "d066c0d9b1be56b2",
     "d0762b0f21536f62",
     "d0a5f9c127f365b3",
+    "d14b5088ebc7e0ee",
     "d1678f114989da7e",
     "d4d777d16cfe4c56",
     "d4ebb77aa0dbc532",
@@ -325,6 +327,97 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d14b5088ebc7e0ee",
+      "titulo": "Boulahrouz explica porqué el Barça va a fichar a Nijstad",
+      "enlace": "https://www.sport.es/es/noticias/barca/boulahrouz-explica-barca-fichar-nijstad-137814321",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-24T16:38:02.656658",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.656661"
+    },
+    {
+      "id": "e09dd1b6936b7281",
+      "titulo": "Mari Carmen Padilla: \"Si fuera la farmacéutica de Lamine Yamal, le recomendaría un tratamiento para imperfecciones, un limpiador y un gel hidratante\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/farmaceutica-lamine-yamal-rutina-tratamiento-133089088",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T16:38:02.655768",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.655772"
+    },
+    {
+      "id": "6ea8868f3e5b2895",
+      "titulo": "Leo Messi compara vivir en Miami con Barcelona y París: \"La ciudad es espectacular y hace que puedas vivir el día tranquilo, fue más fácil de lo que pensábamos. Había sido complicado de Barcelona a París\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/leo-messi-39-anos-compara-miami-barcelona-paris-137812382",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T16:38:02.654723",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.654726"
+    },
+    {
+      "id": "dbe34441296e2891",
+      "titulo": "Balde medita su futuro en La Meca",
+      "enlace": "https://www.sport.es/es/noticias/barca/balde-medita-futuro-meca-137811598",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T16:38:02.653728",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.653731"
+    },
+    {
+      "id": "a258e69fe263004c",
+      "titulo": "Miguel Galán, presidente de CENAFE, tras leer la querella contra el Barça por Ansu Fati, Ilaix Moriba y Serginho Dest: \"¿Y qué ocultó el Barça? A mi juicio, nada\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/miguel-galan-presidente-cenafe-leer-137816044",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-24T16:38:02.652868",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.652871"
+    },
+    {
+      "id": "fae8bade4bccb883",
+      "titulo": "El Barça más coral: núcleo duro, 'mensajes' de Flick y un reparto inédito en diez años",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-coral-nucleo-duro-mensajes-reparto-minutos-137808406",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-24T16:38:02.651656",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:38:02.651671"
+    },
+    {
+      "id": "784edb02b816236e",
+      "titulo": "La felicitación de Flick, el álbum de Xavi Espart y un talento marroquí en el radar",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266613/felicitacion-flick-album-xavi-espart-talento-marroqui-radar.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T12:44:46",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-24T16:37:59.049108"
+    },
     {
       "id": "7de57371a9de1d09",
       "titulo": "\"Solo lo hacía él\": la costumbre de Ebrima Tunkara cada vez que iba a entrenar",
@@ -5095,58 +5188,6 @@
       "fecha": "2026-11-24T16:56:13",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-24T20:48:48.926250"
-    },
-    {
-      "id": "ae7d1c2f4e5b2f12",
-      "titulo": "El Barça intensifica su interés por el delantero de moda: Gustavo Varela",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-intensifica-interes-delantero-moda-136778182",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-24T10:28:51.183872",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T10:28:51.183874"
-    },
-    {
-      "id": "da3ea9dcdd6b420f",
-      "titulo": "Joan Garcia (25 años): \"Mis padres son personas muy sencillas. Su manera de llevar las cosas y de tratar a la gente es algo con lo que he crecido toda mi vida, y sin duda es lo que ha marcado mi forma de ser hoy en día\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/joan-garcia-25-anos-padres-136767501",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-11-24T10:28:51.183084",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T10:28:51.183086"
-    },
-    {
-      "id": "222702175d5ae614",
-      "titulo": "La postura del Barça sobre el futuro de Fermín",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-cierra-puerta-salida-fermin-136778999",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T10:28:51.182301",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T10:28:51.182303"
-    },
-    {
-      "id": "e3961f3050513aba",
-      "titulo": "Lamine Yamal (19 años), sobre sus inversiones: \"Cuando sea mayor, todo el dinero que gane no lo voy a gastar. Tengo la capacidad de dejarle a mis hijos y, al mismo tiempo, disfrutar la vida\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/lamine-yamal-inversiones-dinero-hijos-familia-133555737",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T10:28:51.181679",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T10:28:51.181691"
     }
   ]
 }
