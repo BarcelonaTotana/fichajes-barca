@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T16:38:08.134369Z",
-  "total": 374,
+  "actualizado": "2026-12-24T21:31:42.346045Z",
+  "total": 373,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -327,6 +327,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "1dff1152c72d79df",
+      "titulo": "Hansi Flick: \"Al 2027 le pido la Champions\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/hansi-flick-2027-le-pido-137718021",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T21:31:39.827041",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T21:31:39.827045"
+    },
+    {
+      "id": "c038cb65e6c8c195",
+      "titulo": "Las Navidades más familiares de Flick: de la 'Kartoffelsalat' al 'Glühwein'",
+      "enlace": "https://www.sport.es/es/noticias/barca/navidades-familiares-flick-kartoffelsalat-gluhwein-137706150",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-24T21:31:39.824552",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-24T21:31:39.824568"
+    },
     {
       "id": "d14b5088ebc7e0ee",
       "titulo": "Boulahrouz explica porqué el Barça va a fichar a Nijstad",
@@ -5149,45 +5175,6 @@
       "fecha": "2026-11-25T04:00:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-25T13:38:24.559259"
-    },
-    {
-      "id": "c092418e90f0d952",
-      "titulo": "Balde, ante el partido que puede marcar su futuro en el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/balde-partido-marcar-futuro-barca-136809626",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T20:48:53.462207",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-24T20:48:53.462220"
-    },
-    {
-      "id": "4800952dfa58fe37",
-      "titulo": "De Jong desmiente el bulo local sobre Lamine y el GTA VI",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255032/jong-desmiente-bulo-local-sobre-lamine-gta-vi.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T17:10:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T20:48:48.925983"
-    },
-    {
-      "id": "3cf7feb930e3837f",
-      "titulo": "\"Queremos ayudar a los árbitros, pero ellos también deben ayudar\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255027/queremos-ayudar-arbitros-deben-ayudar.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-24T16:56:13",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-24T20:48:48.926250"
     }
   ]
 }
