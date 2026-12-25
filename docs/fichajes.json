@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T21:31:42.346045Z",
+  "actualizado": "2026-12-25T08:10:09.855095Z",
   "total": 373,
   "cerradas": [
     "alejandro balde",
@@ -327,6 +327,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "09f229bf8064fa6f",
+      "titulo": "¿Por qué se ha roto el fichaje de Hidaoui por el Barça?",
+      "enlace": "https://www.sport.es/es/noticias/barca/roto-fichaje-hidaoui-barca-137811321",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "avanzado",
+      "fecha": "2026-12-25T08:10:07.429298",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-25T08:10:07.429310"
+    },
+    {
+      "id": "9e2233d18332dbbe",
+      "titulo": "Raphinha: compromiso de capitán y resiliencia para triunfar en el Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266685/raphinha-compromiso-capitan-resiliencia-triunfar-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-25T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-25T08:10:03.562177"
+    },
     {
       "id": "1dff1152c72d79df",
       "titulo": "Hansi Flick: \"Al 2027 le pido la Champions\"",
@@ -5149,32 +5175,6 @@
       "fecha": "2026-11-25T10:42:03",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-25T13:38:24.557502"
-    },
-    {
-      "id": "256e71e5d09f6ee6",
-      "titulo": "Vinculan al Barça con dos talentos ofensivos de la Bundesliga",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255220/vinculan-barca-dos-talentos-ofensivos-bundesliga.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T07:29:31",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-25T13:38:24.558066"
-    },
-    {
-      "id": "8c11a2031f3ee0ba",
-      "titulo": "Rotaciones necesarias",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255194/rotaciones-necesarias.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T04:00:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-25T13:38:24.559259"
     }
   ]
 }
