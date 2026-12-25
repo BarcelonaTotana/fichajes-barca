@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T15:43:13.693533Z",
-  "total": 373,
+  "actualizado": "2026-12-25T20:55:29.569843Z",
+  "total": 370,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -275,6 +275,7 @@
     "d0a5f9c127f365b3",
     "d14b5088ebc7e0ee",
     "d1678f114989da7e",
+    "d2e9d2be75989124",
     "d4d777d16cfe4c56",
     "d4ebb77aa0dbc532",
     "d50e311752fe32b0",
@@ -332,6 +333,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "d2e9d2be75989124",
+      "titulo": "El Barça acerca posturas para fichar a Hidaoui",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-acerca-posturas-fichar-hidaoui-137827962",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "here_we_go",
+      "fecha": "2026-12-25T20:55:26.786130",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-25T20:55:26.786134"
+    },
+    {
+      "id": "c9a5d3a75dcde466",
+      "titulo": "El Barça vuelve a tener un lío con Ter Stegen",
+      "enlace": "https://www.sport.es/es/noticias/barca/barca-vuelve-lio-ter-stegen-137828149",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-25T20:55:26.785132",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-25T20:55:26.785143"
+    },
     {
       "id": "0f0fc40cfba7c142",
       "titulo": "Ben White, otro central en el radar del Barça",
@@ -5115,71 +5142,6 @@
       "fecha": "2026-11-25T22:45:26.065816",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-25T22:45:26.065828"
-    },
-    {
-      "id": "3557c4643cec3739",
-      "titulo": "El mosqueo de Flick tras el gol del Sabah: golpea un balón y se quita la chaqueta",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255548/mosqueo-flick-gol-sabah-golpea-balon-quita-chaqueta.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T20:51:10",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-25T22:45:22.032424"
-    },
-    {
-      "id": "9315811f0b271c68",
-      "titulo": "El enorme mosqueo de Flick tras el gol del Sabah",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255548/mosqueo-flick-gol-sabah-golpea-balon-quita-chaqueta.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T20:51:10",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T04:30:03.115562"
-    },
-    {
-      "id": "353eaae7d96805a2",
-      "titulo": "El mosqueo de Flick tras el gol del Sabah",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255548/mosqueo-flick-gol-sabah-golpea-balon-quita-chaqueta.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T20:51:10",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.707384"
-    },
-    {
-      "id": "ec69813e2de7ccee",
-      "titulo": "Flick: \"Lo podemos hacer mejor, pero estoy contento\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255549/flick-hacerlo-mejor-contento.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T20:35:27",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-25T22:45:22.032764"
-    },
-    {
-      "id": "132d72abd338ebdf",
-      "titulo": "Balde: asistencia para reivindicarse y salida accidentada",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255525/balde-asistencia-reivindicarse-salida-accidentada.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-25T19:42:35",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-25T22:45:22.033362"
     }
   ]
 }
