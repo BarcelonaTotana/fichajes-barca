@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T14:04:02.047493Z",
-  "total": 359,
+  "actualizado": "2026-12-26T18:48:25.905076Z",
+  "total": 361,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -146,6 +146,7 @@
     "60aab99595f32edf",
     "62e748acf1dcaf9c",
     "6314531865da6953",
+    "63261a38f9ad71b7",
     "633a89e9f69ef0b1",
     "6389b98a77603218",
     "643d5176f36e29d4",
@@ -215,6 +216,7 @@
     "a0980472e0fcabb0",
     "a0f6cc383777f3a3",
     "a3ccb28c035bbe82",
+    "a41213895ebbe5c1",
     "a439cf98babd184a",
     "a5f2e86bee7ca398",
     "a6a4505cce06ed66",
@@ -300,6 +302,7 @@
     "e77705c69d52f74e",
     "e782389e796629b0",
     "e8267291c93a29f1",
+    "e87fd5b094d067f7",
     "e8b5216ed2243366",
     "e96636ed75431278",
     "e9c7014657f2b01e",
@@ -333,6 +336,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "e87fd5b094d067f7",
+      "titulo": "Marotta confirma los contactos del Barça por Lautaro: \"Dejamos claro que no estaba en venta\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/marotta-confirma-contactos-barca-lautaro-137841533",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T18:48:21.982478",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T18:48:21.982483"
+    },
+    {
+      "id": "a41213895ebbe5c1",
+      "titulo": "Iraola da el visto bueno a Balde, pero el Liverpool aún no negocia con el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/iraola-da-visto-bueno-balde-137842589",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-26T18:48:21.981052",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T18:48:21.981056"
+    },
+    {
+      "id": "2bf3e988af4214b4",
+      "titulo": "Amaral, pieza clave para traer a Nijstad",
+      "enlace": "https://www.sport.es/es/noticias/barca/amaral-pieza-clave-traer-nijstad-137768068",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-26T18:48:21.979792",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T18:48:21.979802"
+    },
+    {
+      "id": "63261a38f9ad71b7",
+      "titulo": "Flick frena la salida de Balde en enero",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267023/flick-frena-salida-balde-enero.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-26T18:23:03",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-26T18:48:18.380253"
+    },
     {
       "id": "35b33c54452710ac",
       "titulo": "Eusebio aconseja a Hamza que se marche al Ajax",
@@ -4973,32 +5028,6 @@
       "fecha": "2026-11-26T21:54:31",
       "fuente_feed": "Barça Atlètic",
       "visto_por_primera_vez": "2026-11-27T04:57:42.834598"
-    },
-    {
-      "id": "0734ded62cfadd16",
-      "titulo": "El Barça, por delante del Real Madrid entre los favoritos para ganar la Champions",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-delante-real-madrid-favoritos-136876547",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T14:18:05.304824",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:05.304829"
-    },
-    {
-      "id": "431bd5ce455dd46e",
-      "titulo": "Lesión de Alejandro Balde: parte médico oficial, qué tiene y cuántos partidos se perderá con el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/lesion-alejandro-balde-parte-medico-136870385",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-26T14:18:05.302934",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:05.302948"
     }
   ]
 }
