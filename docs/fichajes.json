@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T06:59:19.073348Z",
+  "actualizado": "2026-12-26T14:04:02.047493Z",
   "total": 359,
   "cerradas": [
     "alejandro balde",
@@ -333,6 +333,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "35b33c54452710ac",
+      "titulo": "Eusebio aconseja a Hamza que se marche al Ajax",
+      "enlace": "https://www.sport.es/es/noticias/barca/eusebio-aconseja-hamza-marche-ajax-137835196",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "oficial",
+      "fecha": "2026-12-26T14:03:59.635423",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T14:03:59.635425"
+    },
+    {
+      "id": "116870ec2803f0e2",
+      "titulo": "El elogio de Fernando Hierro a Cubarsí: \"Parece que tiene 28 años\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/elogio-fernando-hierro-cubarsi-parece-137836259",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T14:03:59.634581",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T14:03:59.634584"
+    },
+    {
+      "id": "bf5dbf78de64354c",
+      "titulo": "Baño de masas de Kounde en Benín",
+      "enlace": "https://www.sport.es/es/noticias/barca/bano-masas-kounde-benin-137837394",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T14:03:59.633575",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T14:03:59.633578"
+    },
+    {
+      "id": "a9e5027f84fb4511",
+      "titulo": "El segundo gran 'salto' de Lamine Yamal en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/segundo-gran-salto-lamine-yamal-137138575",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T14:03:59.632840",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T14:03:59.632854"
+    },
+    {
+      "id": "c233bcf9e6cc74dd",
+      "titulo": "Las promesas del Barça a seguir en este 2027",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266891/promesas-barca-seguir-2027.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-26T10:19:32",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-26T14:03:56.047696"
+    },
     {
       "id": "d2e9d2be75989124",
       "titulo": "El Barça acerca posturas para fichar a Hidaoui",
@@ -4934,71 +4999,6 @@
       "fecha": "2026-11-26T14:18:05.302934",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-26T14:18:05.302948"
-    },
-    {
-      "id": "e5ea354f7edd5559",
-      "titulo": "Cristina Belloque Acauso: \"Los contratos en el fútbol ya no son números, son también reputación, redes y big data\"",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVVHZk41OEVIWjdPc3RhTDhaRF95ZWxpTjVsNFRoay1KZHh0RUFMQ1BvUEN3VTlkNTJ5ZmRPVXljMXBidHJQNy1OZEZJOFdpalJiaWpjQWJUUzNrdjFQQXJULWowQUxJcGRmVFJDRDhUdlJDRkRlZDZfOGM5SXlzdHhhNll5ZFIyWDhHMm9xVWMyYlFVbUVJ?oc=5",
-      "medio": "FC Barcelona (oficial)",
-      "tier": 0,
-      "tier_etiqueta": "OFICIAL",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T13:33:07",
-      "fuente_feed": "FC Barcelona (oficial)",
-      "visto_por_primera_vez": "2026-11-29T02:27:25.808434"
-    },
-    {
-      "id": "6a8309e3936a225d",
-      "titulo": "Gerard López explica su versión sobre el 'caso Negreira': \"Para mí eran informes de total utilidad\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255454/gerard-lopez-rompe-silencio-sobre-caso-negreira-mi-informes-total-utilidad.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-26T12:11:04",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.704169"
-    },
-    {
-      "id": "60af296a964ae9d9",
-      "titulo": "De Jong crece como líbero: sin fallo en Bakú",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255797/jong-crece-libero-fallo-baku.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T12:07:18",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.704660"
-    },
-    {
-      "id": "d599669b34f405cf",
-      "titulo": "Tres destinos para una cesión de Bisiwu",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255703/tres-destinos-cesion-bisiwu.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-26T08:56:19",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.705262"
-    },
-    {
-      "id": "84c9ca7911842e44",
-      "titulo": "El Barça, un año más con La Marató de 3Cat",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255680/barca-ano-marato-3cat.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-26T07:26:28",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.705583"
     }
   ]
 }
