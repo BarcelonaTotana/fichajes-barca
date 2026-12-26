@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T18:48:25.905076Z",
-  "total": 361,
+  "actualizado": "2026-12-26T22:32:19.713955Z",
+  "total": 363,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -337,6 +337,32 @@
   ],
   "noticias": [
     {
+      "id": "1db97b7d98c0ad68",
+      "titulo": "Portazo del Arsenal al Barça por Mosquera",
+      "enlace": "https://www.sport.es/es/noticias/barca/portazo-arsenal-barca-mosquera-137843745",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T22:31:26.411394",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-26T22:31:26.411404"
+    },
+    {
+      "id": "ed690bcd39684227",
+      "titulo": "El Bayern piensa en la misma solución puente que adoptó el Barça: Rashford",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267065/bayern-piensa-solucion-puente-adopto-barca-rashford.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T21:34:09",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-26T22:31:23.210157"
+    },
+    {
       "id": "e87fd5b094d067f7",
       "titulo": "Marotta confirma los contactos del Barça por Lautaro: \"Dejamos claro que no estaba en venta\"",
       "enlace": "https://www.sport.es/es/noticias/barca/marotta-confirma-contactos-barca-lautaro-137841533",
@@ -374,6 +400,19 @@
       "fecha": "2026-12-26T18:48:21.979792",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-12-26T18:48:21.979802"
+    },
+    {
+      "id": "f693843b597d7db5",
+      "titulo": "Hazard y la lista de ex madridistas que, tras salir del Madrid, ponen a Messi en la cima",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267017/hazard-lista-ex-madridistas-salir-madrid-ponen-messi-cima.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T18:47:46",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-26T22:31:23.210835"
     },
     {
       "id": "63261a38f9ad71b7",
@@ -5015,19 +5054,6 @@
       "fecha": "2026-11-26T23:05:24.682768",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-26T23:05:24.682783"
-    },
-    {
-      "id": "8e1199da6e10007d",
-      "titulo": "Jordi Cruyff llama a la puerta de Deco para llevarse a un fichaje del Barça sin minutos: ¿cesión a la vista?",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl9ISl9ja3ZVeS1BdDkzYVhSS2I3MmtiSVprbmFDWnFCTGMySE12d24wVDVoSkRfTE5vWWtZTC1sSUpGZVducGtRTWluVGtrd1FkTm9fb1FZczlQUnFZWVdCREZVYVVzUEZlMmlpNkRQTllEdDVGc0tGMWcyVHBqTkJDekFzM21KZDJKakg2ajA0WUhwZW5HSFRKYTlNQm1RUkdCRF9vWVZkVTZQVWFzV2hKLWxQclpDOEg0VVd3aU1wZ3MwcmgtQkdibGc2T3dzMmJDTtIB2gFBVV95cUxNTDl5bk1abXc1bnJNUzZHSDJNOEV5LXJ2NEZMTVhYMDhMWXdLSXItcU02OWFZaG9lTTg2NFcxWjI0dlpGZ2tIMUk5bUItN250bjlmSVVvd2k5UTRDSFZ0czdTWk84ckgybmhEOXdTZ2NYeWtXZVdYZHlnV0s2S0lrSm9kdjZXamw0OTFjR1loeXNmWWM3azNUTjFxYkFFT2txMHVnd2hodlplZEtYSmk2dENqQ3haM09FdmlWMTFtNk1qQ0M3UXdPYUNsdF9lTTFOUzlrZ09CNVNsQQ?oc=5",
-      "medio": "Crónica Global",
-      "tier": 3,
-      "tier_etiqueta": "Verificar",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T21:54:31",
-      "fuente_feed": "Barça Atlètic",
-      "visto_por_primera_vez": "2026-11-27T04:57:42.834598"
     }
   ]
 }
