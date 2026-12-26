@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T00:55:31.844811Z",
-  "total": 360,
+  "actualizado": "2026-12-26T06:59:19.073348Z",
+  "total": 359,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -4999,19 +4999,6 @@
       "fecha": "2026-11-26T07:26:28",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-26T14:18:01.705583"
-    },
-    {
-      "id": "7652c60d7cf3b14c",
-      "titulo": "Balde y Adeyemi se reivindican en Bakú",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255655/balde-adeyemi-reivindican-baku.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-26T14:18:01.706121"
     }
   ]
 }
