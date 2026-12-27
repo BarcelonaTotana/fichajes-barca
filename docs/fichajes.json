@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T19:40:20.267427Z",
-  "total": 364,
+  "actualizado": "2026-12-27T23:16:55.565059Z",
+  "total": 359,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -337,6 +337,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "6864854344300c6b",
+      "titulo": "Josué Caicedo vuelve convencido de que el Barça ejecutará su compra",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267299/josue-caicedo-vuelve-convencido-barca-ejecutara-compra.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-27T20:25:13",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-27T23:16:48.977888"
+    },
     {
       "id": "78a19a3ed2069495",
       "titulo": "Adeyemi vuelve a su rol 'original' en el Barça",
@@ -4990,84 +5003,6 @@
       "fecha": "2026-11-28T05:30:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-28T13:41:46.985365"
-    },
-    {
-      "id": "f6197f350d5b79db",
-      "titulo": "La virtud oculta de Joan Garcia como salvavidas del Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/virtud-oculta-joan-garcia-salvavidas-136915409",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T23:03:13.274166",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.274169"
-    },
-    {
-      "id": "67ce5f7add2a7675",
-      "titulo": "“Sería ideal que 'Crackòvia' volviera con un triplete del Barça”",
-      "enlace": "https://www.sport.es/es/noticias/barca/seria-ideal-crackovia-volviera-triplete-136260402",
-      "medio": "sport.es",
-      "tier": 1,
-      "tier_etiqueta": "Fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-27T23:03:13.273220",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.273224"
-    },
-    {
-      "id": "2e4e184476fcb6a4",
-      "titulo": "Leo Román resurge de entre las críticas y amenaza al Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/leo-roman-resurge-criticas-amenaza-136940118",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-27T23:03:13.270166",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.270171"
-    },
-    {
-      "id": "e5610f47795dc886",
-      "titulo": "El doble rasero de Ancelotti con Mourinho y Flick que perjudica al Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/doble-rasero-ancelotti-mourinho-flick-136904843",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T23:03:13.267224",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.267227"
-    },
-    {
-      "id": "09314097b1a676f3",
-      "titulo": "La intrahistoria de la salida de Casadó del Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/intrahistoria-salida-casado-barca-deportivo-136937382",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "avanzado",
-      "fecha": "2026-11-27T23:03:13.265594",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.265597"
-    },
-    {
-      "id": "535da223ada9ad3b",
-      "titulo": "Vitor Roque: \"En el Barça no tuve el apoyo del entrenador, apenas me hablaban\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/vitor-roque-barca-tuve-apoyo-136948615",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T23:03:13.264393",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:13.264406"
     }
   ]
 }
