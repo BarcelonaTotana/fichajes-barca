@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T01:50:11.140385Z",
-  "total": 361,
+  "actualizado": "2026-12-27T07:52:16.499782Z",
+  "total": 360,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -336,6 +336,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "b63f6dd0c86b3a89",
+      "titulo": "Misión cumplida",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004266934/mision-cumplida.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-27T07:52:10.424059"
+    },
     {
       "id": "c55e806d3dcc360d",
       "titulo": "Xavi Espart: \"Tener la confianza de Flick lo es todo\"",
@@ -5002,32 +5015,6 @@
       "fecha": "2026-11-27T14:50:03.424238",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-27T14:50:03.424252"
-    },
-    {
-      "id": "7cbb4950d7059cd9",
-      "titulo": "Bakú y Coruña: más kilómetros de vuelo, imposible",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004256107/baku-coruna-kilometros-vuelo-imposible.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T07:36:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-27T14:49:59.125890"
-    },
-    {
-      "id": "649bd804a286e2fc",
-      "titulo": "1.899 partidos, once jugadores y una sola solución: llega el nuevo juego de SPORT",
-      "enlace": "https://www.sport.es/es/noticias/barca/1-899-partidos-once-jugadores-136904416",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-27T04:57:41.390749",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T04:57:41.390762"
     }
   ]
 }
