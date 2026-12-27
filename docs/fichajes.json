@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T07:52:16.499782Z",
-  "total": 360,
+  "actualizado": "2026-12-27T15:04:17.551606Z",
+  "total": 362,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -336,6 +336,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "ed9f547822d60024",
+      "titulo": "Los ‘regalos’ más esperados de Flick: los plazos de los lesionados del Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/regalos-esperados-flick-plazos-lesionados-137850733",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T15:04:15.126949",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-27T15:04:15.126953"
+    },
+    {
+      "id": "1687dc199bee3a4a",
+      "titulo": "Pau Cubarsí (19 años): \"No he tenido tiempo de darme cuenta de lo que estoy haciendo, pero con los años me voy a dar cuenta\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/pau-cubarsi-estudios-tiempo-infancia-132674140",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T15:04:15.125240",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-27T15:04:15.125254"
+    },
+    {
+      "id": "a2d42652761428b0",
+      "titulo": "Nuevas imágenes de los progresos en los palcos VIP del Spotify Camp Nou",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267160/nuevas-imagenes-progresos-palcos-vip-spotify-camp-nou.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T12:33:48",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-27T15:04:11.259294"
+    },
     {
       "id": "b63f6dd0c86b3a89",
       "titulo": "Misión cumplida",
@@ -5002,19 +5041,6 @@
       "fecha": "2026-11-27T18:11:28",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-27T23:03:09.786084"
-    },
-    {
-      "id": "6c32274243ff1c29",
-      "titulo": "Casadó: \"Me sabe mal el momento por el que está pasando Balde\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/casado-mal-momento-pasando-balde-136925104",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T14:50:03.424238",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-27T14:50:03.424252"
     }
   ]
 }
