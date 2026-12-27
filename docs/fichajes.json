@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T15:04:17.551606Z",
-  "total": 362,
+  "actualizado": "2026-12-27T19:40:20.267427Z",
+  "total": 364,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -58,6 +58,7 @@
     "12104adbc07a780e",
     "130411507595db83",
     "144b4adf2f0882a5",
+    "145f6a464f71876b",
     "1567e55836f60ac1",
     "158ac38fd80cae55",
     "158c66cbb29b7567",
@@ -337,6 +338,32 @@
   ],
   "noticias": [
     {
+      "id": "78a19a3ed2069495",
+      "titulo": "Adeyemi vuelve a su rol 'original' en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/adeyemi-vuelve-rol-original-barca-137848174",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T19:40:17.244888",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-27T19:40:17.244892"
+    },
+    {
+      "id": "6f9b8e399e0cdb09",
+      "titulo": "Encuesta SPORT: ¿Lamine o Mbappé? ¿Laporta o Florentino? ¿Quién ganará la Liga y la Champions?",
+      "enlace": "https://www.sport.es/es/noticias/barca/encuesta-sport-lamine-o-mbappe-137860057",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2026-12-27T19:40:17.242573",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-27T19:40:17.242584"
+    },
+    {
       "id": "ed9f547822d60024",
       "titulo": "Los ‘regalos’ más esperados de Flick: los plazos de los lesionados del Barça",
       "enlace": "https://www.sport.es/es/noticias/barca/regalos-esperados-flick-plazos-lesionados-137850733",
@@ -543,6 +570,19 @@
       "fecha": "2026-12-26T14:03:59.632840",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-12-26T14:03:59.632854"
+    },
+    {
+      "id": "145f6a464f71876b",
+      "titulo": "Barça-Real Madrid: La magia del Clásico llega al Palau",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFZjdDJxTmlOUGxWUUd4Y3hKaDYxWV9BVndxUFhvcVQ3V1R5cDR6MXVHcEM0UzZxWFExTUNDY3FTc1gxMV9PUnpuT2p5Q0l1dUVQUzFyRXNYb0tyakM1VU1RYVotM0lodnZLQXZ6Z01zQW1kYlFlM0VLc2lrTHpqekk3aVNReWx0eUE?oc=5",
+      "medio": "FC Barcelona (oficial)",
+      "tier": 0,
+      "tier_etiqueta": "OFICIAL",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-26T11:58:00",
+      "fuente_feed": "FC Barcelona (oficial)",
+      "visto_por_primera_vez": "2026-12-27T19:40:12.006502"
     },
     {
       "id": "c233bcf9e6cc74dd",
@@ -5028,19 +5068,6 @@
       "fecha": "2026-11-27T23:03:13.264393",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-27T23:03:13.264406"
-    },
-    {
-      "id": "6e02f2977a2e1c69",
-      "titulo": "La respuesta de Dani Olmo sobre su futuro que encantará a los barcelonistas",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004256353/respuesta-dani-olmo-sobre-futuro-encantara-barcelonistas.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-27T18:11:28",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-27T23:03:09.786084"
     }
   ]
 }
