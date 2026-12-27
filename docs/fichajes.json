@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T22:32:19.713955Z",
-  "total": 363,
+  "actualizado": "2026-12-27T01:50:11.140385Z",
+  "total": 361,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -336,6 +336,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "c55e806d3dcc360d",
+      "titulo": "Xavi Espart: \"Tener la confianza de Flick lo es todo\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/xavi-espart-confianza-flick-137848414",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T01:50:08.662002",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-27T01:50:08.662015"
+    },
     {
       "id": "1db97b7d98c0ad68",
       "titulo": "Portazo del Arsenal al Barça por Mosquera",
@@ -5015,45 +5028,6 @@
       "fecha": "2026-11-27T04:57:41.390749",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-27T04:57:41.390762"
-    },
-    {
-      "id": "270fcf38db2bcdcc",
-      "titulo": "Gordon confidencial: un inglés de otra época",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004255978/gordon-confidencial-ingles-epoca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T23:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-27T04:57:37.342070"
-    },
-    {
-      "id": "8889c878825022c5",
-      "titulo": "El Barça la toca más que nadie en Europa",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-toca-nadie-europa-136890716",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T23:05:24.685097",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-26T23:05:24.685102"
-    },
-    {
-      "id": "a9f5b522a78aa97f",
-      "titulo": "Pau Cubarsí (19 años): \"Estar en la Masia es lo que me ha convertido en el futbolista que soy. Me encanta tener buena colocación, intentar ser un líder desde atrás y, sobre todo, sacar la pelota desde la base\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/pau-cubarsi-19-anos-masia-136894748",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-26T23:05:24.682768",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-26T23:05:24.682783"
     }
   ]
 }
