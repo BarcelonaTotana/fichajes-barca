@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T02:56:20.941857Z",
-  "total": 361,
+  "actualizado": "2026-12-28T10:56:08.670694Z",
+  "total": 363,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -338,6 +338,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "6b9b83883155ffe9",
+      "titulo": "La decisión más difícil de Cesc Fàbregas: \"Soñaba con volver al Barça\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/decision-dificil-cesc-fabregas-volvi-barcelona-arsenal-137869155",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T10:56:06.279362",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-28T10:56:06.279376"
+    },
+    {
+      "id": "3e777c7f3e7e45a6",
+      "titulo": "Rodri, el mejor fichaje y Raphinha, MVP del 2026",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267328/rodri-mejor-fichaje-raphinha-mvp-2026.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T10:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T10:56:02.680178"
+    },
+    {
+      "id": "caa090da31dd4473",
+      "titulo": "Raphinha, el más valorado",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267316/raphinha-valorado.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T10:56:02.680927"
+    },
+    {
+      "id": "72abdf98c2b5ea6c",
+      "titulo": "Koundé y Balde, los más transferibles para la afición",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267272/kounde-balde-transferibles-aficion.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T10:56:02.681146"
+    },
     {
       "id": "474fbe7efa7e92ab",
       "titulo": "¡Vinicius se ofrece al Barça!",
@@ -5004,32 +5056,6 @@
       "fecha": "2026-11-28T13:41:50.656945",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-28T13:41:50.656958"
-    },
-    {
-      "id": "b7bc11170b4188d3",
-      "titulo": "Flick confirma las altas de Lamine, Rodri y Christensen y las bajas de Balde y Bernal",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256539/entrenamiento-barcelona-deportivo-coruna.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T10:47:54",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:46.984512"
-    },
-    {
-      "id": "c9474f34b9666f92",
-      "titulo": "Casadó: \"A los laterales ya les he dicho qué es lo que desquicia a Lamine\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256317/casado-laterales-les-he-dicho-desquicia-lamine.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:46.985365"
     }
   ]
 }
