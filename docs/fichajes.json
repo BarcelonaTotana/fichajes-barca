@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T10:56:08.670694Z",
-  "total": 363,
+  "actualizado": "2026-12-28T21:22:43.982697Z",
+  "total": 362,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -338,6 +338,84 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "4b6e4b05ae6730af",
+      "titulo": "Jesse Bisiwu, un 2027 para dar el gran salto en el Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/jesse-bisiwu-2027-dar-gran-137845981",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "oficial",
+      "fecha": "2026-12-28T21:22:41.388571",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-28T21:22:41.388576"
+    },
+    {
+      "id": "edfa27ce1c78bc19",
+      "titulo": "Las razones por las que Balde no se va del Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/razones-balde-barca-137885846",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T21:22:41.387162",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-28T21:22:41.387176"
+    },
+    {
+      "id": "ff085c7059c3410a",
+      "titulo": "Las claves de la continuidad de Balde en el Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267666/claves-continuidad-balde-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T19:55:02",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T21:22:34.307227"
+    },
+    {
+      "id": "0f97516434f1315a",
+      "titulo": "Josué Caicedo, futbolista de Liga de Quito cedido al Barça Atlètic, revela su deseo para el 2027: “Sueño con quedarme en el Barcelona y sé que lo conseguiré”",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQbS1JOGdfRUdIQWRfRTAyZnBFMkUycmxlRktTemxsQWF4WExWMm5uank0aW5jc1ZHM0c0QkVmdEliS2x0akhwNWMzOVB6QndmSUJWUnU0Tk55TkRnRXBoLVl1THR2QS1JOThaM2NrY2hkU2dMa25RLXloR3dHaGJVVEVhMUxDN0JjNmxGS2tmRS1tT3B3N3lfbW9BWENYOVFvYUdkZ0pBaVR5UTQwX29uUkdWMHZiSFdOd19UVV9uS2xReXFXYlRFR3FENm93T1g1bzFZMWFNM3BtRzVWU1JGd19Fb3FZUHM0djFucDhUOXZGTkN2VnNLRUhEVjNYUzUxdXFjdWQ0VmwzZGNodkRRcVdSdThyMnRTOGdkNS1Nak5Lc1RHVGJ1ZtIBvAJBVV95cUxOcXRpY0NHLW03TGFPQzRkamhNdl9hWFZXRTNCcVFRU3VEc0xReXc2cUVieHFFc0VMb3pTRGlrZU9ueFAySm1FbHdhOUg4dDdsdXhNZWRvNTJzTzBqNFM0dlJ4NVYxQV9zQlVaampHRWJ1RDNwLUNyekJ2S0xYR1F3TUV1NTlvM21sYWptS1AxTUZpenIwQ0xrekVUbUZzNG9nUGlmaXFEUFVtelVuYTEtSGFINjFEZXl4dHJhQURuYV9SM1UwSVdPS19LMTlKUUpkRmlZaklsNnhqblFjQkoyQUs5OFBKUmpxWGRFZWd6bTlWME1WZUoxejRQSG9yaDBSNjd4VDlOV1hyN3FiUmVNSnJOX1pPd1ZGb3oyMHNhVDVGbUxQSzRmRGxINjFmSGppN3ItQjhBS21sUnNf?oc=5",
+      "medio": "El Universo",
+      "tier": 3,
+      "tier_etiqueta": "Verificar",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-28T18:58:00",
+      "fuente_feed": "Barça Atlètic",
+      "visto_por_primera_vez": "2026-12-28T21:22:42.962704"
+    },
+    {
+      "id": "3fd0b24c57c1f030",
+      "titulo": "Lamine, Mejor Jugador de la Liga 2025-26, sucede a Raphinha",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267521/lamine-mejor-jugador-liga-2025-26.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-28T15:49:12",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T21:22:34.308300"
+    },
+    {
+      "id": "f303d6a3badaefd8",
+      "titulo": "Haaland, Flick y Raphinha, protagonistas de la encuesta exclusiva de MD",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267549/haaland-flick-raphinha-protagonistas-encuesta-exclusiva-md.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-28T14:47:20",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T21:22:34.308794"
+    },
     {
       "id": "6b9b83883155ffe9",
       "titulo": "La decisión más difícil de Cesc Fàbregas: \"Soñaba con volver al Barça\"",
@@ -4965,97 +5043,6 @@
       "fecha": "2026-11-28T21:25:33.956647",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-28T21:25:33.956659"
-    },
-    {
-      "id": "814a97a4e9621455",
-      "titulo": "La lista para viajar a A Coruña con Rodri, Christensen y una perla del filial",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-28T17:07:58",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-28T21:25:29.147443"
-    },
-    {
-      "id": "563100827cc523d6",
-      "titulo": "La lista del Barça para viajar a A Coruña con Rodri, Christensen y una perla del filial",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-11-28T17:07:58",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-29T10:51:59.269209"
-    },
-    {
-      "id": "0cf7ecce7df3d9a2",
-      "titulo": "Seis ex del Barça en Riazor",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256536/seis-ex-barca-riazor.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T14:13:54",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-28T21:25:29.147876"
-    },
-    {
-      "id": "bf3a8fee4e969b89",
-      "titulo": "Buenas noticias para Hansi Flick",
-      "enlace": "https://www.sport.es/es/noticias/barca/buenas-noticias-hansi-flick-136955243",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-28T13:41:50.659987",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:50.659990"
-    },
-    {
-      "id": "7d16520b6aec8be9",
-      "titulo": "RC Deportivo - FC Barcelona: horario y dónde ver el partido de la jornada 14 de LaLiga EA Sports 2026/27",
-      "enlace": "https://www.sport.es/es/noticias/barca/deportivo-coruna-barcelona-horario-donde-ver-136955782",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T13:41:50.659042",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:50.659044"
-    },
-    {
-      "id": "79d9fb850a86bcc9",
-      "titulo": "Flick no se esconde: \"Cuando firmas el contrato con el Barça ya sabes lo que te espera, pero tengo la sensación de que también lo saben los jugadores\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/flick-esconde-firmas-contrato-barca-136957275",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T13:41:50.658109",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:50.658112"
-    },
-    {
-      "id": "36591d641d5d906e",
-      "titulo": "Flick: \"Por nuestro estilo, es importante que los jugadores estén frescos\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/flick-estilo-importante-jugadores-frescos-136956890",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T13:41:50.656945",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-28T13:41:50.656958"
     }
   ]
 }
