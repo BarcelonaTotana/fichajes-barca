@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T23:16:55.565059Z",
-  "total": 359,
+  "actualizado": "2026-12-28T02:56:20.941857Z",
+  "total": 361,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -124,6 +124,7 @@
     "453094db5a144892",
     "468a8f69c2850cce",
     "4692d175baf75ffa",
+    "474fbe7efa7e92ab",
     "4770239cdf8a4405",
     "4771cdb28f41e02e",
     "489b8169d6e82696",
@@ -337,6 +338,32 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "474fbe7efa7e92ab",
+      "titulo": "¡Vinicius se ofrece al Barça!",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T23:12:16",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T02:56:13.782677"
+    },
+    {
+      "id": "8b46c4739eb730f0",
+      "titulo": "Haaland, el fichaje soñado para el verano",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267262/haaland-fichaje-sonado-verano.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-27T23:11:10",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-28T02:56:13.783114"
+    },
     {
       "id": "6864854344300c6b",
       "titulo": "Josué Caicedo vuelve convencido de que el Barça ejecutará su compra",
