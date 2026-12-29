@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T03:53:57.262484Z",
-  "total": 362,
+  "actualizado": "2026-12-29T12:00:05.715745Z",
+  "total": 363,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -338,6 +338,71 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "faf23404f58cf9ea",
+      "titulo": "Ni Haaland ni Julián Álvarez: Maldini desvela cuál es el jugador perfecto para reforzar la plantilla del Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/haaland-julian-alvarez-maldini-desvela-137898043",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T12:00:03.217288",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-29T12:00:03.217304"
+    },
+    {
+      "id": "f0e7afe7005dd2ad",
+      "titulo": "Esta leyenda de la Premier ve a Haaland en el Barça antes que en el Madrid por este motivo",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267821/leyenda-premier-ve-haaland-barca-madrid-motivo.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T10:42:06",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-29T11:59:58.695749"
+    },
+    {
+      "id": "8d414f89a86b0ba2",
+      "titulo": "Pjanic aplaude el \"trabajo formidable\" de Flick y llama \"mago\" a Lamine",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267757/pjanic-aplaude-trabajo-formidable-flick-llama-mago-lamine.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T07:35:06",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-29T11:59:58.696473"
+    },
+    {
+      "id": "c32c9ec2237eb4d6",
+      "titulo": "El Barça, con Lamine y Cubarsí en Dubai, y el Madrid envía a Pitarch a Santander",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267699/barca-lamine-cubarsi-dubai-madrid-envia-pitarch-santander.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T06:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-29T11:59:58.696809"
+    },
+    {
+      "id": "8f061297758c3ae9",
+      "titulo": "El derbi, primer reto de un enero ‘de plantilla’",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267685/derbi-primer-reto-enero-plantilla.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-29T11:59:58.697578"
+    },
     {
       "id": "60ae3e762b5ee4c8",
       "titulo": "¿Cómo le sienta la Navidad al Barça de Flick?",
@@ -4991,58 +5056,6 @@
       "fecha": "2026-11-29T15:12:43",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-29T19:01:30.447210"
-    },
-    {
-      "id": "0c7716f28a7639c9",
-      "titulo": "Ronaldo Nazário desvela por qué se marchó del Barça: \"Yo siempre habría elegido quedarme, pero ellos decidieron que no. Firmamos el nuevo contrato, pero, al final se arrepintieron y dijeron que no podían pagarme tanto\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/ronaldo-nazario-desvela-marcho-barca-136961283",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-11-29T10:52:02.632501",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-29T10:52:02.632503"
-    },
-    {
-      "id": "b8115a498260a134",
-      "titulo": "El Barça se fija en el central Gadou, un nuevo descubrimiento del Dortmund",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-fija-central-gadou-nuevo-136970787",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-29T10:52:02.630985",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-29T10:52:02.630987"
-    },
-    {
-      "id": "45c5b8cbb37fe4ef",
-      "titulo": "El Barça regresa a Riazor: la historia de una rivalidad que marcó una época",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-regresa-riazor-historia-rivalidad-136920037",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-29T10:52:02.630460",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-29T10:52:02.630473"
-    },
-    {
-      "id": "28a515216e128749",
-      "titulo": "El Barça arranca una nueva tradición por su 127º aniversario",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256888/barca-arranca-nueva-tradicion-127o-aniversario.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-29T09:14:39",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-29T10:51:59.267851"
     }
   ]
 }
