@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T21:22:43.982697Z",
+  "actualizado": "2026-12-29T03:53:57.262484Z",
   "total": 362,
   "cerradas": [
     "alejandro balde",
@@ -338,6 +338,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "60ae3e762b5ee4c8",
+      "titulo": "¿Cómo le sienta la Navidad al Barça de Flick?",
+      "enlace": "https://www.sport.es/es/noticias/barca/le-sienta-navidad-barca-flick-137864206",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-29T03:53:54.811942",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-29T03:53:54.811953"
+    },
     {
       "id": "4b6e4b05ae6730af",
       "titulo": "Jesse Bisiwu, un 2027 para dar el gran salto en el Barça",
@@ -5030,19 +5043,6 @@
       "fecha": "2026-11-29T09:14:39",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-11-29T10:51:59.267851"
-    },
-    {
-      "id": "2ed0bf59df5a95ee",
-      "titulo": "El último gesto de Flick con el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/ultimo-gesto-flick-barca-136964848",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-28T21:25:33.956647",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-28T21:25:33.956659"
     }
   ]
 }
