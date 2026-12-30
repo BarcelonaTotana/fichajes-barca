@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T19:51:25.783303Z",
-  "total": 366,
+  "actualizado": "2026-12-30T01:12:03.931079Z",
+  "total": 370,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -339,6 +339,32 @@
   ],
   "noticias": [
     {
+      "id": "bc17ac0adddcaed4",
+      "titulo": "Pau Cubarsí: \"No debemos obsesionarnos con la Champions\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/pau-cubarsi-debemos-obsesionarnos-champions-137921540",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T01:12:01.363607",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T01:12:01.363620"
+    },
+    {
+      "id": "2013c73fcc0afb2d",
+      "titulo": "Yuste explica los detalles del mercado de invierno y desvela su gran objetivo del 2027",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268200/yuste-explica-detalles-mercado-invierno-desvela-gran-objetivo-2027.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T23:41:23",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T01:11:57.874619"
+    },
+    {
       "id": "966fa6dae4921168",
       "titulo": "La cuenta pendiente de Xavi Espart contra el Espanyol",
       "enlace": "https://www.sport.es/es/noticias/barca/cuenta-pendiente-xavi-espart-espanyol-derbi-137867871",
@@ -404,6 +430,19 @@
       "visto_por_primera_vez": "2026-12-29T19:51:18.551957"
     },
     {
+      "id": "92c89c35cf45b250",
+      "titulo": "Hansi Flick se quedó una hora firmando autógrafos tras el entreno de puertas abiertas",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267931/hansi-flick-quedo-hora-firmando-autografos-entreno-puertas-abiertas.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T14:01:16",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T01:11:57.875611"
+    },
+    {
       "id": "aaf273106b40416a",
       "titulo": "Eric: \"Un derbi es lo mejor para comenzar 2027\"",
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267911/eric-derbi-mejor-comenzar-2027.html",
@@ -441,6 +480,19 @@
       "fecha": "2026-12-29T10:42:06",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-29T11:59:58.695749"
+    },
+    {
+      "id": "5bf14b5299645199",
+      "titulo": "Esta leyenda de la Premier ve a Haaland en el Barça antes que en el Real Madrid",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267821/leyenda-premier-ve-haaland-barca-madrid-motivo.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-29T10:42:06",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T01:11:57.876319"
     },
     {
       "id": "8d414f89a86b0ba2",
