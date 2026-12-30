@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T01:12:03.931079Z",
-  "total": 370,
+  "actualizado": "2026-12-30T08:00:17.473322Z",
+  "total": 376,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -53,6 +53,7 @@
     "0f0fc40cfba7c142",
     "0f64cf370f746294",
     "0f6dcf300e0cb34e",
+    "0fd282559630c456",
     "10c093e3e5f4eedd",
     "10ecb8140963287e",
     "12104adbc07a780e",
@@ -338,6 +339,84 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "793e6e28fe2f6881",
+      "titulo": "Jorge Lorenzo, excampeón de MototGP, se rinde al Barça de Flick en Dubái: \"Yo no he visto un Barça corriendo tanto\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/jorge-lorenzo-elogia-barca-flick-137897705",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T08:00:14.605762",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:14.605772"
+    },
+    {
+      "id": "d3dc9e0081897810",
+      "titulo": "El líder examina al nuevo Espanyol",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268169/lider-examina-nuevo-espanyol.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:10.666110"
+    },
+    {
+      "id": "e16dd9733a9fbf3b",
+      "titulo": "Segunda Liga consecutiva del Barça ante Mbappé",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268039/segunda-liga-consecutiva-barca-mbappe.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:10.666550"
+    },
+    {
+      "id": "6bdc808f0334e877",
+      "titulo": "Una confirmación y una duda de cara al derbi",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268175/confirmacion-duda-cara-derbi.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T05:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:10.666909"
+    },
+    {
+      "id": "a3b03dd6628f26e7",
+      "titulo": "Flick, con F de flexible",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004267920/flick-f-flexible.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T05:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:10.667177"
+    },
+    {
+      "id": "0fd282559630c456",
+      "titulo": "La única oferta seria por Balde para enero no fue del Liverpool",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268181/unica-oferta-seria-balde-enero-no-liverpool.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T05:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T08:00:10.667426"
+    },
     {
       "id": "bc17ac0adddcaed4",
       "titulo": "Pau Cubarsí: \"No debemos obsesionarnos con la Champions\"",
