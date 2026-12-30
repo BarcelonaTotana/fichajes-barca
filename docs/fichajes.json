@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T08:00:17.473322Z",
-  "total": 376,
+  "actualizado": "2026-12-30T15:57:59.306291Z",
+  "total": 374,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -339,6 +339,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "8bc169cf1e0df2a8",
+      "titulo": "Lamine repite en una sesión con dos ausencias destacadas",
+      "enlace": "https://www.sport.es/es/noticias/barca/lamine-repite-sesion-ausencias-destacadas-137932172",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2026-12-30T15:57:56.839965",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T15:57:56.839971"
+    },
+    {
+      "id": "dbea7bda6a242639",
+      "titulo": "En Argentina insisten con el interés del Barça por Baroni",
+      "enlace": "https://www.sport.es/es/noticias/barca/argentina-insisten-interes-barca-baroni-137935424",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2026-12-30T15:57:56.839033",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T15:57:56.839045"
+    },
+    {
+      "id": "b8e2ee436bc8f9f1",
+      "titulo": "El campeón de todo que antepuso el Barça al Madrid",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268267/campeon-antepuso-barca-madrid.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T09:59:26",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T15:57:50.093120"
+    },
     {
       "id": "793e6e28fe2f6881",
       "titulo": "Jorge Lorenzo, excampeón de MototGP, se rinde al Barça de Flick en Dubái: \"Yo no he visto un Barça corriendo tanto\"",
@@ -5161,71 +5200,6 @@
       "fecha": "2026-11-30T23:10:45.521332",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-11-30T23:10:45.521346"
-    },
-    {
-      "id": "0b4e188255b397ae",
-      "titulo": "Frenkie, baja hasta 2027",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T15:38:38",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-11-30T23:10:40.780483"
-    },
-    {
-      "id": "ace336b65c70fc2c",
-      "titulo": "El Barça hace los deberes antes de una semana que puede ser clave",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-deberes-semana-clave-136990051",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T09:56:47.257313",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-30T09:56:47.257317"
-    },
-    {
-      "id": "633a89e9f69ef0b1",
-      "titulo": "El Milan encuentra la fórmula para fichar a Balde",
-      "enlace": "https://www.sport.es/es/noticias/barca/milan-encuentra-formula-fichar-balde-137006258",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T09:56:47.256254",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-30T09:56:47.256258"
-    },
-    {
-      "id": "57437a698f406016",
-      "titulo": "Se calienta el futuro de Nijstad",
-      "enlace": "https://www.sport.es/es/noticias/barca/calienta-futuro-nijstad-137006333",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T09:56:47.255062",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-30T09:56:47.255066"
-    },
-    {
-      "id": "a2bf006bc85fbc5a",
-      "titulo": "Maldini desvela la mejoría del Barça: \"Cuando está él, el equipo encuentra ese fútbol coral que necesita\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/maldini-desvela-mejoria-barca-equipo-136993736",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T09:56:47.253760",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-30T09:56:47.253777"
     }
   ]
 }
