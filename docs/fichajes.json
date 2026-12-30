@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T15:57:59.306291Z",
-  "total": 374,
+  "actualizado": "2026-12-30T21:56:03.521806Z",
+  "total": 377,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -339,6 +339,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "c78e90489b930d11",
+      "titulo": "El barcelonismo pone un excelente al equipo de Flick y pide un central",
+      "enlace": "https://www.sport.es/es/noticias/barca/barcelonismo-pone-excelente-equipo-flick-137875228",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T21:56:01.038203",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T21:56:01.038207"
+    },
+    {
+      "id": "a4db548498daa0eb",
+      "titulo": "Szczęsny, el alma en la sombra del vestuario: bromas, veteranía y una despedida que se intuye cerca",
+      "enlace": "https://www.sport.es/es/noticias/barca/szczesny-alma-sombra-vestuario-bromas-137864526",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T21:56:01.036778",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-30T21:56:01.036791"
+    },
+    {
+      "id": "7d039ae86f7aa55a",
+      "titulo": "La 'miniconcesión' de Flick a sus jugadores por la Nochevieja",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268440/miniconcesion-flick-jugadores-nochevieja.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-30T17:37:44",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-30T21:55:56.549878"
+    },
     {
       "id": "8bc169cf1e0df2a8",
       "titulo": "Lamine repite en una sesión con dos ausencias destacadas",
