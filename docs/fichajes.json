@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T17:29:58.554093Z",
-  "total": 370,
+  "actualizado": "2026-12-31T22:48:10.267106Z",
+  "total": 367,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -5109,45 +5109,6 @@
       "fecha": "2026-12-02T05:30:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-02T10:08:34.809437"
-    },
-    {
-      "id": "8e24430668574e10",
-      "titulo": "Neymar: \"Nunca quise irme del Barça\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T20:33:07",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-02T10:08:34.809936"
-    },
-    {
-      "id": "e9d64a6bab881cc2",
-      "titulo": "Neymar: \"No quería irme del Barça\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T20:33:07",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.950017"
-    },
-    {
-      "id": "d39fcab0da94b8bf",
-      "titulo": "La fórmula Flick ante el Atleti se ha visto en dos partidos",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258041/wq.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T18:21:31",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-02T10:08:34.810391"
     }
   ]
 }
