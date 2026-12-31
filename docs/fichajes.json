@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T09:33:49.138857Z",
-  "total": 376,
+  "actualizado": "2026-12-31T17:29:58.554093Z",
+  "total": 370,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -339,6 +339,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "3141d0edc60ee377",
+      "titulo": "El regreso de Lewandowski a la Ciutat Esportiva",
+      "enlace": "https://www.sport.es/es/noticias/barca/regreso-lewandowski-ciutat-esportiva-137957898",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-31T17:29:56.142961",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-31T17:29:56.142964"
+    },
+    {
+      "id": "f839de0b2ae8610f",
+      "titulo": "La gran duda de Flick en el puzle defensivo del Espanyol-Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/gran-duda-flick-puzle-defensivo-137954664",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-31T17:29:56.142148",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-31T17:29:56.142158"
+    },
+    {
+      "id": "920e12dfddc702ec",
+      "titulo": "Los otros derbis de los debutantes culés",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268698/otros-derbis-debutantes-cules.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-31T14:14:01",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-31T17:29:52.143852"
+    },
     {
       "id": "7fdef6f094505054",
       "titulo": "La condición indispensable que puso Nijstad para ir al Barça",
@@ -5109,123 +5148,6 @@
       "fecha": "2026-12-01T18:21:31",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-02T10:08:34.810391"
-    },
-    {
-      "id": "2ac8daff62dea40a",
-      "titulo": "Flick califica el 'caso Julián' como \"pasado\" y se centra en Raphinha: \"Es increíble\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257874/flick-califica-caso-julian-pasado-centra-raphinha-increible.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-12-01T12:42:11",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-02T10:08:34.811862"
-    },
-    {
-      "id": "9ebaeefe231061f8",
-      "titulo": "El consejo de Jaap Stam a Nijstad sobre su fichaje por el Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/consejo-jaap-stam-nijstad-fichaje-137043865",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T11:54:29.322523",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.322526"
-    },
-    {
-      "id": "9fd3581765ac9fa2",
-      "titulo": "El Barça de los récords: Lamine Yamal y Raphinha amenazan cualquier registro conocido",
-      "enlace": "https://www.sport.es/es/noticias/barca/barca-records-lamine-yamal-raphinha-137030290",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T11:54:29.320856",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.320860"
-    },
-    {
-      "id": "b452a6e5c79e44b6",
-      "titulo": "Balde y Christensen, a punto para recibir al Atlético",
-      "enlace": "https://www.sport.es/es/noticias/barca/balde-christensen-punto-recibir-atletico-137048624",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T11:54:29.318989",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.318993"
-    },
-    {
-      "id": "4ed2cd63f5213119",
-      "titulo": "Anna Roca, tutora de Marc Casadó en el colegio: \"Tiré todos los materiales y los únicos exámenes que guardé eran los suyos. Lo hacía tan bien que en lugar de elaborar yo la respuesta para corregir los controles, revisaba el suyo\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/anna-roca-tutora-marc-casado-137046164",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T11:54:29.318197",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.318200"
-    },
-    {
-      "id": "605b7d29b8d73626",
-      "titulo": "Frenazo al Barça por Yassir Zabiri: \"Las posibilidades de que salga de Santander antes del 30 de junio son cero\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/frenazo-barca-yassir-zabiri-posibilidades-137049392",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "avanzado",
-      "fecha": "2026-12-01T11:54:29.317050",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.317053"
-    },
-    {
-      "id": "58d057512b21e3b3",
-      "titulo": "Lesión de Frenkie de Jong: comunicado médico oficial, qué tiene y cuántos partidos del Barça se perderá",
-      "enlace": "https://www.sport.es/es/noticias/barca/lesion-frenkie-jong-comunicado-medico-oficial-137052464",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-12-01T11:54:29.315897",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:29.315911"
-    },
-    {
-      "id": "1c975c48fd475b9b",
-      "titulo": "El Barça hace oficial la lesión de De Jong",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257837/barca-confirma-lesion-jong-gemelo-interno.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-12-01T11:36:57",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-02T10:08:34.812173"
-    },
-    {
-      "id": "a428f134a7ec5576",
-      "titulo": "Se confirma la baja de Bernal, que sigue sin entrenar",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257777/bernal-no-entrena-recibir-atletico.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T10:53:13",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:25.013687"
     }
   ]
 }
