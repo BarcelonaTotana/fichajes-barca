@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T21:56:03.521806Z",
-  "total": 377,
+  "actualizado": "2026-12-31T02:12:35.654131Z",
+  "total": 375,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -5213,32 +5213,6 @@
       "fecha": "2026-12-01T07:47:12",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-01T11:54:25.014253"
-    },
-    {
-      "id": "f3a2ee61d149f0b0",
-      "titulo": "Raphinha manda en la Bota de Oro: a ritmo de Messi y Cristiano",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T23:46:34",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:25.015747"
-    },
-    {
-      "id": "dd96f64e932db171",
-      "titulo": "Manolo Lama, sobre la diferencia entre Barça y Madrid esta temporada: \"Es mucho\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/manolo-lama-diferencia-barca-madrid-137034748",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-11-30T23:10:45.521332",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-11-30T23:10:45.521346"
     }
   ]
 }
