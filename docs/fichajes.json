@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T02:12:35.654131Z",
-  "total": 375,
+  "actualizado": "2026-12-31T09:33:49.138857Z",
+  "total": 376,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -339,6 +339,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "7fdef6f094505054",
+      "titulo": "La condición indispensable que puso Nijstad para ir al Barça",
+      "enlace": "https://www.sport.es/es/noticias/barca/condicion-indispensable-puso-nijstad-barca-137953105",
+      "medio": "sport.es",
+      "tier": 1,
+      "tier_etiqueta": "Fiable",
+      "categoria": "barca_atletic",
+      "estado": "avanzado",
+      "fecha": "2026-12-31T09:33:46.712957",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2026-12-31T09:33:46.712967"
+    },
+    {
+      "id": "d056c8e0e326a7c8",
+      "titulo": "Dos renovaciones para el inicio de año culé",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268499/dos-renovaciones-inicio-ano-cule.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-31T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-31T09:33:43.375041"
+    },
+    {
+      "id": "cc41beada9673383",
+      "titulo": "Los 10 grandes retos del Barça en 2027",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268480/10-grandes-retos-barca-2027.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2026-12-31T06:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2026-12-31T09:33:43.375299"
+    },
     {
       "id": "c78e90489b930d11",
       "titulo": "El barcelonismo pone un excelente al equipo de Flick y pide un central",
@@ -5187,32 +5226,6 @@
       "fecha": "2026-12-01T10:53:13",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-01T11:54:25.013687"
-    },
-    {
-      "id": "6fc69a7692ecbee6",
-      "titulo": "Pedri, un líder tradicional que recupera el cuero",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257717/pedri-lider-tradicional-recupera-cuero.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T08:59:38",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:25.014044"
-    },
-    {
-      "id": "4771cdb28f41e02e",
-      "titulo": "\"Me gusta el Barça y es una de las posibilidades para el próximo verano\"",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257714/me-gusta-barca-posibilidades-proximo-verano.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-01T07:47:12",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-01T11:54:25.014253"
     }
   ]
 }
