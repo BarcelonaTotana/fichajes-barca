@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T11:29:39.307967Z",
-  "total": 355,
+  "actualizado": "2027-01-01T18:59:12.389733Z",
+  "total": 357,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -340,6 +340,58 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "f8af00d604120bb7",
+      "titulo": "El inesperado desprecio a Balde desde Inglaterra: \"Resulta preocupante cuando llegan a la Premier League\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/inesperado-desprecio-balde-inglaterra-resulta-137979026",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2027-01-01T18:59:09.956039",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-01T18:59:09.956053"
+    },
+    {
+      "id": "a9bab7cd524c6902",
+      "titulo": "El elogio a Cubarsí de un defensa que estuvo cerca del Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268948/tah-haciendo-cubarsi-excepcional.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2027-01-01T18:23:16",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-01T18:59:05.524720"
+    },
+    {
+      "id": "2333318f400f6c5c",
+      "titulo": "El Barça, a alargar la racha invicta como visitante en los derbis",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268936/barca-alargar-racha-invicta-visitante-derbis.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-01T17:53:32",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-01T18:59:05.524934"
+    },
+    {
+      "id": "ba0a82da2a64e83d",
+      "titulo": "Flick confirma que Joan Garcia jugará con máscara y que Eric Garcia está disponible",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268853/barca-abre-ano-2027-sesion-matinal-incognita-joan-garcia.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-01T11:34:54",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-01T18:59:05.525479"
+    },
     {
       "id": "a6febd42fb81d72f",
       "titulo": "El Sporting de Portugal negocia la salida de una pieza clave antes de recibir al Barça",
@@ -4928,32 +4980,6 @@
       "fecha": "2026-12-02T22:00:40",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-03T12:33:55.946597"
-    },
-    {
-      "id": "2a4e93835b909fbe",
-      "titulo": "Oficial: Pito renueva con el Barça hasta 2029",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258323/oficial-pito-renueva-barca-2029.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "oficial",
-      "fecha": "2026-12-02T12:19:21",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.947706"
-    },
-    {
-      "id": "47e1145dcfd0d29f",
-      "titulo": "Colocan a Adeyemi en la lista de futuribles extremos del PSG",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258314/colocan-adeyemi-lista-futuros-extremos-psg.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-02T12:00:17",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.947848"
     }
   ]
 }
