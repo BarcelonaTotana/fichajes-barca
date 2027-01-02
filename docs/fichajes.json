@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-02T07:03:41.770213Z",
-  "total": 361,
+  "actualizado": "2027-01-02T14:24:57.493568Z",
+  "total": 360,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -341,6 +341,45 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "afb17bfaf2bc6c62",
+      "titulo": "Importante novedad en la lista de convocados del Barça para el derbi contra el Espanyol",
+      "enlace": "https://www.sport.es/es/noticias/barca/importante-novedad-lista-convocados-barca-137984623",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T14:24:55.075103",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T14:24:55.075116"
+    },
+    {
+      "id": "8b4ff61199449b36",
+      "titulo": "Ya hay lista de Flick para el Espanyol-Barça con novedades confirmadas",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270102/1004269107/hay-lista-flick-espanyol-barca-novedades-confirmadas.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "oficial",
+      "fecha": "2027-01-02T12:46:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-02T14:24:51.893874"
+    },
+    {
+      "id": "000a247d54c6ccb7",
+      "titulo": "Más cuesta de enero para el Barça que para el Madrid",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270102/1004269076/cuesta-enero-barca-madrid.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T10:36:35",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-02T14:24:51.894165"
+    },
     {
       "id": "64adb400b6ae3450",
       "titulo": "El probable once del Barça ante el Espanyol con la vuelta de Lamine un mes después",
@@ -4981,58 +5020,6 @@
       "fecha": "2026-12-03T18:42:55",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-04T08:07:52.950717"
-    },
-    {
-      "id": "059fce2f744e92b5",
-      "titulo": "Los cariñosos cánticos en el Spotify Camp Nou a Julián Alvarez",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258799/carinosos-canticos-spotify-camp-nou-julian-alvarez.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-03T13:51:01",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-04T08:07:52.951494"
-    },
-    {
-      "id": "60aab99595f32edf",
-      "titulo": "Preocupación por Ruud Nijstad: el objetivo del Barça podría sufrir una grave lesión de rodilla",
-      "enlace": "https://www.sport.es/es/noticias/barca/preocupacion-ruud-nijstad-objetivo-barca-137134650",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-03T12:34:00.568655",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:34:00.568658"
-    },
-    {
-      "id": "6f4dcedf1341dd08",
-      "titulo": "Santi Cañizares (56 años) se descuelga con una sorprendente confesión sobre el Barça: \"Para mí es la verdadera estrella\"",
-      "enlace": "https://www.sport.es/es/noticias/barca/santi-canizares-56-anos-descuelga-137136876",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-03T12:34:00.567654",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:34:00.567658"
-    },
-    {
-      "id": "317509fc1adfef4a",
-      "titulo": "La fórmula de Flick con el 'soldado' Gerard Martín para blindar al Barça",
-      "enlace": "https://www.sport.es/es/noticias/barca/formula-flick-soldado-gerard-martin-137131319",
-      "medio": "sport.es",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "barca_atletic",
-      "estado": "rumor",
-      "fecha": "2026-12-03T12:34:00.566754",
-      "fuente_feed": "SPORT · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:34:00.566767"
     }
   ]
 }
