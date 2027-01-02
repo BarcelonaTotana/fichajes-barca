@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T18:59:12.389733Z",
-  "total": 357,
+  "actualizado": "2027-01-02T00:33:59.503981Z",
+  "total": 361,
   "cerradas": [
     "alejandro balde",
     "alex campos",
@@ -303,6 +303,7 @@
     "e41123fdb5ece249",
     "e505dbf475ebb2fd",
     "e6801ae14559f1b4",
+    "e6f76b0573754a65",
     "e77705c69d52f74e",
     "e782389e796629b0",
     "e8267291c93a29f1",
@@ -340,6 +341,84 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "349861495caaa1ac",
+      "titulo": "La convivencia Ebrima-Lamine en el Barça: ¿Cómo se dibuja para un futuro próximo?",
+      "enlace": "https://www.sport.es/es/noticias/barca/convivencia-ebrima-lamine-barca-dibuja-137145672",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "avanzado",
+      "fecha": "2027-01-02T00:33:56.489972",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:56.489974"
+    },
+    {
+      "id": "ea15e60c84f4441a",
+      "titulo": "Luis Enrique, sobre la Champions ganada con el Barça:  \"Llegué y le dije al staff: 'Cambiamos todos los entrenamientos'. No quería a nadie pensando que ya le valía lo del año pasado\"",
+      "enlace": "https://www.sport.es/es/noticias/barca/luis-enrique-champions-ganada-barca-137980522",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T00:33:56.488128",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:56.488130"
+    },
+    {
+      "id": "ff141b159260ce6b",
+      "titulo": "Hamza cumple 19 años: cae el Ajax, manda el Lyon, Cesc aprieta y el Galatasaray entra en escena",
+      "enlace": "https://www.sport.es/es/noticias/barca/hamza-cumple-19-anos-cae-137971562",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "barca_atletic",
+      "estado": "rumor",
+      "fecha": "2027-01-02T00:33:56.486384",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:56.486387"
+    },
+    {
+      "id": "51d81a4b3649cab5",
+      "titulo": "Un gran derbi para disfrutar",
+      "enlace": "https://www.sport.es/es/noticias/barca/gran-derbi-disfrutar-137963903",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T00:33:56.485759",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:56.485775"
+    },
+    {
+      "id": "e6f76b0573754a65",
+      "titulo": "Van de Ven, en el radar del Barça",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268969/ven-radar-barca.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-01T22:00:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:52.149987"
+    },
+    {
+      "id": "47cfb3907b6c9df4",
+      "titulo": "El Barça, con un ojo puesto en los agentes libres de 2027",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268951/barca-ojo-puesto-agentes-libres-2027.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-01T20:15:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-02T00:33:52.150307"
+    },
     {
       "id": "f8af00d604120bb7",
       "titulo": "El inesperado desprecio a Balde desde Inglaterra: \"Resulta preocupante cuando llegan a la Premier League\"",
@@ -4954,32 +5033,6 @@
       "fecha": "2026-12-03T05:30:00",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-03T12:33:55.945113"
-    },
-    {
-      "id": "07956dedccb31d4d",
-      "titulo": "Un genio de campeonato",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258540/genio-campeonato.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-02T22:38:17",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.946277"
-    },
-    {
-      "id": "d00fc63de28d5d6e",
-      "titulo": "Lamine amplía la ventaja con un golazo y pide el cambio por cansancio",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258526/lamine-amplia-ventaja-barca-golazo-pide-cambio-lesion.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-02T22:00:40",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.946597"
     }
   ]
 }
