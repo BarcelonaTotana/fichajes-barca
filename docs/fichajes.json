@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T14:24:57.493568Z",
+  "actualizado": "2027-01-02T19:35:15.334456Z",
   "total": 360,
   "cerradas": [
     "alejandro balde",
@@ -341,6 +341,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "ff61802f140bc7cb",
+      "titulo": "Dónde ver el Espanyol - Barcelona de LaLiga hoy por TV, en directo y online",
+      "enlace": "https://www.sport.es/es/noticias/barca/ver-espanyol-barcelona-laliga-hoy-137992199",
+      "medio": "sport.es",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T19:35:12.839231",
+      "fuente_feed": "SPORT · Barça",
+      "visto_por_primera_vez": "2027-01-02T19:35:12.839243"
+    },
     {
       "id": "afb17bfaf2bc6c62",
       "titulo": "Importante novedad en la lista de convocados del Barça para el derbi contra el Espanyol",
@@ -5007,19 +5020,6 @@
       "fecha": "2026-12-04T07:38:49",
       "fuente_feed": "Mundo Deportivo · Barça",
       "visto_por_primera_vez": "2026-12-04T08:07:52.949367"
-    },
-    {
-      "id": "d476c2e7b9de6492",
-      "titulo": "Así le ha ido al Barça cuando no ha jugado Lamine",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258901/asi-le-ido-barca-no-jugado-lamine.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-03T18:42:55",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-04T08:07:52.950717"
     }
   ]
 }
