@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T00:33:59.503981Z",
+  "actualizado": "2027-01-02T07:03:41.770213Z",
   "total": 361,
   "cerradas": [
     "alejandro balde",
@@ -341,6 +341,19 @@
     "ffe52c75b47c4908"
   ],
   "noticias": [
+    {
+      "id": "64adb400b6ae3450",
+      "titulo": "El probable once del Barça ante el Espanyol con la vuelta de Lamine un mes después",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270102/1004268875/probable-once-barca-espanyol.html",
+      "medio": "mundodeportivo.com",
+      "tier": 2,
+      "tier_etiqueta": "Bastante fiable",
+      "categoria": "primer_equipo",
+      "estado": "rumor",
+      "fecha": "2027-01-02T04:30:00",
+      "fuente_feed": "Mundo Deportivo · Barça",
+      "visto_por_primera_vez": "2027-01-02T07:03:35.676491"
+    },
     {
       "id": "349861495caaa1ac",
       "titulo": "La convivencia Ebrima-Lamine en el Barça: ¿Cómo se dibuja para un futuro próximo?",
@@ -5020,19 +5033,6 @@
       "fecha": "2026-12-03T12:34:00.566754",
       "fuente_feed": "SPORT · Barça",
       "visto_por_primera_vez": "2026-12-03T12:34:00.566767"
-    },
-    {
-      "id": "aa24582034b00428",
-      "titulo": "Lamine, de recital en recital antes del susto sin consecuencias",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258583/lamine-recital-recital-susto-consecuencias.html",
-      "medio": "mundodeportivo.com",
-      "tier": 2,
-      "tier_etiqueta": "Bastante fiable",
-      "categoria": "primer_equipo",
-      "estado": "rumor",
-      "fecha": "2026-12-03T05:30:00",
-      "fuente_feed": "Mundo Deportivo · Barça",
-      "visto_por_primera_vez": "2026-12-03T12:33:55.945113"
     }
   ]
 }
